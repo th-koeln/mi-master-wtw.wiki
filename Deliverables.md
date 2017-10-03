@@ -11,3 +11,5 @@ In dieser Phase wird eine Idee für ein Produkt oder einen Dienst entwickelt ode
 #### Design Mockup
 
 #### Machbarkeitsstudie
+
+#### Kurz- und Langpräsentation
