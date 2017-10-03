@@ -4,7 +4,9 @@ In dieser Phase wird eine Idee für ein Produkt oder einen Dienst entwickelt ode
 
 ### Deliverables
 
-#### Dokumentiertes Konzept
+#### Konzeptpapier
+
+Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem aktuellen Stand: was ist die Idee? Wer ist die Zielgruppe? Welches Problem löst das Produkt/ der Service? In welchen Kontext wird das Produkt/ der Service entwickelt? Welchen Aufgaben müssen bearbeitet und welche Probleme gelöst werden?
 
 #### Modellierung
 
@@ -13,3 +15,5 @@ In dieser Phase wird eine Idee für ein Produkt oder einen Dienst entwickelt ode
 #### Machbarkeitsstudie
 
 #### Kurz- und Langpräsentation
+
+#### Prozessdokumentation
