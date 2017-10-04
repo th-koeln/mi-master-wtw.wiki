@@ -28,7 +28,7 @@ Beginn des Advanced Seminar
 
 ### Open Space
 
-### Konzeptvorstellung, 15. November
+### Projektvorstellung, 15. November
 Related Works, Impact, Chancen & Risiken, Methoden
 
 ### Vorstellung von Vision & Konzept
