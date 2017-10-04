@@ -24,6 +24,8 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 
 ### Kick-Off, 13. Oktober 2017
 
+### Open Space, 18. Oktober 2017
+
 ### Vorstellung der Exposés, 25. Oktober 2017
 > Poster & kurzer Erläuterungstext: Idee, fachliche Perspektiven
 
