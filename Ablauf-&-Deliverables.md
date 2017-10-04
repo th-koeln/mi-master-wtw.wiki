@@ -20,11 +20,11 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 
 ## Ablauf
 
-### Kick-Off
+### Kick-Off, 13. Oktober
 
-### Open Space
+### Open Space, 25. Oktober
 
-### Exposédiskussion
+### Vorstellung der Exposés, 08. November
 
 ### Open Space
 
