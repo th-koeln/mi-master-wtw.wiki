@@ -23,10 +23,12 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 ### Kick-Off, 13. Oktober
 
 ### Vorstellung der Exposés, 25. Oktober
+  Poster & kurzer Erläuterungstext
+
 
 ### Open Space
 
-### Konzeptvorstellung, 
+### Konzeptvorstellung, 15. November
 Related Works, Impact, Chancen & Risiken, Methoden
 
 ### Vorstellung von Vision & Konzept
