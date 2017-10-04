@@ -24,6 +24,7 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 
 ### Vorstellung der Exposés, 25. Oktober 2017
 > Poster & kurzer Erläuterungstext: Idee, fachliche Perspektiven
+
 Beginn des Advanced Seminar
 
 ### Open Space, 08. November 2017
