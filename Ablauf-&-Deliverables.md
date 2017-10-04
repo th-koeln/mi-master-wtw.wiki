@@ -20,4 +20,14 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 
 ## Ablauf
 
-### Exposé
+### Kick-Off
+
+### Open Space
+
+### Exposédiskussion
+
+### Open Space
+
+### Konzeptvorstellung
+
+### 
