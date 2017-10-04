@@ -26,7 +26,7 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 > Poster & kurzer Erläuterungstext
 Beginn des Advanced Seminar
 
-### Open Space
+### Open Space, 08. November
 
 ### Projektvorstellung, 15. November
 Related Works, Impact, Chancen & Risiken, Methoden
