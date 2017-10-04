@@ -17,3 +17,7 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 ### Kurz- und Langpräsentation
 
 ### Prozessdokumentation
+
+## Ablauf
+
+### Exposé
