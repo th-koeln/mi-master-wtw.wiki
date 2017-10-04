@@ -23,7 +23,7 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 ### Kick-Off, 13. Oktober 2017
 
 ### Vorstellung der Exposés, 25. Oktober 2017
-> Poster & kurzer Erläuterungstext
+> Poster & kurzer Erläuterungstext: Idee, fachliche Perspektiven
 Beginn des Advanced Seminar
 
 ### Open Space, 08. November 2017
@@ -31,7 +31,11 @@ Beginn des Advanced Seminar
 ### Projektvorstellung, 15. November 2017
 Related Works, Impact, Chancen & Risiken, Methoden, Projektplan
 
+### Open Space, 06. Dezember 2017
+
 ### Zwischenstand, 20. Dezember 2017
+
+### Open Space, 10. Januar 2018
 
 ### Zwischenstand, 31. Januar 2018
 
