@@ -1,10 +1,8 @@
-## Phase 1: Konzeption und Entwurf
+# Phase 1: Konzeption und Entwurf
 
 In dieser Phase wird eine Idee für ein Produkt oder einen Dienst entwickelt oder weiterentwickelt, eine Recherche des Marktes sowie des Standes von Wissenschaft und Technik durchgeführt, und ein Konzept soweit definiert und dokumentiert, dass in einem nachfolgenden Projekt ein Entwicklerteam in der Lage ist, ein MVP zu realisieren oder zu erweitern.
 
----
-
-### Deliverables
+## Deliverables
 
 #### Konzeptpapier
 
