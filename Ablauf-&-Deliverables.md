@@ -30,4 +30,4 @@ Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem akt
 
 ### Konzeptvorstellung
 
-### 
+### Vorstellung von Vision & Konzept
