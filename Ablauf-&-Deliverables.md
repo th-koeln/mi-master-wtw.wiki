@@ -30,7 +30,7 @@ Beginn des Advanced Seminar
 ### Open Space, 08. November 2017
 
 ### Projektvorstellung, 15. November 2017
-Related Works, Impact, Chancen & Risiken, Methoden, Projektplan
+> Präsentation & Text: Related Works, Impact, Chancen & Risiken, Methoden, Projektplan
 
 ### Open Space, 06. Dezember 2017
 
