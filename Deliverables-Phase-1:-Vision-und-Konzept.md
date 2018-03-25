@@ -4,7 +4,7 @@ In dieser Phase wird eine Idee für ein Produkt oder einen Dienst entwickelt ode
 
 ## Project Vision
 Was ist das übergeordnete Ziel des Vorhabens und wie macht das Produkt/ der Service die Welt besser? Dies sollte im Vision Statement in maximal fünf Sätzen kurz und prägnant erläutert werden.
-[5 STEPS TO DESIGN A VISION BEYOND A VISION STATEMENT](http://designabetterbusiness.com/2016/10/03/5-steps-design-vision-beyond-vision-statement/)
+- [5 Steps to Design a Vision behind a Vision Statement](http://designabetterbusiness.com/2016/10/03/5-steps-design-vision-beyond-vision-statement/)
 
 
 ### Konzeptpapier
