@@ -7,7 +7,7 @@ Was ist das übergeordnete Ziel des Vorhabens und wie macht das Produkt/ der Ser
 - [5 Steps to Design a Vision behind a Vision Statement](http://designabetterbusiness.com/2016/10/03/5-steps-design-vision-beyond-vision-statement/)
 
 
-### Konzeptpapier
+## Konzeptpapier
 
 Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem aktuellen Stand: was ist die Idee? Wer ist die Zielgruppe? Welches Problem löst das Produkt/ der Service? In welchen Kontext wird das Produkt/ der Service entwickelt? Welchen Aufgaben müssen bearbeitet und welche Probleme gelöst werden?
 
