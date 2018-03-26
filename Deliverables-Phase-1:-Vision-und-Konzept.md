@@ -21,7 +21,11 @@ Gibt es Vorgängerprojekte? Gibt es ähnliche/vergleichbare Projekte? Fusst das 
 
 ## Was muss das Vorhaben abbilden?
 
-Welche konkreten Anforderungen müssen erfüllt werden und wie sind diese priorisiert? Welche Abläufe und Strukturen muss das spätere System abbilden und warum? 
+Welche konkreten Anforderungen müssen erfüllt werden und wie sind diese priorisiert? Welche Abläufe und Strukturen muss das spätere System abbilden und warum?
+
+## Welche Ausbaustufen hat das Vorhaben?
+
+In der nächsten Phase soll ein Minimal Viable Product entwickelt werden. Was muss dieses MVP abbilden, damit es lebensfähig ist. Welche weiteren Ausbaustufen wären sinnvoll und wie differenzieren sich dieses Ausbaustufen?
 
 ## Konzeptpapier
 Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem aktuellen Stand: was ist die Idee? Wer ist die Zielgruppe? Welches Problem löst das Produkt/ der Service? In welchen Kontext wird das Produkt/ der Service entwickelt? Welchen Aufgaben müssen bearbeitet und welche Probleme gelöst werden?
