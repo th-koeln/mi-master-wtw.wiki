@@ -15,6 +15,10 @@ Was ist das übergeordnete Ziel des Vorhabens und wie macht das Produkt/ der Ser
 
 Wer ist in das Vorhaben involviert und warum? Wer ist Nutzer? Wer ist Betreiber? Welche Rollen gibt es?
 
+## Worauf baut das Vorhaben auf?
+
+Gibt es Vorgängerprojekte? Gibt es ähnliche/vergleichbare Projekte? Fusst das Projekt auf einer neuen Entwicklung oder Strömung? Was gibt es an Literatur, konzeptionellen Bausteinen, technischen Ansätzen, etc. die kennen sollte, wenn man sich mit dem Vorhaben beschäftigt oder die auf das Vorhaben einzahlen.
+
 ## Konzeptpapier
 Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem aktuellen Stand: was ist die Idee? Wer ist die Zielgruppe? Welches Problem löst das Produkt/ der Service? In welchen Kontext wird das Produkt/ der Service entwickelt? Welchen Aufgaben müssen bearbeitet und welche Probleme gelöst werden?
 
