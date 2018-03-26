@@ -4,12 +4,18 @@ In dieser Projektphase wird auf Basis eines Konzepts ein lauffähiges Produkt zu
 
 Hierzu muss ein, für die jeweiligen Zwecke, minimal erforderlicher Funktionsumfang in einer Qualität entwickelt werden, die einen technisch weitgehend reibungslosen Einsatz mit realen Nutzern ermöglicht. Die kompetente Durchführung der folgenden Aktivitäten ist dazu in der Regel erforderlich:
 
-- Wahl des Vorgehensmodells
-- Projektplanung und Projektleitung
-- An dem Verwendungszweck ausgerichtete Festlegung des Funktionsumfangs
-- Auswahl von und Einarbeitung in Entwicklungsumgebungen
-- Festlegung von Coding Standards und Dokumetationsrichtlinien
-- Systementwicklung
-- Entwicklung von Qualitätsmetriken, Testverfahren und Testcases
+## Festlegung des Verwendungszwecks
 
-Viele Grüße,
+## Wahl des Vorgehensmodells
+
+## Projektplanung und Projektleitung
+
+## An dem Verwendungszweck ausgerichtete Festlegung des Funktionsumfangs
+
+## Auswahl von und Einarbeitung in Entwicklungsumgebungen
+
+## Festlegung von Coding Standards und Dokumentationsrichtlinien
+
+## Entwicklung von Qualitätsmetriken, Testverfahren und Testcases
+
+## Systementwicklung
