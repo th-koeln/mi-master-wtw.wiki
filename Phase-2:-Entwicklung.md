@@ -1,4 +1,4 @@
-Gruppengröße: mindestens 3 Personen
+- Gruppengröße: mindestens 3 Personen
 
 In dieser Projektphase wird auf Basis eines Konzepts ein lauffähiges Produkt zu entwickelt, das im Folgesemester für einen Feldtest, eine Betaphase, eine Evaluation oder andere Verwendungen außerhalb des Teamkontextes eingesetzt werden kann. 
 
