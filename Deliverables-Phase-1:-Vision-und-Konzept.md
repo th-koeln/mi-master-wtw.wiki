@@ -49,15 +49,33 @@ Wie sehen Betriebs- und Finanzierungsmodelle für das spätere System aus? Was i
 
 ## Artefakte
 
+Art und Umfang der Artefakte können von Projekt zu Projekt stark variieren. Anbei ein paar typische Artefakte mit den dahinter stehenden Fragen. Bitte denken Sie daran, dass die Artefakte auch als offene Dateien abgegeben werden, damit diese weiterentwickelt werden können.
+
 ### Konzeptpapier
 Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem aktuellen Stand: was ist die Idee? Wer ist die Zielgruppe? Welches Problem löst das Produkt/ der Service? In welchen Kontext wird das Produkt/ der Service entwickelt? Welchen Aufgaben müssen bearbeitet und welche Probleme gelöst werden?
 
-### Modellierung
+### Modellierungen
+Die Modellierungen helfen dem Entwicklerteam bestimmte Sachverhalte, Abläufe und Eigenschaften des Systems in einer übersichtlichen, abstrahierten und häufig standardisierten Form zu verstehen: wie sehen die Stakeholder aus? Welche Abläufe soll das System abbilden? Wie ist die Architektur des Systems geplant? Wie sieht ein etwaiges Daten- oder Contentmodell aus? Aus welchen Komponenten besteht das System? Welche 3rd-Party Dienste oder Services werden benötigt und wie sind diese mit dem eigenen System verbunden?  
 
 ### Design Mockup
+Das Design Mockup zeigt, wie eine etwaige Benutzerschnittstelle ausgestaltet ist.
 
 ### Machbarkeitsstudie
+Die Machbarkeitsstudie beweist, dass es sich hier um ein realistisches Vorhaben handelt. Die notwendigen Ressourcen werden quantifiziert, etwaige technische Fragestellungen werden exemplarisch gelöst, der Entwicklungs- und Betriebsaufwand wird realistisch geschätzt.
 
 ### Kurz- und Langpräsentation
+Die Kurzpräsentation sollte auf maximal neun Slides das Vorhaben prägnant und verständlich darlegen. Die Slides müssen nicht selbsterklärend sein. Die Präsentationszeit sollte maximal fünf Minuten sein.
+
+Mit Hilfe der Langpräsentation sollte das Vorhaben möglichst präzise und umfassend dargestellt werden können. Die Präsentation sollte maximal 20 Minuten in Anspruch nehmen.
 
 ### Prozessdokumentation
+
+Die Prozessdokumentation dokumentiert auf maximal zehn Seiten das Vorgehen und die Entwicklungsschritte der ersten Projektphase. Das Dokument muss nicht in einem offenen Format vorliegen. 
+
+### Schwerpunktperspektive
+
+Die Schwerpunktperspektive dokumentiert auf maximal zwei Seiten die besonderen Herausforderungen des Vorhabens bezogen auf den eigenen Schwerpunkt. Sollten mehrere Studierende eines Schwerpunkts am Vorhaben mitwirken, sollten sie eine gemeinschaftliche Schwerpunktperspektive vorlegen.
+
+### Persönliche Rolle
+
+Über die persönliche Rolle wird auf maximal einer Seite, die jeweilige Rolle des einzelnen Studierenden und sein/ihr Einfluss auf das Vorhaben dokumentiert. 
