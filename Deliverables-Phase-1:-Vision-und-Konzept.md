@@ -4,6 +4,7 @@ In dieser Phase wird die Basis für ein Produkt/ Service/ Dienst entwickelt oder
 
 Eine hilfreiche Leitfrage ist hier: was braucht das Entwicklerteam, um möglichst effizient und zielführend arbeiten zu können?
 
+Am Ende der Phase sollten die sieben W-Fragen möglichst umfassend beantwortet werden. Die Dokumentation sollte idealerweise in einem offenen Format vorliegen, damit das nachfolgende Team an dieser Stelle die Dokumentation fortführen kann. Dies gilt auch für die erstellten Artefakte. Alle Dokumente müssen am Ende der Phase abgegeben werden, entweder via sciebo, oder noch besser in einem Git Repository.
 
 ## Project Vision
 Was ist das übergeordnete Ziel des Vorhabens und wie macht das Produkt/ der Service die Welt besser? Dies sollte im Vision Statement in maximal fünf Sätzen kurz und prägnant erläutert werden.
