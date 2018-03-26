@@ -1,5 +1,3 @@
-# Deliverables Phase 1: Vision und Konzept
-
 - Gruppengröße: mindestens 3 Personen
 
 In dieser Phase wird die Basis für ein Produkt/ Service/ Dienst entwickelt oder weiterentwickelt, eine Recherche des Marktes sowie des Standes von Wissenschaft und Technik durchgeführt, und ein Konzept soweit definiert und dokumentiert, dass in einem nachfolgenden Projekt ein Entwicklerteam in der Lage ist, ein MVP zu realisieren oder zu erweitern.
