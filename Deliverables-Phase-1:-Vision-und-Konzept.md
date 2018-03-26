@@ -19,6 +19,10 @@ Wer ist in das Vorhaben involviert und warum? Wer ist Nutzer? Wer ist Betreiber?
 
 Gibt es Vorgängerprojekte? Gibt es ähnliche/vergleichbare Projekte? Fusst das Projekt auf einer neuen Entwicklung oder Strömung? Was gibt es an Literatur, konzeptionellen Bausteinen, technischen Ansätzen, etc. die kennen sollte, wenn man sich mit dem Vorhaben beschäftigt oder die auf das Vorhaben einzahlen.
 
+## Was muss das Vorhaben abbilden?
+
+Welche konkreten Anforderungen müssen erfüllt werden und wie sind diese priorisiert? Welche Abläufe und Strukturen muss das spätere System abbilden und warum? 
+
 ## Konzeptpapier
 Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem aktuellen Stand: was ist die Idee? Wer ist die Zielgruppe? Welches Problem löst das Produkt/ der Service? In welchen Kontext wird das Produkt/ der Service entwickelt? Welchen Aufgaben müssen bearbeitet und welche Probleme gelöst werden?
 
