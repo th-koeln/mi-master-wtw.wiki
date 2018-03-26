@@ -1,8 +1,8 @@
-Hi Christian,
+Gruppengröße: mindestens 3 Personen
 
-.. hier mal mein allererster Wurf:
+In dieser Projektphase wird auf Basis eines Konzepts ein lauffähiges Produkt zu entwickelt, das im Folgesemester für einen Feldtest, eine Betaphase, eine Evaluation oder andere Verwendungen außerhalb des Teamkontextes eingesetzt werden kann. 
 
-Ziel des Projekts Entwicklung ist es, auf Basis eines Konzepts ein lauffähiges Produkt zu entwickeln, das im Folgesemester für einen Feldtest, eine Betaphase, für eine Evaluation oder andere Verwendungen ausserhalb des Teamkontextes eingesetzt werden kann. Hierzu muss ein für die jeweiligen Zwecke minimal erforderlicher Funktionsumfang in einer Qualität entwickelt werden, die einen technisch weitgehend reibungslosen Einsatz mit realen Nutzern ermöglicht. Die kompetente Durchführung der folgenden Aktivitäten ist dazu in der Regel erforderlich:
+Hierzu muss ein, für die jeweiligen Zwecke, minimal erforderlicher Funktionsumfang in einer Qualität entwickelt werden, die einen technisch weitgehend reibungslosen Einsatz mit realen Nutzern ermöglicht. Die kompetente Durchführung der folgenden Aktivitäten ist dazu in der Regel erforderlich:
 
 - Wahl des Vorgehensmodells
 - Projektplanung und Projektleitung
