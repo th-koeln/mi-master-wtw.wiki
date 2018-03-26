@@ -4,11 +4,13 @@ In dieser Phase wird die Basis für ein Produkt/ Service/ Dienst entwickelt oder
 
 Eine hilfreiche Leitfrage ist hier: was braucht das Entwicklerteam, um möglichst effizient und zielführend arbeiten zu können?
 
-Am Ende der Phase sollten die sieben W-Fragen möglichst umfassend beantwortet werden. Die Dokumentation sollte idealerweise in einem offenen Format vorliegen, damit das nachfolgende Team an dieser Stelle die Dokumentation fortführen kann. Dies gilt auch für die erstellten Artefakte. Alle Dokumente müssen am Ende der Phase abgegeben werden, entweder via sciebo, oder noch besser in einem Git Repository.
+Am Ende der Phase sollten die wesentlichen W-Fragen möglichst umfassend beantwortet werden. Die Dokumentation sollte idealerweise in einem offenen Format vorliegen, damit das nachfolgende Team an dieser Stelle die Dokumentation fortführen kann. Dies gilt auch für die erstellten Artefakte. Alle Dokumente müssen am Ende der Phase abgegeben werden, entweder via sciebo, oder noch besser in einem Git Repository.
 
-## Project Vision
+## Worum geht es?
+
 Was ist das übergeordnete Ziel des Vorhabens und wie macht das Produkt/ der Service die Welt besser? Dies sollte im Vision Statement in maximal fünf Sätzen kurz und prägnant erläutert werden.
 - [5 Steps to Design a Vision behind a Vision Statement](http://designabetterbusiness.com/2016/10/03/5-steps-design-vision-beyond-vision-statement/)
+
 
 ## Konzeptpapier
 Das Konzeptpapier enthält alle relevanten Informationen zum Projekt und dem aktuellen Stand: was ist die Idee? Wer ist die Zielgruppe? Welches Problem löst das Produkt/ der Service? In welchen Kontext wird das Produkt/ der Service entwickelt? Welchen Aufgaben müssen bearbeitet und welche Probleme gelöst werden?
