@@ -6,9 +6,9 @@
 - [Indexed Database API 2.0](https://www.w3.org/TR/2018/REC-IndexedDB-2-20180130/)
 
 # Anatol
-- [W3C Payment Request API](https://www.w3.org/TR/payment-request/)
+- [W3C Payment Request API*](https://www.w3.org/TR/payment-request/)
 - [HTML Microdata](https://www.w3.org/TR/2017/WD-microdata-20171010/)
 - [WebAuthn API](https://www.w3.org/TR/2018/CR-webauthn-20180320/)
-- [WebAssembly](https://www.w3.org/TR/2018/WD-wasm-web-api-1-20180215/)
+- [WebAssembly*](https://www.w3.org/TR/2018/WD-wasm-web-api-1-20180215/)
 - [Battery Status API](https://www.w3.org/TR/2016/CR-battery-status-20160707/)
 
