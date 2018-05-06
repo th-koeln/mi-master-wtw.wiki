@@ -1,3 +1,5 @@
+work in progress
+
 # Format
 
 Es wird das Format des Tutorials gewählt. Gegenstand: [WebAssembly](https://www.w3.org/TR/payment-request/)
@@ -7,8 +9,6 @@ Es wird das Format des Tutorials gewählt. Gegenstand: [WebAssembly](https://www
 Das Tutorial richtet sich an Entwickler, die in WebAssembly einsteigen wollen. 
 
 # Voraussetzungen
-
-- work in progress -
 
 Die Workshop-Teilnehmer sollten für die Demo-Anwendungen des Tutorials Grundkenntnisse in C/C++, Javascript und einen gängigen Browser besitzen. 
 
@@ -23,4 +23,3 @@ Das Ziel des Tutorials soll sein, einfache Anwendungen mit WebAssembly zu schrei
 * Recherche, Durchdringung & Substanz
 * Form, Sprache & Stil
 * Kritik- & Diskursfähigkeit
-
