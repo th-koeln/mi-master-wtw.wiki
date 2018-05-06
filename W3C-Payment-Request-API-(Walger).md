@@ -1,6 +1,6 @@
 # Format
 
-Es wird das Format des Workshops gewählt. 
+Es wird das Format des Workshops gewählt. Gegenstand: [W3C Payment Request API](https://www.w3.org/TR/payment-request/)
 
 # Zielgruppe
 
