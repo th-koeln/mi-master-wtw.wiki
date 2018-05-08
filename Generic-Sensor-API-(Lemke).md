@@ -1,6 +1,8 @@
 **Zielgruppe:** Entwickler
 
-**Format:** Tutorial
+**Format:** Workshop
+
+**Termin:** Dienstag, 29. Mai 2018
 
 **Abstract:**
 
