@@ -2,7 +2,7 @@
 
 **Format:** Workshop
 
-**Termin:** Dienstag, 29. Mai 2018
+**Termin:** Dienstag, 05. Juni 2018
 
 **Abstract:**
 
