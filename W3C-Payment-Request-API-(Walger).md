@@ -2,6 +2,9 @@
 
 Es wird das Format des Workshops gewählt. Gegenstand: [W3C Payment Request API](https://www.w3.org/TR/payment-request/)
 
+# Termin
+Dienstag, 29. Mai 2018
+
 # Zielgruppe
 
 Der Workshop richtet sich an alle, die auf ihrer Webseite Bezahlprozesse abwickeln wollen. Dies sind in erster Linie Unternehmen mit Online-Shops, Crowdfunding-Seiten, Spenden-Seiten.. Überall wo es nötig ist, persönliche Daten + Zahlungsdaten immer wieder neu einzugeben. 
