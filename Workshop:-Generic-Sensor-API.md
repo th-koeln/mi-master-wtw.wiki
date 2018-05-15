@@ -1,5 +1,9 @@
 **Zielgruppe:** Entwickler
 
+**Dauer:**
+
+**Coach: Sascha Lemke**
+
 **Format:** Workshop
 
 **Termin:** Dienstag, 05. Juni 2018
