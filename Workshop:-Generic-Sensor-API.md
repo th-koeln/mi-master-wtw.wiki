@@ -21,7 +21,7 @@ Dieser Workshop befasst sich mit den [Generic Sensor APIs](https://www.w3.org/TR
 * Ein Repository mit [Github Pages](https://pages.github.com/), basierend auf der "Master" Branch
 * Kenntnisse in HTML, CSS und JS
 * Git
-* Terminal Kenntnisse um Git nutzen zu können
+* Terminal-Kenntnisse, um Git nutzen zu können
 * Smartphone oder Tablet
 
 **Bewertungskriterien:**
