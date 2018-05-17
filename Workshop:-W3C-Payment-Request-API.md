@@ -16,6 +16,7 @@
 - Erste Erfahrungen mit node.js 
 - bestenfalls Browser Google Chrome (Version >64)
 - Computer/Mac
+- Kreditkarte 
 
 **Zeitplanung:** 
 
