@@ -2,19 +2,27 @@
 
 **Termin:** Dienstag, 05. Juni 2018
 
-**Dauer:**
+**Dauer:** 120 - 180 Minuten
 
 **Format:** Workshop
 
 **Zielgruppe:** 
 
-Entwickler ...
-
-**Voraussetzungen:**
+Dieser Workshop richtet sich an Entwickler und Technikinteressierte, welche die neuesten APIs zur Nutzung von Sensoren im mobilen Kontext ausprobieren wollen.
 
 **Beschreibung:**
 
-Zu diesem Thema soll ein Workshop ausgearbeitet werden, welcher die [Generic Sensor API](https://www.w3.org/TR/2018/CR-generic-sensor-20180320/) vorstellt. Zu Beginn sollen Sensoren im Web vorgestellt werden und die notwendigen Vorbereitungen getroffen werden, damit alle am Workshop teilnehmen können (falls dies nicht im Vorfeld geschieht). Im Anschluss soll auf einer gemeinsamen Codebasis ein Prototyp entwickelt werden, welcher Sensoren im Web nutzt. Dafür muss (nach aktuellem Stand) jeder Teilnehmer mindestens ein Smartphone besitzen und Chrome installiert haben. Darüber hinaus sind grundlegende Kenntnisse in Webtechnologien notwendig (HTML, JS, CSS). Im Anschluss sollte jeder Teilnehmer eine lauffähige Version des Prototypen besitzen Sensoren im Web kennen und anwenden können.
+Dieser Workshop befasst sich mit den [Generic Sensor APIs](https://www.w3.org/TR/2018/CR-generic-sensor-20180320/), welche sich derzeit in Google Chrome testen lassen. Zu Beginn des Workshops werden die verschiedenen Sensoren vorgestellt und Beispiele gezeigt, wie diese eingesetzt werden können. Im Anschluss wird überprüft, ob jeder Teilnehmer die Voraussetzungen für die Teilnahme an dem praktischen Teil des Workshops erfüllt. Daraufhin wird gemeinsam ein Prototyp entwickelt, welcher die vorgestellten Sensoren nutzt.
+
+**Voraussetzungen:**
+
+* Google Chrome (Version >= 67)
+* Einen Github Account
+* Ein Repository mit [Github Pages](https://pages.github.com/), basierend auf der "Master" Branch
+* Kenntnisse in HTML, CSS und JS
+* Git
+* Terminal Kenntnisse um Git nutzen zu können
+* Smartphone oder Tablet
 
 **Bewertungskriterien:**
 * Klarheit, Verständlichkeit & Richtigkeit
@@ -23,5 +31,9 @@ Zu diesem Thema soll ein Workshop ausgearbeitet werden, welcher die [Generic Sen
 * Zeitmanagement, Flexibilität, Motivation & Empathie (Workshops)
 
 **Zeitplanung:**
+
+* Recherche: 10-15 Stunden
+* Ausarbeitung des Workshops: ca. 5 Stunden
+* Workshop: 2 Stunden (+ eine Stunde als Puffer)
 
 **Weitere Links:**
