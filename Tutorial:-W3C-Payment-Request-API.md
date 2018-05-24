@@ -2,7 +2,7 @@
 
 **Termin:** Dienstag, 29. Mai 2018
 
-**Dauer:** 120 Minuten
+**Dauer:** 90 Minuten
 
 **Format:** Tutorial
 
@@ -22,7 +22,7 @@
 
 - Vorbereitung: 7-10 Stunden
 - Ausarbeitung des Tutorials: 4-5 Stunden
-- Präsentation/Ausführung: je nach Kenntnisstand der Teilnehmer/2 Stunden 
+- Präsentation/Ausführung: je nach Kenntnisstand der Teilnehmer/1 1/2 Stunden 
 
 **Weitere Links:** 
 
