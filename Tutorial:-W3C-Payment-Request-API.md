@@ -13,7 +13,8 @@
 **Voraussetzungen:** 
 
 - Grundkenntnisse in Javascript, HTML, CSS
-- Erste Erfahrungen mit node.js 
+- Grundkenntnisse in der Konsole (cd, touch, mkdir...)
+- Erste Erfahrungen mit node.js, mongodb
 - bestenfalls Browser Google Chrome (Version >64)
 - Computer/Mac
 - Kreditkarte 
