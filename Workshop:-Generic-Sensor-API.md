@@ -2,7 +2,7 @@
 
 **Termin:** Dienstag, 05. Juni 2018
 
-**Dauer:** 120 - 180 Minuten
+**Dauer:** 90 - 120 Minuten
 
 **Format:** Workshop
 
