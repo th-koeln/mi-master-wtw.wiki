@@ -10,6 +10,8 @@
 
 Dieser Workshop richtet sich an Entwickler und Technikinteressierte, welche die neuesten APIs zur Nutzung von Sensoren im mobilen Kontext ausprobieren wollen.
 
+[Mehr zum Workshop](https://th-koeln.github.io/mi-master-wtw/workshops/2018/Generic-Sensor-API/)
+
 **Beschreibung:**
 
 Dieser Workshop befasst sich mit den [Generic Sensor APIs](https://www.w3.org/TR/2018/CR-generic-sensor-20180320/), welche sich derzeit in Google Chrome testen lassen. Zu Beginn des Workshops werden die verschiedenen Sensoren vorgestellt und Beispiele gezeigt, wie diese eingesetzt werden können. Im Anschluss wird überprüft, ob jeder Teilnehmer die Voraussetzungen für die Teilnahme an dem praktischen Teil des Workshops erfüllt. Daraufhin wird gemeinsam ein Prototyp entwickelt, welcher die vorgestellten Sensoren nutzt.
