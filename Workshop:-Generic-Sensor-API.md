@@ -39,3 +39,4 @@ Dieser Workshop befasst sich mit den [Generic Sensor APIs](https://www.w3.org/TR
 * Workshop: 2 Stunden (+ eine Stunde als Puffer)
 
 **Weitere Links:**
+* [Folien](https://slemke.github.io/generic-sensor-api-slides/index.html)
