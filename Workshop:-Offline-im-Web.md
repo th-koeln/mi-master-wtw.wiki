@@ -31,6 +31,6 @@ Dieser Workshop befasst sich mit dem Thema "Offline im Web". Zu Beginn des Works
 
 * Recherche: 10-15 Stunden
 * Ausarbeitung des Workshops: ca. 5 Stunden
-* Workshop: 2 Stunden (+ eine Stunde als Puffer)
+* Workshop: 90 - 120 Minuten (ca. 1 Stunde Inhalt, Rest Puffer)
 
 **Weitere Links:**
