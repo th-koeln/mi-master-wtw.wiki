@@ -7,3 +7,4 @@
 | Integration von Bildern in der neuen MI-Website | http://bit.ly/2KG0Emw |
 | Shared Styles über mehrere Projekte (Git Repos) | http://bit.ly/2MZIVmJ |
 | CSS Modules in der Praxis einsetzen | http://bit.ly/2MXDaG1 |
+| Isometrische Grafiken für die MI Website | http://bit.ly/2MXG0uH |
