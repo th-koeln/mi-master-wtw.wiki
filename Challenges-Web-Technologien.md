@@ -6,3 +6,4 @@
 | Integration einer clientseitigen Suche in die neue MI-Website | http://bit.ly/2KJ9T5l |
 | Integration von Bildern in der neuen MI-Website | http://bit.ly/2KG0Emw |
 | Shared Styles über mehrere Projekte (Git Repos) | http://bit.ly/2MZIVmJ |
+| CSS Modules in der Praxis einsetzen | http://bit.ly/2MXDaG1 |
