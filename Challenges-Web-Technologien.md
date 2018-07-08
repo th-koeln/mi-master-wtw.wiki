@@ -4,3 +4,4 @@
 | Markdown Support in (Jekyll) *.html Files | https://classroom.github.com/a/QNQAupiz |
 | Responsive Images | https://classroom.github.com/a/PZ7uyGnJ |
 | Integration einer clientseitigen Suche in die neue MI-Website | http://bit.ly/2KJ9T5l |
+| Integration von Bildern in der neuen MI-Website | http://bit.ly/2KG0Emw |
