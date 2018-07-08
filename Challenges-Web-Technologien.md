@@ -1,4 +1,3 @@
-## Sascha
 | Thema | URL |
 | :--- | :--- |
 | Build-Prozess via Travis CI | https://classroom.github.com/a/lvtQ3bIB |
