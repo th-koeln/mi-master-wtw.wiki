@@ -21,7 +21,6 @@ In diesem Workshop wird auf die Authentifizierungs- und Autorisierungsmethoden B
 * Erste Erfahrungen mit node.js/API-Entwicklung
 * bestenfalls Browser Google Chrome (Version >64)
 * Computer/Mac
-* Facebook-Account
 
 **Bewertungskriterien:**
 
