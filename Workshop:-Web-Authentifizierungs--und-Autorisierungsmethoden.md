@@ -20,6 +20,7 @@ In diesem Workshop wird auf die Authentifizierungs- und Autorisierungsmethoden B
 * Grundkenntnisse in der Konsole (cd, touch, mkdir...)
 * Erste Erfahrungen mit node.js/API-Entwicklung
 * bestenfalls Browser Google Chrome (Version >64)
+* Cocoa Rest Client/Postman
 * Computer/Mac
 
 **Bewertungskriterien:**
