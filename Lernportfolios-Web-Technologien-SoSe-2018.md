@@ -1,4 +1,4 @@
-Hier bitte die realisierten Challenges, Vorträge, Researchs, etc. eintragen.
+Hier bitte die realisierten Challenges, Vorträge, Researchs, etc. eintragen. Insgesamt sollten Challenges und Workshops insgesamt nicht mehr als 120 Stunden Workload verbrauchen. Bewertet werden nachher, neben der mündlichen Prüfung, Challenges und Workshops im Wert von ca. 100 Stunden Workload. Wir würden dann nach der mündlichen Prüfung verhandeln, welche das sind. Die Challenges müssen bis zum 14.09. abgeschlossen sein.
 
 ## Sascha
 | Thema | Typ | URL | eingesetzter Workload |
