@@ -5,7 +5,7 @@ Hier bitte die realisierten Challenges, Vorträge, Researchs, etc. eintragen. In
 | :--- | :--- | :--- | :--- |
 | Generic Sensor API | Workshop | http://bit.ly/2slgwit | 22 |
 | Build-Prozess via Travis CI | Challenge | http://bit.ly/2smv2pR | 5 |
-| Offline im Web | Workshop |  | 25 |
+| Offline im Web | Workshop | https://bit.ly/2AOGzFU | 25 |
 | Responsive Images | Challenge | | |
 | Integration einer clientseitigen Suche in die neue MI-Website | Challenge | | |
 
