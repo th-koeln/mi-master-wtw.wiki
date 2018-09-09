@@ -18,10 +18,10 @@
 |Generic Sensor API Workshop|http://bit.ly/2MYP1nu|
 |Offline im Web|http://bit.ly/2MVIsC6|
 | CSS3: Grids & Custom Properties | http://bit.ly/2MFCtkS |
+| Web-Authentifizierungs- und Autorisierungsmethoden | https://bit.ly/2oTk6Ph |
 
 ## Tutorials
 | Thema | URL |
 | :--- | :--- |
 | W3C Payment Request API | http://bit.ly/2shMFHm |
-
 
