@@ -15,3 +15,4 @@ Hier bitte die realisierten Challenges, Vorträge, Researchs, etc. eintragen. In
 | W3C Payment Request API | Tutorial | http://bit.ly/2shMFHm | 23 |
 | Build-Prozess via Travis CI | Challenge | http://bit.ly/2smvVPd | 12 |
 | Web-Authentifizierungs- und Autorisierungsmethoden | Workshop | https://bit.ly/2oTk6Ph | 21 |
+| Integration einer clientseitigen Suche in die neue MI-Website | Challenge | | 15 |
