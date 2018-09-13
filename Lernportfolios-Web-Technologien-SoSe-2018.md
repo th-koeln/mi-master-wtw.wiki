@@ -16,3 +16,4 @@ Hier bitte die realisierten Challenges, Vorträge, Researchs, etc. eintragen. In
 | Build-Prozess via Travis CI | Challenge | http://bit.ly/2smvVPd | 12 |
 | Web-Authentifizierungs- und Autorisierungsmethoden | Workshop | https://bit.ly/2oTk6Ph | 21 |
 | Integration einer clientseitigen Suche in die neue MI-Website | Challenge | | 15 |
+| Living Styleguide | Challenge | | 17 |
