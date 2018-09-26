@@ -8,7 +8,7 @@ Hier bitte die realisierten Challenges, Vorträge, Researchs, etc. eintragen. In
 | Offline im Web | Workshop | https://bit.ly/2AOGzFU | 25 |
 | Responsive Images | Challenge | https://bit.ly/2KvJKSF | 24 |
 | Integration einer clientseitigen Suche in die neue MI-Website | Challenge | https://bit.ly/2QLfqHV | 30 |
-| CSS-Modules | Challenge | | 14 |
+| CSS-Modules | Challenge | https://bit.ly/2IhnSLb | 14 |
 
 ## Anatol
 | Thema | Typ | URL | eingesetzter Workload |
