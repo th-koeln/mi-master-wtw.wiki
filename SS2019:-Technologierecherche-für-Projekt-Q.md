@@ -1,3 +1,18 @@
+Ausgerichtet auf das «Projekt Q» wird in der ersten Phase des Moduls eine Technologierecherche durchgeführt. Diese zahlt ein auf folgende Kompetenzbereiche des Moduls:
+- Strukturierung und Initialisierung eines Web-Projekts (structure)
+- Technische Ausrichtung eines Web-Projekts (direction)
+- Technologiescouting (perspectives)
+
+Dafür wurden im Team Themencluster gebildet und mit Themen, Technologien und Keywords ausgestattet. Jedes Teammitglied erarbeitet für sein Themencluster relevantes Know-how und stellt selbiges in zwei Stufen dem Team zur Verfügung:
+
+### Stufe 1: Snapshots/ Kurzvorträge zum aktuellen Stand
+Kurzvortrag (max. 7 Minuten) zum Stand der Recherche. Bitte nicht nur eine Übersicht geben, sondern auch konkrete Learnings ans Team weiter geben. Am Ende bitte drei bis fünf offene Fragen formulieren. Bitte keine Powerpoint oder sonstige Präsentationen verwenden, sondern den Stand ausschließlich via Wiki vorstellen. Dazu finden Sie unter [Themen](#Themen) eine entsprechende Liste mit den Links zur jeweiligen Wikiseite.
+
+### Stufe 2: Vortrag/ Workshop mit den finalen Ergebnissen
+
+
+## Themen
+
 | Name | Thema |
 |---|---|
 Alamdar Javad | [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit)
