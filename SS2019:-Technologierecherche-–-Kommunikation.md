@@ -9,7 +9,7 @@ revealOptions:
 types: welcome, assignment
 ---
 
-slide-is:welcome
+<!-- slide-is:welcome -->
 # Web Technologien
 Im Schwerpunkt "Weaving the Web"
 
