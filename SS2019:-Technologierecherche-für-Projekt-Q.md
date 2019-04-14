@@ -8,9 +8,15 @@ Dafür wurden im Team Themencluster gebildet und mit Themen, Technologien und Ke
 ### Stufe 1: Snapshots/ Kurzvorträge zum aktuellen Stand
 Kurzvortrag (max. 7 Minuten) zum Stand der Recherche. Bitte nicht nur eine Übersicht geben, sondern auch konkrete Learnings ans Team weiter geben. Am Ende bitte drei bis fünf offene Fragen formulieren. Bitte keine Powerpoint oder sonstige Präsentationen verwenden, sondern den Stand ausschließlich via Wiki vorstellen. Dazu finden Sie unter [Themen](#Themen) eine entsprechende Liste mit den Links zur jeweiligen Wikiseite.
 
-### Stufe 2: Vortrag/ Workshop mit den finalen Ergebnissen
+### Stufe 2: Vortrag mit den finalen Ergebnissen
+Die finalen Ergebnisse werden in einem 20-minütigen Vortrag am 30. April oder 07. Mai vorgestellt. Auch hier bitte keine Powerpoint oder sonstige Präsentationen verwenden, sondern den Stand ausschließlich via Wiki vorstellen. Dazu finden Sie unter [Themen](#Themen) eine entsprechende Liste mit den Links zur jeweiligen Wikiseite. Weitere Informationen, Quellen und Ähnliches bitte auch hierüber einstellen.
 
+## Bewertung
 
+Die Technologierecherche wird Teil des [individuellen Lernportfolios](https://th-koeln.github.io/mi-master-wtw/web-technologien/#individuelles-lernportfolio) und kann am Ende mit in die Bewertung genommen werden. Dabei gelten folgende Rahmenbedingungen:
+- angesetzter Workload: 30 Stunden
+- Bewertungskrtierien: [Vortrag](https://th-koeln.github.io/mi-master-wtw/formate/#vortrag-recherche)
+ 
 ## Themen
 
 | Name | Thema |
