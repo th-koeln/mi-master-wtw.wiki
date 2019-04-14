@@ -12,6 +12,8 @@ Selbach	Yannik
 Shekhovtsova	Oleksandra
 
 ## Themen
+[[https://github.com/th-koeln/mi-master-wtw/blob/master/material/wiki/IMG_2980.jpg]]
+[[https://github.com/th-koeln/mi-master-wtw/blob/master/material/wiki/IMG_2981.jpg]]
 [[https://github.com/th-koeln/mi-master-wtw/blob/master/material/wiki/IMG_2982.jpg]]
 [[https://github.com/th-koeln/mi-master-wtw/blob/master/material/wiki/IMG_2983.jpg]]
 [[https://github.com/th-koeln/mi-master-wtw/blob/master/material/wiki/IMG_2984.jpg]]
