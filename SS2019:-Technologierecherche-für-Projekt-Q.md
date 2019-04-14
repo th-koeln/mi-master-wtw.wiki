@@ -1,10 +1,10 @@
 | Name | Thema |
 |---|---|
 Alamdar Javad | 
-Bräunsbach Florian
+Bräunsbach Florian | [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker)
 Cheikh Rouhou Rami
 Dubbert	Dennis
-Faske	Mario
+Faske	Mario | [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing)
 Mokni	Habib
 Plettlinger	Dennys
 Seetohul, Vimal Darius | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)
