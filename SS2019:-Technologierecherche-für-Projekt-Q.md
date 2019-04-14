@@ -1,13 +1,13 @@
 | Name | Thema |
 |---|---|
-Alamdar Javad
+Alamdar Javad | 
 Bräunsbach Florian
 Cheikh Rouhou Rami
 Dubbert	Dennis
 Faske	Mario
 Mokni	Habib
 Plettlinger	Dennys
-Seetohul	Vimal Darius
+Seetohul, Vimal Darius | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)
 Selbach	Yannik
 Shekhovtsova	Oleksandra
 
