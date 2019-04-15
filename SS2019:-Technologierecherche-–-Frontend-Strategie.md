@@ -52,3 +52,6 @@ Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-M
 ### Application Shell Architektur
 
 Die Application Shell Architektur trennt den Inhalt von der statischen Navigation um den Nutzer die Benutzeroberfläche ebenfalls in einem Offline-Zustand oder bei einer schlechten Internetverbindung unmittelbar zur Verfügung zu stellen. Dabei wird die Benutzeroberfläche unmittelbar nach der Installation des Service Workers dem Cache hinzugefügt.
+
+![](https://user-images.githubusercontent.com/49209272/56160343-46a72300-5fc7-11e9-8c22-e413571b4008.png)
+Quelle: 
