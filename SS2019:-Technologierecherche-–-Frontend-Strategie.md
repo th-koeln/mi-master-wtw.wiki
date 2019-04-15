@@ -14,5 +14,18 @@ _„A PWA is a website running in a browser that will progressvely add more feat
 Das Ziel von PWAs ist die Benutzererfahrung von Web Apps/Webseiten zu verbessern, indem dem Nutzer natives Verhalten der App zur Verfügung gestellt wird. Ebenfalls ein Ziel von PWAs ist eine einzige Codebasis zu besitzen, um die Entwicklung für alle Plattformen abzudecken, damit die PWA in Zukunft auch als Alternative zu Native Apps entwickelt und genutzt werden, um den Aufwand und die daraus resultierenden Entwicklungskosten zu reduzieren.
 
 ## Eigenschaften
+Mozilla.org führt eine Abbildung auf, die die Eigenschaften von PWAs aufzeigt:
 
 ![](https://user-images.githubusercontent.com/49209272/56157564-1f008c80-5fc0-11e9-953f-0a61d424f024.png)
+Quelle: https://developer.mozilla.org/de/docs/Web/Progressive_web_apps
+
+### **Realisierung der Eigenschaften**
+
+| Eigenschaft  | Technische Komponente(n) |
+| ------------- | ------------- |
+| Homescreen-Installation  | Web App Manifest  |
+| Offline  | Service Worker/Application Shell Architektur  |
+| Progressive  | JavaScript (Feature Detection) |
+| Benachrichtigung  | Service Worker/Notifications API  |
+| Responsive  | Web-Technologien  |
+| Sicher  | HTTPS |
