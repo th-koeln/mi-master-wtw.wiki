@@ -1,11 +1,11 @@
 ## Alamdar Javad
 | Thema | Aufwand (Std.) | Bewertung?  |
-|---|---|---|
+|!--|---|---|
 Technologierecherche für Projekt Q zum Thema [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit)| 30
 
 ## Florian Bräunsbach
 | Thema | Aufwand (Std.) | Bewertung?  |
-|---|---|---|
+|!--|---|---|
 Technologierecherche für Projekt Q zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 30 
 
 ## Rami Cheikh Rouhou
