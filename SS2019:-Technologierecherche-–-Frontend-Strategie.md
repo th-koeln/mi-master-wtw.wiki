@@ -38,4 +38,12 @@ Quelle: https://developer.mozilla.org/de/docs/Web/Progressive_web_apps
 Das Web App Manifest enthält Informationen über eine Anwendung in einer JSON-Datei
 
 ![](https://user-images.githubusercontent.com/49209272/56158542-98997a00-5fc2-11e9-880a-94f4a29a898b.png)
+
 Quelle: https://developers.google.com/web/fundamentals/web-app-manifest/
+
+### Service Worker
+
+Ein Service Worker ist ein Skript, dass separat vom Browser läuft. Service Worker befinden sich dabei zwischen Web Apps, bzw. dem Webbrowser und dem Netzwerk und fungieren hierbei im Wesentlichen als Vermittler. Dabei werden sie in einem separaten Thread abgrenzend von der Benutzeroberfläche ausgeführt. Wird eine Web App geschlossen läuft der Service Worker im Hintergrund weiter.
+Mit dem Service Worker sollen insbesondere Ressourcen dem Cache hinzugefügt werden, damit diese bei einem Offline-Zustand geladen werden. Als Alternative kann der Service Worker ebenfalls Ressourcen über das Netzwerk anfragen und anschließend dem Cache hinzugefügt werden.
+
+  
