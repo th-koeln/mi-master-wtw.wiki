@@ -15,3 +15,4 @@ Das Ziel von PWAs ist die Benutzererfahrung von Web Apps/Webseiten zu verbessern
 
 ## Eigenschaften
 
+![](https://user-images.githubusercontent.com/49209272/56157564-1f008c80-5fc0-11e9-953f-0a61d424f024.png)
