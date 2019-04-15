@@ -55,3 +55,12 @@ Die Application Shell Architektur trennt den Inhalt von der statischen Navigatio
 
 ![](https://user-images.githubusercontent.com/49209272/56160343-46a72300-5fc7-11e9-8c22-e413571b4008.png)
 Quelle: https://developers.google.com/web/fundamentals/architecture/app-shell
+
+### PWAs testen
+...
+
+### Vorteile für Anbieter?
+* Vereinfachte Updates aufgrund einer einzelnen Plattform
+* Schnellere, einfachere und kostengünstigere Entwicklung
+* App-Store unabhängig
+* ...
