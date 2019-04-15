@@ -1,15 +1,43 @@
 ## Alamdar Javad
-| Thema | Aufwand (Std.) |  |
+| Thema | Aufwand (Std.) | Bewertung?  |
 |---|---|---|
-[Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit)|
+Technologierecherche für Projekt Q zum Thema [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit)| 30
 
+## Florian Bräunsbach
+| Thema | Aufwand (Std.) | Bewertung?  |
+|---|---|---|
+Technologierecherche für Projekt Q zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 30 
 
-Bräunsbach, Florian | [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker)
-Cheikh Rouhou, Rami | [Design System](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Design-%E2%80%93-System)
-Dubbert, Dennis
-Faske, Mario | [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing)
-Huschke, Sabine | 
-Mokni, Habib | [E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce)
-Plettlinger, Dennys | [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie)
-Seetohul, Vimal Darius | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)
-Shekhovtsova, Oleksandra | [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks)
+## Rami Cheikh Rouhou
+| Thema | Aufwand (Std.) | Bewertung?  |
+|---|---|---|
+Technologierecherche für Projekt Q zum Thema [Design System](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Design-%E2%80%93-System) | 30
+
+## Dennis Dubbert
+
+## Mario Faske
+| Thema | Aufwand (Std.) | Bewertung?  |
+|---|---|---|
+Technologierecherche für Projekt Q zum Thema [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing) | 30 
+
+## Sabine Huschke
+
+## Habib Mokni
+| Thema | Aufwand (Std.) | Bewertung?  |
+|---|---|---|
+Technologierecherche für Projekt Q zum Thema [E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce) | 30
+
+## Dennys Plettlinger
+| Thema | Aufwand (Std.) | Bewertung?  |
+|---|---|---|
+Technologierecherche für Projekt Q zum Thema [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie) | 30
+
+## Vimal Darius Seetohul
+| Thema | Aufwand (Std.) | Bewertung?  |
+|---|---|---|
+Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 30
+
+## Oleksandra Shekhovtsova
+| Thema | Aufwand (Std.) | Bewertung?  |
+|---|---|---|
+Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 
