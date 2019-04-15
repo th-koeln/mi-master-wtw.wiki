@@ -37,3 +37,5 @@ Quelle: https://developer.mozilla.org/de/docs/Web/Progressive_web_apps
 
 Das Web App Manifest enthält Informationen über eine Anwendung in einer JSON-Datei
 
+![](https://user-images.githubusercontent.com/49209272/56158542-98997a00-5fc2-11e9-880a-94f4a29a898b.png)
+Quelle: https://developers.google.com/web/fundamentals/web-app-manifest/
