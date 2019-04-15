@@ -1,6 +1,7 @@
 # Progressive Web App
 ***
 
+
 ## Intro
 
 PWA ist eine App-Strategie und eine Zusammensetzung aus den Stärken von Native Apps und Web Apps. Dabei werden die vorhandenen Techniken, wie die Realisierung der Offline-Nutzung oder der Installation auf dem Homescreen implementiert. 
@@ -9,9 +10,11 @@ PWAs werden üblicherweise mit den Web-Technologien HTML, CSS und JavaScript ent
 
 _„A PWA is a website running in a browser that will progressvely add more features based on compatibility. The features involve using serivce workers for offline usage, optional web push notification, and letting the user install the web app in the home screen through the manifest“_ Quelle: Firtman, M. (2016). High Performance Mobile Web: Best practices for optimizing mobile web apps.
 
+
 ## Ziel
 
 Das Ziel von PWAs ist die Benutzererfahrung von Web Apps/Webseiten zu verbessern, indem dem Nutzer natives Verhalten der App zur Verfügung gestellt wird. Ebenfalls ein Ziel von PWAs ist eine einzige Codebasis zu besitzen, um die Entwicklung für alle Plattformen abzudecken, damit die PWA in Zukunft auch als Alternative zu Native Apps entwickelt und genutzt werden, um den Aufwand und die daraus resultierenden Entwicklungskosten zu reduzieren.
+
 
 ## Eigenschaften
 Mozilla.org führt eine Abbildung auf, die die Eigenschaften von PWAs aufzeigt:
@@ -29,3 +32,8 @@ Quelle: https://developer.mozilla.org/de/docs/Web/Progressive_web_apps
 | Benachrichtigung  | Service Worker/Notifications API  |
 | Responsive  | Web-Technologien  |
 | Sicher  | HTTPS |
+
+### Web App Manifest
+
+Das Web App Manifest enthält Informationen über eine Anwendung in einer JSON-Datei
+
