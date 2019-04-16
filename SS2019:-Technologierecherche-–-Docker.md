@@ -109,7 +109,7 @@ deploy:
 
 ## Fragen
 
-1. Wie lassen sich Docker Container im Projekt nutzen?
+1. Wie lassen sich Docker Container im Projekt nutzen und ausführen?
 2. Wie funktioniert das Networking mit Docker?
 3. Wie funktioniert die persistente Speicherung von Daten mit Docker?
 4. Wie lässt sich CI/CD in Kombination mit Docker einsetzen?
