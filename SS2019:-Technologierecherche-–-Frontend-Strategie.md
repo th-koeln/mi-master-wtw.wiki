@@ -64,3 +64,17 @@ Quelle: https://developers.google.com/web/fundamentals/architecture/app-shell
 * Schnellere, einfachere und kostengünstigere Entwicklung
 * App-Store unabhängig
 * ...
+
+***
+# React
+***
+
+## Intro
+
+React ist eine JavaScript-Bibliothek und ein komponentenorientierter Ansatz zum Erstellen von Benutzeroberflächen. React wird unter anderem von Facebook, Instagram oder AirBnB verwendet. React machte schnell auf sich aufmerksam wegen seines virtuellen DOMs und der Renderingperformanz.
+Die Motivation hinter React war es, seinen Frontendcode leichter darstellbar und besser wartbar zu machen.
+
+Mit React können zusammensetztbare UI-Komponenten erstellt werden. Diese Komponenten enthalten eine XML/HTML-Ähnliche Syntax. Dabei reagieren die einzelnen Komponenten auf Datenänderungen. Durch die Datenänderungen werden die Komponenten in einen neuen Zustand gebracht und erhalten neue Daten.
+
+## Bestandteile von React
+
