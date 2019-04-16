@@ -82,7 +82,7 @@ Mit React können zusammensetztbare UI-Komponenten erstellt werden. Diese Kompon
 
 ## Erstellung einer React-Komponente
 
-
+![](https://user-images.githubusercontent.com/49209272/56195420-3af24580-6035-11e9-94b7-7977918ae78c.png)
 
 Eines der stärksten Features von React ist die Komponentenzusammensetzung, was auch als component composition bezeichnet wird. Durch dieses Feature ist es möglich das UI in kleine unabhängige Komponenten aufzuteilen.
 
