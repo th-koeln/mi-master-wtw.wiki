@@ -77,4 +77,12 @@ Die Motivation hinter React war es, seinen Frontendcode leichter darstellbar und
 Mit React können zusammensetztbare UI-Komponenten erstellt werden. Diese Komponenten enthalten eine XML/HTML-Ähnliche Syntax. Dabei reagieren die einzelnen Komponenten auf Datenänderungen. Durch die Datenänderungen werden die Komponenten in einen neuen Zustand gebracht und erhalten neue Daten.
 
 ## Bestandteile von React
+* Komponentenarchitektur
+* Virtueller DOM
+
+## Erstellung einer React-Komponente
+
+
+
+Eines der stärksten Features von React ist die Komponentenzusammensetzung, was auch als component composition bezeichnet wird. Durch dieses Feature ist es möglich das UI in kleine unabhängige Komponenten aufzuteilen.
 
