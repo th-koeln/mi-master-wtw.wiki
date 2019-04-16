@@ -56,6 +56,30 @@ rateProduct(productId: ID!, customerId: ID!, score: Int!, comment: String!) : Ra
 Beispiel eines GraphQL-Schemas für einen Webshop  
 Quelle: [Einführung in GraphQL - JAXEnter](https://jaxenter.de/einfuehrung-in-graphql-71048)
 
+### GraphQL-Client
+
+* Client spezifiziert auf welcher Ebene eine Entität abgefragt wird (leicht SQL-ähnlich)  
+
+Beispiel:  
+Shopping Cart-> Items  
+Desktop alle Produktinformationen  
+Mobile eine Teilmenge (Bsp nur Titel, Bild und Preis)  
+
+### GraphQL-Server
+
+* Server spezifiert welche Entitäten vorhanden sind, wie diese zusammenhängen und wer auf diese zugreifen darf.
+
+Resolver implementieren. Bsp: Wie kommt man von Carts zu Items? (REST-Schnittstelle im Hintergrund - nur einen Endpoint mit einer GraphQL Library)
+
+**Backend einmal bauen** Es muss nichts geändert werden, bei einem REST-Ansatz schon. Reduziert die Abstimmungsaufwände erheblich!
+
+Eher untypisch mehrere Microservices direkt mit einem Client anzufragen (Gateway-Lösung)
+
+### Service-zu-Service Kommunikation
+REST-Schnittstellen vermeiden. An dieser Stelle eher GraphQL mit einer WebSocket/MessageQueue-Verbindung (als Broker) verwenden. Man formuliert per GraphQL die Query im Payload. Pro Service gibt es einen GraphQL-Endpoint.
+
+Spezielle HTTP basierten Features und Authetifikation trotzdem auf REST-Endpoints auslagern.
+
 ## Fragen
 
 * GraphQL Server auch als API-Gateway?
