@@ -1,0 +1,36 @@
+##  Intro
+E-Commerce wird als Electronic Commerce bezeichnet, was übersetzt nichts anderes als elektronischer Handel heisst. Der elektronische Handel findet im Internet `(www)` statt, wobei hier nicht zwischen dem klassischen oder mobilen Internet differenziert wird.\
+E-Commerce ist der elektronische Handel, der vom Rechner, Smartphone oder Tablet getätigt wird und darüber hinaus nicht nur den `Verkaufsprozess `als solches meint, sondern eben auch die Dinge, die dazu gehören – wie `Service`, `Zahlungsprozess`, etc.
+Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Customer)` und `B2B Business (Business-to-Business)`, da teilweise unterschiedliche Anforderungen an die unterschiedlichen Zielgruppen bestehen.
+
+![ecommerce](https://ibb.co/ZhDktTL)
+
+## Ziele
+* Neue Regionale Kunden zu erreichen.
+* Die Kosten für die Kundenbetreuung zu senken. (Einige Komponenten der digitalen Erfahrung - wie `Entdeckung`, `Bewertung `und `Unterstützung `- können kostengünstiger sein und bessere Ergebnisse liefern als herkömmliche Bereitstellungsmechanismen.)
+* Ein differenziertes `Customer Experience` zu schaffen, um `Marktanteile` zu gewinnen.
+
+### User Experience Hierarchy of Needs
+![UXHierarchy](https://ibb.co/2dZgKHf)
+
+### User shopping behavior diagram
+![UserShoppingBehaviour](https://ibb.co/9qrkxkf)
+
+## Die wichtigsten Teile von UX für den E-Commerce
+* The `First Impression`
+* Collections of Filterable Items with Product Selection Tools
+* Having a `System` in Place to Bring `Users` Back
+(E-Mail-Marketing-Software / Neue Angebote / Verkauf mit Countdown-Timer / Kostenloser Versand für eine bestimmte Menge an gekauften Produkten)
+* Showing `Credibility` and `Customer Satisfaction` (Bewertungen und Überprüfungen)
+* Offering `Quick Customer Service Tabs` 
+* Fast`Singin/login Process`
+* A Pleasant `User Experience` _after_ Purchasing Has Been Made
+* Clear, Beautiful `Images` with _Quick Loading_
+
+## Sicherheitstools
+folgt
+
+## Fragen
+Welche Elemente der Kaufreise werden digital ermöglicht? \
+Wie man Besucher zum Kauf verführt?\
+Was ist besser für eine E-Commerce-Website: Cloud Hosting oder Webhosting? \
