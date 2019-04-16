@@ -47,4 +47,9 @@ Quelle: [Einführung in GraphQL - JAXEnter](https://jaxenter.de/einfuehrung-in-g
 
 ## Fragen
 
+## Fragen
+
 * GraphQL Server auch als API-Gateway?
+* (Geringe) Nutzlast bei der Übertragung von Medien (Produktbilder) bei der Verwendung von GraphQL?
+* Kollaboratives Arbeiten der Erzeuger ermöglichen mithilfe von asynchroner Kommunikation (Websockets)?
+* HTTPS verwenden: wo werden die Microservices deployed?
