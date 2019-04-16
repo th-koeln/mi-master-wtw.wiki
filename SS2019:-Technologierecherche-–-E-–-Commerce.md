@@ -28,7 +28,7 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * Clear, Beautiful `Images` with _Quick Loading_
 
 ## Sicherheitstools
-folgt
+- - -
 
 ## Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
