@@ -3,9 +3,6 @@ E-Commerce wird als Electronic Commerce bezeichnet, was übersetzt nichts andere
 E-Commerce ist der elektronische Handel, der vom Rechner, Smartphone oder Tablet getätigt wird und darüber hinaus nicht nur den `Verkaufsprozess `als solches meint, sondern eben auch die Dinge, die dazu gehören – wie `Service`, `Zahlungsprozess`, etc.
 Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Customer)` und `B2B Business (Business-to-Business)`, da teilweise unterschiedliche Anforderungen an die unterschiedlichen Zielgruppen bestehen.
 
-![ecommerce-website-development-500x500](https://user-images.githubusercontent.com/15965492/56204787-8c580000-6048-11e9-9ddc-8686849f58d3.png)
-
-
 ## Ziele
 * Neue Regionale Kunden zu erreichen.
 * Die Kosten für die Kundenbetreuung zu senken. (Einige Komponenten der digitalen Erfahrung - wie `Entdeckung`, `Bewertung `und `Unterstützung `- können kostengünstiger sein und bessere Ergebnisse liefern als herkömmliche Bereitstellungsmechanismen.)
