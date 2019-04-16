@@ -1,3 +1,15 @@
+# REST in der Praxis
+
+* Heutige Anwendungen nicht ganz Stateless. Session in irgendeiner Art vorhanden.  
+* Keine unterschiedlichen Repräsentationen vorhanden (oft nur XML und/oder JSON)  
+* HATEOAS - nicht wirklich in Verwendung - man muss sich auf eine Semantik einigen  
+* Die meisten Schnittstellen im Web sind nur REST-like  
+* "Endpoint-Hell" mit N*M Endpoints (N = Anzahl der Entitäten, M = CRUD Operationen)  
+* Unterschiedliche Endpoints werden benötigt  (starke Spezialisierung)  
+* " Tatsächliche REST-Konformität würde heutige Front-End-Anwendungen erzwingen, wie SAP-Anwendungen aus dem Jahr 2000 auszusehen."
+
+Quelle: [Working Draft - REST vs. GraphQL](https://workingdraft.de/382/)
+
 # GraphQL
 
 Die ständige Weiterentwicklung von Web-Service-Technologien und Entwicklung von neuen, speziellen Anwendungsfällen entstand der Bedarf für einen neuen API-Ansatz. Facebook entwickelte also im Jahr 2012 aufgrund der Schwächen der bestehenden Architekturstile, wie REST und WSDL, und den derzeitigen Anforderungen GraphQL.
@@ -43,9 +55,6 @@ rateProduct(productId: ID!, customerId: ID!, score: Int!, comment: String!) : Ra
 ```
 Beispiel eines GraphQL-Schemas für einen Webshop  
 Quelle: [Einführung in GraphQL - JAXEnter](https://jaxenter.de/einfuehrung-in-graphql-71048)
-
-
-## Fragen
 
 ## Fragen
 
