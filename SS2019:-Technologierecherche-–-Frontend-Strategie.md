@@ -86,3 +86,12 @@ Mit React können zusammensetztbare UI-Komponenten erstellt werden. Diese Kompon
 ![](https://user-images.githubusercontent.com/49209272/56196129-8ce79b00-6036-11e9-8157-1cd65961cede.png)
 
 Eines der stärksten Features von React ist die Komponentenzusammensetzung, was auch als component composition bezeichnet wird. Durch dieses Feature ist es möglich das UI in kleine unabhängige Komponenten aufzuteilen.
+
+## Virtueller DOM
+
+Für die Performanz ist von Vorteil, unbrauchbare DOM-Manipulationen zu minimieren oder zu vermeiden. Bei Datenänderungen lässt React es so aussehen, als ob die gesamte Seite neu gerendert wird. Dies funktioniert mit dem virtuellen DOM
+
+
+
+Anstatt das reale DOM bei jeder Änderung zu aktualisieren, erstellt React eine virtuelle Struktur, die wie der gewünschte Zustand des DOM aussieht.
+React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zustands der Anwendung verwendet React Algorithmen (diffing-Algorithmus, um das echte DOM mit den virtuellen zu vergleichen. Durch den Vergleich versucht dieser Algorithmus so wenig Veränderungen wie möglich vorzunehmen. Dabei kann der diffing-Algorithmus die Differenz zum realen DOM berechnen und nur den Teil des DOM aktualisieren, der geändert wurde. 
