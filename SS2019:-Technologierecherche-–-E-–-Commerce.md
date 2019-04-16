@@ -27,10 +27,10 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * A Pleasant `User Experience` _after_ Purchasing Has Been Made
 * Clear, Beautiful `Images` with _Quick Loading_
 
-## Sicherheitstools
+## Zahlungsdienstleistungen
 - - -
 
 ## Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
-Wie man Besucher zum Kauf verführt?\
-Was ist besser für eine E-Commerce-Website: Cloud Hosting oder Webhosting? \
+Wie und welche können wir Payment Gateway in die Website integrieren?
+Was ist besser für eine E-Commerce-Website: Cloud Hosting oder Web-hosting?
