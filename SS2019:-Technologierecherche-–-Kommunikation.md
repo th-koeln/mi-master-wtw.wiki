@@ -58,7 +58,7 @@ Quelle: [Einführung in GraphQL - JAXEnter](https://jaxenter.de/einfuehrung-in-g
 
 ### GraphQL-Client
 
-* Client spezifiziert auf welcher Ebene eine Entität abgefragt wird (leicht SQL-ähnlich)  
+* Client spezifiziert auf welcher Ebene eine Entität abgefragt wird (SQL-ähnlich)  
 
 Beispiel:  
 Shopping Cart-> Items  
