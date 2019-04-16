@@ -5,6 +5,7 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 
 ![ecommerce](https://ibb.co/ZhDktTL)
 
+
 ## Ziele
 * Neue Regionale Kunden zu erreichen.
 * Die Kosten für die Kundenbetreuung zu senken. (Einige Komponenten der digitalen Erfahrung - wie `Entdeckung`, `Bewertung `und `Unterstützung `- können kostengünstiger sein und bessere Ergebnisse liefern als herkömmliche Bereitstellungsmechanismen.)
