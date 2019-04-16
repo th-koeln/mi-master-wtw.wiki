@@ -3,7 +3,7 @@ E-Commerce wird als Electronic Commerce bezeichnet, was übersetzt nichts andere
 E-Commerce ist der elektronische Handel, der vom Rechner, Smartphone oder Tablet getätigt wird und darüber hinaus nicht nur den `Verkaufsprozess `als solches meint, sondern eben auch die Dinge, die dazu gehören – wie `Service`, `Zahlungsprozess`, etc.
 Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Customer)` und `B2B Business (Business-to-Business)`, da teilweise unterschiedliche Anforderungen an die unterschiedlichen Zielgruppen bestehen.
 
-![ecommerce](https://ibb.co/ZhDktTL)
+![ecommerce-website-development-500x500](https://user-images.githubusercontent.com/15965492/56204787-8c580000-6048-11e9-9ddc-8686849f58d3.png)
 
 
 ## Ziele
@@ -12,10 +12,12 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * Ein differenziertes `Customer Experience` zu schaffen, um `Marktanteile` zu gewinnen.
 
 ### User Experience Hierarchy of Needs
-![UXHierarchy](https://ibb.co/2dZgKHf)
+![1986880_orig](https://user-images.githubusercontent.com/15965492/56204854-ae518280-6048-11e9-9bce-5bf9e9ac005c.png)
+
 
 ### User shopping behavior diagram
-![UserShoppingBehaviour](https://ibb.co/9qrkxkf)
+<img width="412" alt="3" src="https://user-images.githubusercontent.com/15965492/56204886-bdd0cb80-6048-11e9-82c5-e0768af49330.PNG">
+
 
 ## Die wichtigsten Teile von UX für den E-Commerce
 * The `First Impression`
