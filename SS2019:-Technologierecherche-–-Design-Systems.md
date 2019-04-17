@@ -1,0 +1,6 @@
+# SS2019: Technologierecherche – Design Systems
+## Design System
+Ein Design-System ist eine Reihe von miteinander verbundener Muster und gemeinsamer Praktiken, die kohärent organisiert sind, um den Zweck digitaler Produkte zu erreichen. Muster sind die sich wiederholenden Elemente, die wir kombinieren, um eine Schnittstelle zu schaffen: Dinge wie User Streams, Interaktionen, Buttons, Textfelder, Icons, Farben. Die Praxis ist, wie wir diese Muster erstellen, erfassen, teilen und verwenden möchten, insbesondere wenn wir im Team arbeiten.
+
+## User Experience (UX) Design
+User Experience Design (UXD oder UED) ist der Prozess der Steigerung der Kundenzufriedenheit und-bindung durch die Verbesserung der Benutzerfreundlichkeit, Ease of Use und die Freude an der Interaktion zwischen Kunden und Produkten. Das Design des Nutzererlebnisses umfasst das traditionelle interaktive Design zwischen Mensch und Maschine und erweitert es auf alle Aspekte des Produktes oder der Dienstleistung durch den Sinn der Nutzer. Das Nutzererlebnis ist jede Verbindung zwischen der Person mit einem bestimmten Technologiesystem, einschließlich der Schnittstelle, Grafik, Industriedesign, sowie physische und manuelle Interaktion.
