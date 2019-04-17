@@ -1,4 +1,3 @@
-# SS2019: Technologierecherche – Design Systems
 ## Design System
 Ein Design-System ist eine Reihe von miteinander verbundener Muster und gemeinsamer Praktiken, die kohärent organisiert sind, um den Zweck digitaler Produkte zu erreichen. Muster sind die sich wiederholenden Elemente, die wir kombinieren, um eine Schnittstelle zu schaffen: Dinge wie User Streams, Interaktionen, Buttons, Textfelder, Icons, Farben. Die Praxis ist, wie wir diese Muster erstellen, erfassen, teilen und verwenden möchten, insbesondere wenn wir im Team arbeiten.
 
