@@ -21,14 +21,14 @@ Die Technologierecherche wird Teil des [individuellen Lernportfolios](https://th
 
 | Name | Thema | angesetzter Workload |
 |---|---|---|
-Alamdar Javad | [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit) | 30 Std. |
-Bräunsbach, Florian | [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker)| 30 Std. |
+Alamdar Javad | [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit) | 30 Std. |
+Bräunsbach, Florian | [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker)| 50 Std. |
 Cheikh Rouhou, Rami | [Design System](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Design-%E2%80%93-System)| 30 Std. |
 Dubbert, Dennis | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)| 30 Std. |
-Faske, Mario | [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing)
+Faske, Mario | [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing)| 30 Std. |
 Huschke, Sabine | [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks)| 30 Std. |
 Mokni, Habib | [E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce)| 30 Std. |
-Plettlinger, Dennys | [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie)| 30 Std. |
+Plettlinger, Dennys | [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie)| 50 Std. |
 Seetohul, Vimal Darius | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)| 30 Std. |
 Shekhovtsova, Oleksandra | [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks)| 30 Std. |
 
