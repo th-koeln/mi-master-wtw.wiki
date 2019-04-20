@@ -14,23 +14,23 @@ Die finalen Ergebnisse werden in einem 20-minütigen Vortrag am 30. April oder 0
 ## Bewertung
 
 Die Technologierecherche wird Teil des [individuellen Lernportfolios](https://th-koeln.github.io/mi-master-wtw/web-technologien/#individuelles-lernportfolio) und kann am Ende mit in die Bewertung genommen werden. Dabei gelten folgende Rahmenbedingungen:
-- angesetzter Workload: 30 Stunden
+- angesetzter Workload: siehe Tabelle
 - Bewertungskrtierien: [Vortrag](https://th-koeln.github.io/mi-master-wtw/formate/#vortrag-recherche)
  
 ## Themen
 
-| Name | Thema |
-|---|---|
-Alamdar Javad | [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit)
-Bräunsbach, Florian | [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker)
-Cheikh Rouhou, Rami | [Design System](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Design-%E2%80%93-System)
-Dubbert, Dennis | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)
+| Name | Thema | angesetzter Workload |
+|---|---|---|
+Alamdar Javad | [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit) | 30 Std. |
+Bräunsbach, Florian | [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker)| 30 Std. |
+Cheikh Rouhou, Rami | [Design System](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Design-%E2%80%93-System)| 30 Std. |
+Dubbert, Dennis | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)| 30 Std. |
 Faske, Mario | [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing)
-Huschke, Sabine | [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks)
-Mokni, Habib | [E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce)
-Plettlinger, Dennys | [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie)
-Seetohul, Vimal Darius | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)
-Shekhovtsova, Oleksandra | [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks)
+Huschke, Sabine | [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks)| 30 Std. |
+Mokni, Habib | [E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce)| 30 Std. |
+Plettlinger, Dennys | [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie)| 30 Std. |
+Seetohul, Vimal Darius | [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation)| 30 Std. |
+Shekhovtsova, Oleksandra | [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks)| 30 Std. |
 
 
 ## Themenwand 09.04.2019
