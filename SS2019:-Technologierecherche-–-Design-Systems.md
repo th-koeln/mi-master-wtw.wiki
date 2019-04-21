@@ -14,3 +14,5 @@ Der Kern von UX ist es, dafür zu sorgen, dass die Nutzer in dem, was Sie ihnen 
 * Memorable: The user should be able to return to the product without having to relearn it.
 * Accessible:The Content needs to be accessible to people with disabilities.
 * Credible: Users must trust and believe what you tell them.
+
+![](https://www.influencehealth.com/assets/images/blog/ux-schematic.jpg)
