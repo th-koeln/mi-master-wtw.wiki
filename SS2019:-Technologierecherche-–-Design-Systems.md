@@ -1,6 +1,6 @@
 ## User Experience (UX) Design
 
-User Experience Design (UXD oder UED) ist der Prozess der Steigerung der Kundenzufriedenheit und-bindung durch die Verbesserung der Benutzerfreundlichkeit, Benutzerfreundlichkeit und die Freude an der Interaktion zwischen Kunden und Produkten. 
+User Experience Design (UXD oder UED) ist der Prozess der Steigerung der Kundenzufriedenheit und-bindung durch die Verbesserung der Benutzerfreundlichkeit, Ease of Use und die Freude an der Interaktion zwischen Kunden und Produkten. 
 
 UX Design beinhaltet das traditionelle interaktive Design zwischen Mensch und Maschine und erweitert es auf alle Aspekte des Produktes oder der Dienstleistung, indem es von den Nutzern Sinn dafür hat.
 
