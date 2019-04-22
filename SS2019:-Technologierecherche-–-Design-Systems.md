@@ -4,7 +4,6 @@ User Experience Design (UXD oder UED) ist der Prozess der Steigerung der Kundenz
 
 UX Design beinhaltet das traditionelle interaktive Design zwischen Mensch und Maschine und erweitert es auf alle Aspekte des Produktes oder der Dienstleistung, indem es von den Nutzern Sinn dafür hat.
 
-Der Kern von UX ist es, dafür zu sorgen, dass die Nutzer in dem, was Sie ihnen zur Verfügung stellen, Wert finden.  Es gibt viel Diskussion darüber, was der Hauptzweck von UX ist, aber ich bin immer mit der großen 7 gegangen
 
 ### Was sind die UX Design Grundlage
 * Useful: The content should be original and fulfill a need.
