@@ -6,9 +6,13 @@ Jeder, der schon einmal ein Stück Software geschrieben hat, hat dieses auch ges
 Eine andere Methode sind die "automatisierten Tests". Diese Testen die Software mittels vordefinierten Tests an ausgewählten Stellen im Entwicklungsprozess. Im Gegensatz zu den manuellen Tests können automatisierte Tests auch vor der eigentlichen Entwicklung geschrieben werden. Dieses Vorgehen nennt man Test Driven Development (TDD).
 
 ## Test Driven Development
+Bei diesem Vorgehen erstellt der Entwickler jeweils Tests zu Funktionen bevor diese implementiert werden. Zunächst schlagen die Tests fehl und durch eine korrekte Implementierung der zu testenden Funktion muss der Test positiv werden. Sobald die Tests für die Funktion positiv sind, kann der Code refaktorisiert werden und neue Tests für weitere Funktionen geschrieben werden.
+`assertEquals(5,sample().num_ways(5))`
 
+> TODO
 
 ## Behaviour Driven Development
+Diese Methode erweitert das TDD insofern, dass nicht nur getestet wird, ob eine Funktion korrekt arbeitet, sondern auch welche Tests überhaupt für eine Funktion des Systems notwendig sind. Wie der Name schon sagt, steht bei dieser Methode das Verhalten des Systems in bestimmten Situation im Vordergrund und sollte getestet werden.
 
 # Testing Levels
 
