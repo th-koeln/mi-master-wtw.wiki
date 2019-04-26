@@ -1,3 +1,19 @@
+## Design System 
+
+Die Definitionen des Design Systems umfassen oft die Wörter Librarys, GuideLines, StyleGuide und Visual Lauguage. In der Tat beinhaltet das Design System all diese Aspekte. Es ist eine Referenzbibliothek und ein Leitfaden für die Gestaltung und Entwicklung einer Business-Anwendung, E-Commerce-Website oder jede andere Form von digitalem Produkt oder Dienstleistung. Die Technik-und Konstruktionsteams können Komponenten zeichnen, die bereit sind, in einer gemeinsamen Sprache verwendet und geschrieben zu werden. Der Inhalt des Designsystems hängt von der Identität des Unternehmens und seinem digitalen Ökosystem ab. In der Regel sind jedoch folgende Elemente enthalten:
+
+* UI-Komponenten und-Muster
+* Visuelle Prinzipien rund um die Typografie
+* Farbpaletten und verwandte Regeln
+* Ikonographie und Bilder
+* Gitter zur Strukturierung von Elementen, Leerzeichen, etc. (Rasterlayout)
+* Kommunikationsprinzipien der Marke (Sprache, Ton ...)
+* Wiederverwendbare Benutzeroberfläche Elemente (UI)
+
+
+![](https://cdn-images-1.medium.com/max/800/1*vI3VLuqj0NPUjI6MX25RuQ.jpeg)
+![](https://cdn-images-1.medium.com/max/800/1*jjmTamszwwAq46QgCTBtDg.png)
+
 ## User Experience (UX) Design
 
 User Experience Design (UXD oder UED) ist der Prozess der Steigerung der Kundenzufriedenheit und-bindung durch die Verbesserung der Benutzerfreundlichkeit, Ease of Use und die Freude an der Interaktion zwischen Kunden und Produkten. 
