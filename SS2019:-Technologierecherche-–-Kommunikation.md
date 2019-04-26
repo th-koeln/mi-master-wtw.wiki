@@ -20,6 +20,10 @@ GraphQL ist eine Abfragesprache für APIs und eine serverseitige Laufzeitumgebun
 
 ![graphql](https://user-images.githubusercontent.com/22655464/56164716-95f25100-5fd1-11e9-98e9-5faf1cb0d446.PNG)
 
+GraphQL verfügt über ein Typsystem, welches die Fähigkeiten einer API definiert. Die Typen, welche über die API verfügbar gemacht werden, sind als Schema in der GraphQL (SDL) Schema Definition Language beschrieben. Das Schema dient als Contract zwischen Cleint und Server, um zu beschreiben wie ein Client Daten abrufen kann. Das Schema ermöglicht also eine unabhängige Arbeit am Client und Server, da der Austausch von Datenstrukturen bekannt ist. Frontend-Teams können mithilfe der SDL ihre Anwendungen einfach testen, indem sie die erforderlichen Datenstrukturen nachahmen. Sobald der Server bereit ist, können die Clients den richtigen Server anfragen.
+
+Quelle: [GraphQL vs REST - A comparison](https://www.howtographql.com)
+
 ```
 type Product {
   id: ID!
@@ -79,6 +83,12 @@ Eher untypisch mehrere Microservices direkt mit einem Client anzufragen (Gateway
 REST-Schnittstellen vermeiden. An dieser Stelle eher GraphQL mit einer WebSocket/MessageQueue-Verbindung (als Broker) verwenden. Man formuliert per GraphQL die Query im Payload. Pro Service gibt es einen GraphQL-Endpoint.
 
 Spezielle HTTP basierten Features und Authetifikation trotzdem auf REST-Endpoints auslagern.
+
+## Interessante Features
+
+* GraphiQL
+* GraphCMS (Backend mit Interface (vgl. Wordpress))
+* Graphcool (Backend ohne Interface)
 
 ## Fragen
 
