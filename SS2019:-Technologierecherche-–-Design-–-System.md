@@ -10,7 +10,6 @@ Design Systems umfasst oft die Wörter Librarys, GuideLines, StyleGuide und Visu
 * Kommunikationsprinzipien der Marke (Sprache, Ton ...)
 * Wiederverwendbare Benutzeroberfläche Elemente (UI)
 
-
 ![](https://cdn-images-1.medium.com/max/800/1*vI3VLuqj0NPUjI6MX25RuQ.jpeg)
 
 ## User Experience (UX) Design
@@ -18,15 +17,14 @@ Design Systems umfasst oft die Wörter Librarys, GuideLines, StyleGuide und Visu
 User Experience Design (UXD oder UED) ist der Prozess der Steigerung der Kundenzufriedenheit und-bindung durch die Verbesserung der Benutzerfreundlichkeit, Ease of Use und die Freude an der Interaktion zwischen Kunden und Produkten. 
 UX Design beinhaltet das traditionelle interaktive Design zwischen Mensch und Maschine und erweitert es auf alle Aspekte des Produktes oder der Dienstleistung, indem es von den Nutzern Sinn dafür hat.
 
-
 ### Was sind die UX Design Grundlage
-* Useful: The content should be original and fulfill a need.
-* Usable: The Product must be easy to use.
-* Desirable: Image, identity, brand, and other design elements are used to evoke emotion and appreciation.
-* Learnable: Content needs to be navigable and simple enough to be learned by the user while they are using it.
-* Memorable: The user should be able to return to the product without having to relearn it.
-* Accessible:The Content needs to be accessible to people with disabilities.
-* Credible: Users must trust and believe what you tell them.
+* Nützlich: Der Inhalt sollte originell sein und ein Bedürfnis erfüllen.
+* Verwendbar: Das Produkt muss einfach zu bedienen sein.
+* Wünschenswert: Image, Identität, Marke und andere Gestaltungselemente werden verwendet, um Emotionen und Wertschätzung zu wecken.
+* Learnable: Die Inhalte müssen befahrbar und einfach genug sein, um vom Benutzer während der Nutzung erlernt zu werden.
+* Denkwürdig: Der Nutzer soll zum Produkt zurückkehren können, ohne es neu erlernen zu müssen.
+* Accessible: Der Inhalt muss für Menschen mit Behinderungen zugänglich sein.
+* Credible: Nutzer müssen sich trauen und glauben, was man ihnen sagt.
 
 ![](https://www.influencehealth.com/assets/images/blog/ux-schematic.jpg)
 
