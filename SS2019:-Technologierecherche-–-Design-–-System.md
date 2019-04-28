@@ -1,6 +1,7 @@
 ## Design System 
-Design Systems umfasst oft die Wörter Librarys, GuideLines, StyleGuide und Visual Lauguage. Es ist eine Referenzbibliothek und ein Leitfaden für die Gestaltung und Entwicklung einer Business-Anwendung, E-Commerce-Website oder jede andere Form von digitalem Produkt oder Dienstleistung. Die Technik-und Konstruktionsteams können Komponenten zeichnen, die bereit sind, in einer gemeinsamen Sprache verwendet und geschrieben zu werden. Der Inhalt des Design Systems hängt von der Identität des Unternehmens und seinem digitalen Ökosystem ab. In der Regel sind jedoch folgende Elemente enthalten:
+Design Systems umfasst oft die Wörter Librarys, GuideLines, StyleGuide und Visual Lauguage. Es ist eine Referenzbibliothek und ein Leitfaden für die Gestaltung und Entwicklung einer Business-Anwendung, E-Commerce-Website oder jede andere Form von digitalem Produkt oder Dienstleistung. Die Technik-und Konstruktionsteams können Komponenten zeichnen, die bereit sind, in einer gemeinsamen Sprache verwendet und geschrieben zu werden. Der Inhalt des Design Systems hängt von der Identität des Unternehmens und seinem digitalen Ökosystem ab.
 
+### Elemente eines Design Systems:
 * UI-Komponenten und-Muster
 * Visuelle Prinzipien rund um die Typografie
 * Farbpaletten und verwandte Regeln
