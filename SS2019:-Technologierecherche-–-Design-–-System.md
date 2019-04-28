@@ -34,4 +34,3 @@ UX Design beinhaltet das traditionelle interaktive Design zwischen Mensch und Ma
 * Werden alle Benutzer genau wissen, was jedes Navigationsoffeln bedeutet?
 * Wird der Nutzer verstehen, wie er zu relevanten Inhalten zurückkehren kann?
 * Wissen die Nutzern, wo sie sich auf Ihrer Website befinden und wie sie dorthin gekommen sind?
-* Ist jeder Menüpunkt notwendig, leicht zu finden und an der richtigen Stelle?
