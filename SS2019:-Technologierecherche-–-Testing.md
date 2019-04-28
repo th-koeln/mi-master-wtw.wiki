@@ -7,22 +7,116 @@ Eine andere Methode sind die "automatisierten Tests". Diese Testen die Software 
 
 ## Test Driven Development
 Bei diesem Vorgehen erstellt der Entwickler jeweils Tests zu Funktionen bevor diese implementiert werden. Zunächst schlagen die Tests fehl und durch eine korrekte Implementierung der zu testenden Funktion muss der Test positiv werden. Sobald die Tests für die Funktion positiv sind, kann der Code refaktorisiert werden und neue Tests für weitere Funktionen geschrieben werden.
-`assertEquals(5,sample().num_ways(5))`
 
-> TODO
+**Test:**
+```kotlin
+assertEquals(5, sample().num_ways_bottom_up(4))
+```
+**Zu testender Code:**
+```kotlin
+// Amazon: There's a staircase with N steps, and you can climb 1 or 2 steps at a time. Given N, write a function that 
+// returns the number of unique ways you can climb the staircase. The order of the steps matters.
+
+fun num_ways_bottom_up(n: Int):Int{
+   if(n==0) return 0
+   if(n==1) return 1
+   if(n==2) return 2
+   var bottom_up = IntArray(n+1)
+   bottom_up[0] = 0
+   bottom_up[1] = 1
+   bottom_up[2] = 2
+   for (i in 3..n) {
+       bottom_up[i] = bottom_up[i-1] + bottom_up[i-2]
+   }
+   return bottom_up[n]
+}
+```
+
+Der eigentlich Test für eine Funktion ist, je nach Programmiersprache (hier Kotlin), meist sehr kurz. Dieser Test überprüft nur eine Eingabe auf eine bestimmte Rückgabe. Es werden aber oft auch unterschiedliche Eingaben überprüft. Wichtig ist, dass Tests nicht nur Rückgaben nach bestimmten Eingaben überprüfen, sondern allgemein die Rückgabe einer Funktion beziehungsweise _Unit_ oder das Verhalten verschiedener Komponenten miteinander beziehungsweise zueinander (dazu später mehr).
+
+**Weitere Tests:**
+```kotlin
+assertEquals(1, sample().num_ways_bottom_up(1))
+assertEquals(0, sample().num_ways_bottom_up(0))
+assertEquals(10946, sample().num_ways_bottom_up(20))
+```
 
 ## Behaviour Driven Development
-Diese Methode erweitert das TDD insofern, dass nicht nur getestet wird, ob eine Funktion korrekt arbeitet, sondern auch welche Tests überhaupt für eine Funktion des Systems notwendig sind. Wie der Name schon sagt, steht bei dieser Methode das Verhalten des Systems in bestimmten Situation im Vordergrund und sollte getestet werden.
+Diese Methode erweitert das TDD insofern, dass nicht nur getestet wird, ob eine Funktion korrekt arbeitet, sondern auch welche Tests überhaupt für eine Funktion des Systems notwendig sind. Wie der Name schon sagt, steht bei dieser Methode das Verhalten des Systems in bestimmten Situation im Vordergrund und sollte getestet werden. BDD setzt dabei auf eine ubiquitous (allgegenwärtige) Sprache, so dass eine Kommunikation zwischen Entwicklern oder mit Verantwortlichen, welche nicht das technische Know-How haben, vereinfacht wird. Das Verhalten des Systems wird in Szenarios ausgedrückt, welche Teil einer Story sind, die wiederum eine Funktion des Systems beschreibt.
+
+```
+Story: Account Holder withdraws cash
+```
+```
+As an Account Holder
+I want to withdraw cash from an ATM
+So that I can get money when the bank is closed
+```
+```
+Scenario 1: Account has sufficient funds
+Given the account balance is \$100
+ And the card is valid
+ And the machine contains enough money
+When the Account Holder requests \$20
+Then the ATM should dispense \$20
+ And the account balance should be \$80
+ And the card should be returned
+```
+_Quelle: https://airbrake.io/blog/software-design/behavior-driven-development_
+
+Das System hat die Funktion, dass der Kontoinhaber Geld abheben kann (Story). Mittels Szenarios wird das Verhalten des Systems bei bestimmten Ereignissen oder Zuständen beschrieben. Oft verhält sich das System unterschiedlich, je nach Ereignis oder Zustand. Deshalb können n-viele Szenarios zu einer Story formuliert werden.
+
+```
+Scenario 2: Account has insufficient funds
+Given the account balance is \$10
+ And the card is valid
+ And the machine contains enough money
+When the Account Holder requests \$20
+Then the ATM should not dispense any money
+ And the ATM should say there are insufficient funds
+ And the account balance should be \$20
+ And the card should be returned
+ 
+Scenario 3: Card has been disabled
+Given the card is disabled
+When the Account Holder requests \$20
+Then the ATM should retain the card
+And the ATM should say the card has been retained
+```
+_Quelle: https://airbrake.io/blog/software-design/behavior-driven-development_
+
+Im folgenden Beispiel wird der Vorteil von BDD noch einmal verdeutlicht.
+
+```kotlin
+given("n = 4") {
+    it("should be that sample().num_ways_bottom_up(4) = 5") {
+        assertEquals(5, sample().num_ways_bottom_up(4))
+    }
+```
 
 # Testing Levels
+Beim TDD/BDD wird auf verschiedenen Levels/Ebenen getestet. Auf jeder Ebene wird ein anderer Teil der Software getestet beziehungsweise ein anderer Status des Systems. Dabei haben sich 4 Ebenen etabliert:
+
+![Tssting Levels](https://www.guru99.com/images/1/041318_0535_LevelsofTes1.png)
+
+_Quelle: https://www.guru99.com/levels-of-testing.html_
 
 ## Unit Testing
+Jede Funktion kann als Unit bezeichnet werden und fällt somit unter das Unit Testing. Gemeint ist der kleinste zu testende
+Teil eines Systems.
+
+> Example?
 
 ## Integration Testing
+Auf dieser Ebene wird die Kommunikation beziehungsweise das Verhalten von Komponenten eines Systems untereinander getestet. Aber auch das Testen der Kommunikation mit anderen Services oder Software erfolgt auf dieser Ebene.
+
+> Example?
 
 ## System Testing
+Sobald das System deployed wurde und noch bevor es zum Beispiel dem Kunden übergeben wird, findet auf dieser Ebene ein kompletter System-Test statt. Dabei wird unter anderem die Interaktion aller Komponenten des fertigen Systems getestet. Zudem finden hier auch die Tests für die Performance, Zuverlässigkeit und Sicherheit des Systems statt. Für Web-Applikationen ist zum Beispiel der Load-Test besonders wichtig, da hier festgestellt wird, ob und welche Teile des Systems zu langsam oder, im Falle eines Timeouts, gar nicht geladen werden.
 
 ## Acceptance Testing
+Diese Ebene stellt vor der Auslieferung des Produktes sicher, ob alle Anforderungen des Auftraggebers an das System erfüllt werden. Es gibt zum einen das interne Testen durch Testing-Teams und das externe Testen durch mögliche Nutzer des Systems. 
 
 # Best Practices
 
