@@ -131,12 +131,75 @@ Im Folgenden werden die drei bekannten Naming-Convention-Style Guides vorgestell
 
 **Prinzipien:**
 * Alle CSS-Selektoren bestehen aus lediglich je einer Klasse
-* Es gibt keine id-Selektoren (#header {}) und auch keine Baustein-Selektoren (h2 {})
+* Es gibt keine id-Selektoren (```#header {}```) und auch keine Baustein-Selektoren (```h2 {}```)
 * Verschachtelungen jeglicher Art sind nicht erlaubt
 
 Somit besitzt jeder Selektor die gleiche Spezifität und es entscheidet ausschließlich die Reihenfolge im Quelltext, welche Regel greift.
 
-``
+
+_Beispiel Code ohne BEM_
+
+HTML
+```
+<ul class="navbar">
+    <li><a href="muster1.html">Über uns</a></li>
+    <li><a href="vision.html">Vision</a></li>
+    <li class="active"><a href="kontakt.html">Kontakt</a></li>
+</ul>
+```
+CSS
+```
+ul.navi a {
+    color: #090;
+    text-decoration: none;
+}
+
+ul.navi .active > a {
+    color: #000;
+}
+```
+
+
+_Beispiel Code mit BEM_
+
+HTML
+```
+<ul class="navbar">
+    <li class="navbar__item">
+        <a class="navbar__link" href="ueberuns.html">Über uns</a>
+    </li>
+    <li class="navbar__item">
+        <a class="navbar__link"  href="vision.html">Vision</a>
+    </li>
+    <li class="navbar__item navi__item--active">
+        <a class="navbar__link navbar__link--active" href="kontakt.html">Kontakt</a>
+    </li>
+</ul>
+```
+CSS
+```
+.navbar__link {
+    color: #090;
+    text-decoration: none;
+}
+
+.navbar__link--active {
+    color: #000;
+}
+```
+
+**Basisregeln:**
+* Namen setzen sich aus drei Komponenten zusammen: _**Block, Element und Modifier**_. 
+* **_Blöcke_** bezeichnen eine alleinstehende Einheit von Elementen und hängen somit nicht von anderen Blöcken oder Elementen ab. (```class="navbar"```)
+* Ein **_Element_** ist ein Teil eines Blocks. Jedes Element ist semantisch an seinen Block gebunden. (```class="navbar__item", class="navbar__link"```)
+* Ein **_Modifier_** ist eine Modifizierung eines Blocks oder Elements. ( ```class="navbar__link navbar__link--active"```)
+
+**Vorteile:** 
+* flache Struktur der Klassen (keine Verschachtelungen / Vererbungen, keine IDs oder Tags, kein !important)
+schnelle Übersicht über Kind-Elemente und Modifier
+* Abhängigkeit bzw. Zugehörigkeit von CSS-Klassen bereits im Code erkennbar ```.navbar__item``` hängt von ```.navbar``` ab
+* einfachere Kommunikation innerhalb eines Teams durch Festlegung einer Syntax
+* Wartung und Ergänzung von CSS viel schneller und einfacher
 
 ## SMACSS - Smacks
 [SMACSS](http://smacss.com) - Scalable and Modular Architecture for CSS - ist eine Sammlung von Empfehlung, um CSS organisierter und strukturierter zu schreiben und ist online frei zugänglich. Der Author von SMACSS Jonathan Snook kategorisiert CSS-Regeln um Muster im Code zu kodifizieren und daraufbezogen Regeln für die einzelnen Kategorien zu erstellen. Dadurch wird der CSS-Code und seine Datenstruktur nach Basisregeln, Layoutregeln, Modulregeln und Stateregeln strukturiert.
@@ -258,3 +321,144 @@ Code-Beispiel
 **Themenregeln** (Theme Rules)
 Die optionalen Themenregeln sind ähnlich wie die Zustandsregeln, da sie beschreiben, wie Module oder Layouts aussehen könnten. Die meisten Websites erfordern jedoch keine Thematisierungsebene.
 Hierbei werden durch Variablen das Layout und die Darstellung einer Seite je nach Theme gestaltet.
+
+## OOCSS (Object-Oriented CSS)
+Das OOCSS wurde 2008 von Nicole Sullivan entwickelt. Es nutzt Prinzipien der Object Orientierten Programmierung
+* Decoupling
+* Single Responsibility Prinzip & Seperation of Concerns
+* Encapsulation (für Wiederverwendbarkeit)
+
+**Sepeartion of Structure and Skin**
+Dieses Prinzip besagt, dass Struktur-Regelungen, die für den Nutzer “unsichtbar” sind, von den sichtbaren Elementen getrennt beschrieben werden sollen. Zu den unsichtbaren Elementen zählen Height, Width, Margins, Padding und zu den visuellen Elementen gehören Farbe, Font-Family, Shadows und Gradients.
+
+Code-Beispiel Vorher
+```
+.button {
+    width: 150px;
+    height: 50px;
+    background: #FFF;
+    border-radius: 5px;
+}
+
+.button-2 {
+    width: 150px;
+    height: 50px;
+    background: #000;
+    border-radius: 5px;
+}
+```
+
+Code-Beispiel mit OOCSS
+```
+.button {
+    background: #FFF;
+
+}
+
+.button-2 {
+    background: #000;
+}
+
+.skin {
+    width: 150px;
+    height: 50px;
+    border-radius: 5px;
+}
+```
+
+**Seperation of Container and Content**
+Dieses Prinzip besagt, dass Container vom Inhalt der Seite separiert werden sollen. Inhalt bezeichnet hier Elemente, wie Bilder, Paragraphen und Div-Tags, welche innerhalb anderen Elementen (Containern) eingenistet sind.
+
+Code-Beispiel ohne OOCSS
+```
+#sidebar {
+    padding: 2px;
+    left: 0;
+    margin: 3px;
+    position: absolute;
+    width: 140px;
+}
+
+
+#sidebar .list {
+    margin: 3px;
+}
+
+
+#sidebar .list .list-header {
+    font-size: 16px;
+    color: red;
+}
+
+
+#sidebar .list .list-body {
+    font-size: 12px;
+    color: #FFF;
+    background-color: red;
+}
+
+```
+
+Code-Beispiel mit OOCSS
+```
+
+.sidebar {
+    padding: 2px;
+    left: 0;
+    margin: 3px;
+    position: absolute;
+    width: 140px;
+}
+
+.list {
+    margin: 3px;
+}
+
+.list-header {
+    font-size: 16px;
+    color: red
+}
+
+.list-body {
+    font-size: 12px;
+    color: #FFF;
+    background-color: red;
+}
+
+```
+
+
+**Vorteile** 
+* Applikationsgeschwindigkeit
+* Skalierbarkeit
+* Effizient
+* Wartbarkeit
+* Lesbarkeit
+
+**Nachteile**
+* Anzahl der Klassen, die einem Element hinzugefügt werden
+* Zu viel für kleine Projekte
+* Lernzeit hoch
+
+Quelle: [keycdn](https://www.keycdn.com/blog/oocss)
+
+## CSS-Präprozessoren
+Präprozessoren: Die Verwendung von Stylesheet-Sprachen, wie Sass oder LESS oder Stylus ermöglichen die Verwendung von Variablen, Funktionen und Operatoren, verschachtelten Selektoren sowie sogenannten Mixins und erweitern die CSS-Sprache. 
+
+**Vorteile von Präprozessoren:**
+* CSS wird um die Funktionen ergänzt, die vermisst sind (Variablen, Mixins, Funktionen)
+* Stylesheets werden mehr DRY
+* Zeitersparnis
+* einfachere Wartung & Pflege
+* Bessere Organisation des Codes
+
+
+## Begriffe
+ 
+**Responsive Webdesign:** Responsives Webdesign appelliert daran Webseiten nicht mehr statisch auszuliefern, sonder danach auszurichten, auf welchem Gerät diese geöffnet wird. Der Client - Browser erkennt somit auf welchen Gerät die Seite geöffnet wird und rendert die CSS-Regeln auf verschiedene Elemente anders.
+ 
+**Mobile First:** Beim Mobile First Ansatz besitzt die Darstellung von Webseiten auf mobilen Geräten höchste Priorität. Da mobile Endgeräte immer häufiger für den Verkehr im Netz genutzt werden, sollen Webseiten zuerst für diese Auflösungen optimiert und 
+ 
+**DRY:** Don't repeat yourself. Das Gestaltungsprinzip "Don't repeat yourself' von Andy Hunts und Dave Thomas  besagt, Redundanz zu vermeiden, um die Pflege des Codes zu vereinfachen.
+ 
+**Seperation of Concerns:** SoC ist ein Gestaltungsprinzip zur Trennung eines Computerprogramms in verschiedene Abschnitte, so dass jeder Abschnitt ein eigenes Anliegen behandelt.
