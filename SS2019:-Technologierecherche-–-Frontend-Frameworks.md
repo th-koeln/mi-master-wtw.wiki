@@ -93,6 +93,14 @@ Showcase:
 
 
 ## Bootstrap
+Bootstrap ist ein bekannteste und beliebteste CSS-Framework. Es enthält auf HTML und CSS basierende Gestaltungsvorlagen für Typografie, Formulare, Buttons, Tabellen, Grid-Systeme, Navigations- und andere Oberflächengestaltungselemente sowie zusätzliche, optionale JavaScript-Erweiterungen. Zudem bietet Bootstrap alle Voraussetzungen um responsive Webdesigns zu gestalten, die dann auch auf Smartphones oder Tablets optimal dargestellt werden.
+
+**Kerninformationen:**
+- Entwickelt von Twitter (Marc Otto & Jacob Thornton).
+- Erscheinungsjahr - 2011.
+- Aktuelle Version: 4.3.1.
+- 132,879 Stars in Github.
+- Framework size: 714 KB.
 
 **Vorteile**
 * Große Sammlung von Komponenten 
@@ -107,6 +115,16 @@ Showcase:
 
 ## Bulma
 
+Bulma ist ein freies und Open-Source Frontend-CSS-Framework basierend auf Flexbox. Es enthält auf HTML und CSS basierende Gestaltungsvorlagen für Typografie, Formulare, Buttons, Tabellen, Grid-Systeme, Navigations- und andere Oberflächengestaltungselemente.
+
+**Kerninformationen:**
+- Entwickelt von Jeremy Thomas.
+- Erscheinungsjahr - 2016.
+- Aktuelle Version: 0.7.4.
+- 34,422 Stars in Github.
+- Framework size: 129 KB.
+
+
 **Vorteile**
 * leicht, schneller Laden von Webseite
 * leicht integrierbar in die andere Front-end Frameworks
@@ -117,6 +135,9 @@ Showcase:
 **Nachteile**
 * relativ kleinere Community
 * schwer integrierbar in die Projekten mit BEM oder SMACSS Conventionen
+
+Showcase:
+![wef](https://cdn1.imggmi.com/uploads/2019/4/30/a41bd39276226a9dc83c3c1d11378a6a-full.png)
 
 *******
 
