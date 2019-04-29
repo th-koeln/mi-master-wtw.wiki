@@ -2,15 +2,27 @@
 Design Systems umfasst oft die Wörter Librarys, GuideLines, StyleGuide und Visual Lauguage. Es ist eine Referenzbibliothek und ein Leitfaden für die Gestaltung und Entwicklung einer Business-Anwendung, E-Commerce-Website oder jede andere Form von digitalem Produkt oder Dienstleistung. Die Technik-und Konstruktionsteams können Komponenten zeichnen, die bereit sind, in einer gemeinsamen Sprache verwendet und geschrieben zu werden. Der Inhalt des Design Systems hängt von der Identität des Unternehmens und seinem digitalen Ökosystem ab.
 
 ### Elemente eines Design Systems:
-* UI-Komponenten und-Muster
-* Visuelle Prinzipien rund um die Typografie
-* Farbpaletten und verwandte Regeln
-* Ikonographie und Bilder
-* Gitter zur Strukturierung von Elementen, Leerzeichen, etc. (Rasterlayout)
-* Kommunikationsprinzipien der Marke (Sprache, Ton ...)
-* Wiederverwendbare Benutzeroberfläche Elemente (UI)
+***
+1. **Visual guidelines**:  Sie Zeigen die Regeln rund um Farbe, Typografie, Ikonographie, Bildsprache und Datenvisualisierung.
 
-![](https://cdn-images-1.medium.com/max/800/1*vI3VLuqj0NPUjI6MX25RuQ.jpeg)
+![](https://newflux.fr/wp-content/uploads/2017/10/Design-System-visual-guidelines-700x356.png)
+- Quelle: https://www.futurelearn.com/pattern-library
+***
+2. **Struktur**: Sammelt Regeln für die Strukturierung von Seiten und Modulen, das ansprechende Raster, die Regeln der Abstände, Navigation und Menüs.
+
+![](https://newflux.fr/wp-content/uploads/2017/10/Design-System-structure-700x355.png)
+- Quelle: https://material.io/guidelines/
+***
+3. **Komponenten und Muster**: Gruppieren die primären Komponenten (Atome) einer Web-Plattform: Buttons, Listen, Textfelder, Karten, Toolbars, ToolTips, Selektionskontrolle ..., sowie gängige Muster (Moleküle): Form, Suche, Authentifizierung, Chat, Benachrichtigung .
+
+![](https://newflux.fr/wp-content/uploads/2017/10/Design-System-composant-700x355.png)
+- Quelle: http://www.audi.com/ci/en/guides/user-interface/introduction.html#
+***
+4. **Sprache**: führt die großen Regeln ein, um zu wissen, welchen Ton man annehmen soll, wie man mit den Nutzern spricht, Grammatik, Vokabular, Regeln der Abkürzungen, Präsentation von Daten und Feedback-Texten.
+
+![](https://newflux.fr/wp-content/uploads/2017/10/Design-System-writing-700x355.png)
+- Quelle: https://polaris.shopify.com/
+***
 
 ## User Experience (UX) Design
 
