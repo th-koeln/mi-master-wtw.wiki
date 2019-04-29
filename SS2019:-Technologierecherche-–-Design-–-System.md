@@ -13,7 +13,7 @@ Design Systems umfasst oft die Wörter Librarys, GuideLines, StyleGuide und Visu
 ![](https://newflux.fr/wp-content/uploads/2017/10/Design-System-structure-700x355.png)
 - Quelle: https://material.io/guidelines/
 ***
-3. **Komponenten und Muster**: Gruppieren die primären Komponenten (Atome) einer Web-Plattform: Buttons, Listen, Textfelder, Karten, Toolbars, ToolTips, Selektionskontrolle ..., sowie gängige Muster (Moleküle): Form, Suche, Authentifizierung, Chat, Benachrichtigung .
+3. **Komponenten und Muster**: Gruppieren die primären Komponenten einer Web-Plattform: Buttons, Listen, Textfelder, Karten, Toolbars, ToolTips, Selektionskontrolle ..., sowie gängige Muster: Form, Suche, Authentifizierung, Chat, Benachrichtigung .
 
 ![](https://newflux.fr/wp-content/uploads/2017/10/Design-System-composant-700x355.png)
 - Quelle: http://www.audi.com/ci/en/guides/user-interface/introduction.html#
