@@ -26,13 +26,8 @@ Design Systems umfasst oft die Wörter Librarys, GuideLines, StyleGuide und Visu
 
 ## User Experience (UX) Design
 
-Das UX-Design soll eine Website so denken und gestalten, dass das Nutzererlebnis das bestmögliche ist. Man muss immer noch definieren, was eine gute Nutzererfahrung ist.
+UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Design, das ein anderes Konzept ist und das User Interface Design bedeutet. UX-Design ist eine Disziplin, die die Erwartungen des Nutzers berücksichtigt und antizipiert und eine Website oder Anwendung erstellen muss. Das letzte Ziel ist es, eine zugängliche Website, leicht in der Hand und besonders effektiv zu machen.
 
-### UX-Design und UI-Design
-Die Benutzeroberfläche (UI für die Benutzeroberfläche) ist ein wichtiges Element für eine erfolgreiche Website. Die Gestaltung einer guten Benutzeroberfläche ist kodifiziert und ist im Wesentlichen mit der Zonierung der Seiten sowie mit deren grafischem Erscheinungsbild verbunden (im Gegensatz zu den eingegangenen Ideen ist das Web-Design methodisch und sehr unkünstlerisch). Die Nutzererfahrung geht darüber hinaus: Die Benutzeroberfläche ist nur eine Komponente.
-
-### Was ist das User Experience (UX)?
-Um zu definieren, was eine gute Nutzererfahrung ist, denken Sie nur an die schlechten. Wer hat nicht vor einem stark zerstörten Ort gegewichtet, wo es in den Kategorien nicht zu finden ist? Wie viele von uns werden sofort woanders sehen, wenn eine Fehlermeldung auftaucht? Wer möchte 5 Seiten Formulare ausfüllen, um eine Bestellung bei 20 EUR zu tätigen? Das UX-Design zielt daher darauf ab, an eine Website so zu denken, dass der Nutzer sich wohl fühlt, in Zuversicht, und die Informationen finden kann, die er sucht, während er mit der Website interagieren möchte.
 
 ### Wichtige Elemente des User Experience (UX):
 
