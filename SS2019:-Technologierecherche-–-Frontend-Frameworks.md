@@ -102,6 +102,34 @@ Bootstrap ist ein bekannteste und beliebteste CSS-Framework. Es enthält auf HTM
 - 132,879 Stars in Github.
 - Framework size: 714 KB.
 
+Bootstrap erzielte ein responsives Design durch Einführung der Idee eines 12-Spalten-Grids. Das Framework legt ein Grid über die gesamte Page. Das bedeutet, die gesamte Breite wird in Spalten und die Höhe in Zeilen aufgeteilt. Das Grid hat üblicherweise 12 Spalten. 
+<<image>>
+
+Beispiel Syntax für drei Column Grid.
+```
+<div class="container">
+  <div class="row">
+    <div class="col-md">
+       One of three columns
+    </div>
+   
+    <div class="col-md">
+      One of three columns
+    </div>
+
+    <div class="col-md">
+      One of three columns
+    </div>
+  </div>
+</div>
+```
+Beispiel Syntax für Buttons:
+```
+<button type="button" class="btn btn-outline-primary">Primary</button>
+<a href="#" class="btn btn-secondary btn-lg active" role="button" aria-pressed="true">Link</a>
+<button type="button" class="btn btn-secondary btn-lg" disabled>Button</button>
+```
+
 **Vorteile**
 * Große Sammlung von Komponenten 
 * LESS & SASS Unterstützung
@@ -110,8 +138,11 @@ Bootstrap ist ein bekannteste und beliebteste CSS-Framework. Es enthält auf HTM
 
 **Nachteile**
 * große Datei, in den kleineren Projekten fraglich, ob wirklich alle Bootstrap-Komponenten benötigt werden.
-* UX Monotonie
+* UI/UX Monotonie
 * schwer anpassbar
+
+Showcase:
+
 
 ## Bulma
 
@@ -125,6 +156,9 @@ Bulma ist ein freies und Open-Source Frontend-CSS-Framework basierend auf Flexbo
 - Framework size: 129 KB.
 
 
+Verfügbare Erweiterungen (Extentions):
+z.B Pricing Tables, Timeline, Calendar usw.
+
 **Vorteile**
 * leicht, schneller Laden von Webseite
 * leicht integrierbar in die andere Front-end Frameworks
@@ -137,7 +171,7 @@ Bulma ist ein freies und Open-Source Frontend-CSS-Framework basierend auf Flexbo
 * schwer integrierbar in die Projekten mit BEM oder SMACSS Conventionen
 
 Showcase:
-![wef](https://cdn1.imggmi.com/uploads/2019/4/30/a41bd39276226a9dc83c3c1d11378a6a-full.png)
+
 
 *******
 
