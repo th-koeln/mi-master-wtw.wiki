@@ -119,11 +119,27 @@ Sobald das System deployed wurde und noch bevor es zum Beispiel dem Kunden über
 Diese Ebene stellt vor der Auslieferung des Produktes sicher, ob alle Anforderungen des Auftraggebers an das System erfüllt werden. Es gibt zum einen das interne Testen durch Testing-Teams und das externe Testen durch mögliche Nutzer des Systems. 
 
 # Best Practices
+Es gibt eine Reihe von bewerten Verfahren (best practices) in der Welt der Softwaretests. Aus diesen Verfahren ergeben sich auch ein paar Regeln die es gilt zu beachten. Die folgenden Verfahren setzen sich aus verschiedenen Quellen und eigenen Erfahrungen zusammen.
 
-# Regelwerk
+**Test early and test often**
+Ob nun manuelle oder automatische Tests, frühe Tests und auch eine gewisse Quantität an Tests bietet die Möglichkeit, schon am Anfang eines Entwicklungsprozesses Mängel des Systems zu erkennen.
+Dieser Punkt erübrigt sich, sollte TDD oder BDD als Methode gewählt werden.
+
+**Dont forget edge cases** 
+Tests sollten nicht nur die wahrscheinlichsten Fälle prüfen, sondern auch mögliche fehlerhafte Eingaben der Anfragen. Wenn zum Beispiel eine leeres Array übergeben wird, oder der Nutzer nicht nur Integer Werte eingegeben hat.
+
+**Write understandable tests**
+Besonders bei automatisierten Tests sollten die Tests, ähnlich wie der Code, verständlich für andere Entwickler oder Beiteiligte am Prozess geschrieben werden. Hier hilft der Ansatz des BDD, da so natürlichsprachliche Tests geschrieben werden. 
+
+**Concentrate on critical functions**
+Es ist zeitlich nicht ratsam, für jede Funktion n-viele Tests zu schreiben. Triviale Funktionen wie eine Addition oder ähnlichem bedürfen wenn überhaupt einem einzelnen Test. Kritische Funktionen sollten durch die meisten und ausführlichsten Tests überprüft werden, da diese meist die Integrität und Anforderungen des Systems betreffen.
 
 # Microservices and integration tests
+Aufgrund ihrer unabhängigen Auslieferung gestalltet sich Integration Tests für Microservices aufwändiger. Eine Interaktion in form von Kommunikation mit einem anderen Microservice lässt sich nicht testen wenn der Microservice noch nicht deployed wurde. Eberhard Wolff beschreibt dafür 2 Ansätze.
+_Quelle: https://microservices-buch.de/_
 
-## CI pipeline
+## Reference Environment
+Eine Möglichkeit, die Wolff beschreibt ist das bereitstellen aller Microservices in ihrer aktuellen Version in einer Referenzumgebung. Das Problem was dabei aber entsteht beziehungsweise entstehen kann ist, dass mehrere Teams ihren oder ihre Microserives mit anderen Microservices testen wollen. Hierbei kann es passieren, dass Tests sich gegenseitig beeinflussen und dadurch fehler entstehen. Das heißt, die Teams müssten sich um die Aktualität und Verfügbarkeit ihrer Microservices kümmern, was zusätzliche Ressourcen kostet.
 
-## Stubs and mocks
+## Stubs
+Mit Stubs wird eine Microservice nur simuliert, indem limitierte Funktionen bereitgestellt werden. Ein Stub liefert zum Beispiel nur einen konstanten Wert der getestet werden kann. Wichtig hierbei ist, dass jedes Team einen Stub für seinen Microservice bereitstellt. Zudem sollten alle Stubs die gleiche Technologie verwenden, so dass Teams, welche mehrere Microservices entwickeln, einfacher mehrere Stubs bereitstellen können. Zum Beispiel würde ein Stub Daten eines Nutzers mit einer Bestimmten ID bereitstellen, ohne Datenbankabfrage oder ähnlichem.
