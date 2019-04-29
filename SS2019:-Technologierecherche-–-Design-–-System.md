@@ -31,12 +31,23 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 
 ### Wichtige Elemente des User Experience (UX):
 
-* Das Erscheinungsbild der Seite und ihre Ergonomie (Kohärenz des Designs, Platzierung der Elemente ...)
-* Seine Fähigkeit, den Benutzer über seine Glaubwürdigkeit zu beruhigen (keine Fehler, Identifizierung des Unternehmens, Zeugnisse ...)
-* Die Wirksamkeit der Website: Man muss intuitiv und leicht die gesuchten Informationen finden (interne Suchmaschine, Kategorisierung der Inhalte ...)
-* SEO, das es Nutzern ermöglichen soll, die Seite leicht von Suchmaschinen zu finden oder zu finden
-* Benutzerfreundlichkeit: Zum Beispiel ein reibungsloser Bestellvorgang für einen Online-Shop
-* Die Fähigkeit, sich an die verschiedenen Terminals anzupassen, die von den Nutzern genutzt werden: Handy, Tablet, tragbare, große Bildschirme ...
+* **Useful:** Ihr Inhalt sollte originell sein und ein Bedürfnis erfüllen.
+
+* **Usable:** Das Produkt muss einfach zu bedienen sein.
+
+* **Desirable:** Image, Identität, Marke und andere Gestaltungselemente werden verwendet, um Emotionen hervorzurufen.
+
+* **Learnable:** Die Inhalte müssen befahrbar und einfach genug sein, um vom Benutzer während der Nutzung erlernt zu werden.
+
+* **Mamorable:** Der Benutzer sollte in der Lage sein, zum Produkt zurückzukehren, ohne es neu erlernen zu müssen
+
+* **Accessible:** Inhalte müssen für Menschen mit Behinderungen zugänglich sein.
+
+* **Credible:** Nutzer müssen sich trauen und glauben, was man ihnen sagt.
+
+
+
+
 
 ![](https://www.usabilis.com/wp/wp-content/uploads/2017/02/ux-honeycomb-morville.jpg)
 
