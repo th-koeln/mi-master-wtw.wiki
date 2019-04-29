@@ -29,7 +29,7 @@ Tipp 2- Installieren Sie Antiviren-Software auf Ihrem Computer
 
 Tipp 3- Verwenden Sie Ihre Browser-Sicherheits Tools
 
-Tipp 4- Prüfen Sie jede URLs zweimal
+Tipp 4- Prüfen Sie jede URLS zweimal
 
 Tipp 5- Führen Sie eine Online-Sicherheitsüberprüfung für Websites durch
 
