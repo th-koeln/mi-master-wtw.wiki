@@ -104,7 +104,6 @@ Bootstrap ist ein bekannteste und beliebteste CSS-Framework. Es enthält auf HTM
 - Erscheinungsjahr - 2011.
 - Aktuelle Version: 4.3.1.
 - 132,879 Stars in Github.
-- Framework size: 714 KB.
 
 Bootstrap erzielte ein responsives Design durch Einführung der Idee eines 12-Spalten-Grids. Das Framework legt ein Grid über die gesamte Page. Das bedeutet, die gesamte Breite wird in Spalten und die Höhe in Zeilen aufgeteilt. Standardmäßig verwendet Bootstrap ein 12-spaltiges Raster-Layout mit einer Breite von 1140 Pixel (.container).
 Dabei wird die Rasterbreite entsprechend der Displaygröße via CSS-Breakpoints angepasst.
