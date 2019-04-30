@@ -27,12 +27,15 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * A Pleasant `User Experience` _after_ Purchasing Has Been Made
 * Clear, Beautiful `Images` with _Quick Loading_
 
-## Zahlungsdienstleistungen
-# Payment Gateway : 
-Paypal : ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
+### Zahlungsdienstleistungen
+## Payment Gateway : 
+#Paypal : https://github.com/develodesign/vsf-payment-paypal
+https://vuejsexamples.com/paypal-payment-module-for-vue-storefront/
+ ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
 
-Stripe : 
-Adyen  : https://github.com/sdurighello/team5-adyen-vue
+# Stripe : https://github.com/seanrobenalt/stripe-microservice
+Doc : https://stripe.com/docs/payments/checkout
+# Adyen  : https://github.com/sdurighello/team5-adyen-vue
 
 
 
