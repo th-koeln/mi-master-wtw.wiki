@@ -35,7 +35,7 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 
 * **Usable:** Das Produkt muss einfach zu bedienen sein.
 
-* **Desirable:** Image, Identität, Marke und andere Gestaltungselemente werden verwendet, um Emotionen hervorzurufen.
+* **Desirable:** Image, Identität, Marke und andere Design Elemente werden verwendet, um Emotionen hervorzurufen.
 
 * **Learnable:** Die Inhalte müssen befahrbar und einfach genug sein, um vom Benutzer während der Nutzung erlernt zu werden.
 
@@ -44,9 +44,6 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 * **Accessible:** Inhalte müssen für Menschen mit Behinderungen zugänglich sein.
 
 * **Credible:** Nutzer müssen sich trauen und glauben, was man ihnen sagt.
-
-
-
 
 
 ![](https://www.usabilis.com/wp/wp-content/uploads/2017/02/ux-honeycomb-morville.jpg)
