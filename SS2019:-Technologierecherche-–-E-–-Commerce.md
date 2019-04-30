@@ -42,9 +42,12 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
  ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
 
 ### Stripe : https://github.com/seanrobenalt/stripe-microservice
+* React JS : https://github.com/stripe/react-stripe-elements
+* Vue JS  : https://github.com/fromAtoB/vue-stripe-elements
 * Doc : https://stripe.com/docs/payments/checkout
 
-### Adyen  : https://github.com/sdurighello/team5-adyen-vue
+### Adyen  : 
+* Vue JS : https://github.com/sdurighello/team5-adyen-vue
 * Doc : https://docs.adyen.com/developers
 
 
