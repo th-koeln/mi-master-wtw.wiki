@@ -50,7 +50,6 @@ Tipp 7- Installieren Sie nur vertrauenswürdige Software auf Ihrem Server
 
 # Fragen 
 * Welche Maßnahmen sollten Programmierer Webseiten für mehr Sicherheit berücksichtigen?
-* Werden alle Benutzer genau wissen,welche programmieren müssen gegen angreifen installieren ?
 * Es ist nicht besser , dass wir nur One Time Password nutzen ?
 * Wie lässt sich Sicherheit gegen Angrifen wirken?
 * Können Cookies Schaden anrichten?
