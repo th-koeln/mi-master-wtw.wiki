@@ -29,7 +29,7 @@ Design Systems umfasst oft die Wörter Librarys, GuideLines, StyleGuide und Visu
 UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Design, das ein anderes Konzept ist und das User Interface Design bedeutet. UX-Design ist eine Disziplin, die die Erwartungen des Nutzers berücksichtigt und antizipiert und eine Website oder Anwendung erstellen muss. Das letzte Ziel ist es, eine zugängliche Website, leicht in der Hand und besonders effektiv zu machen.
 
 
-### Wichtige Teile des User Experience Design (UX):
+### UX Design Foundations:
 
 * **Useful:** Ihr Inhalt sollte originell sein und ein Bedürfnis erfüllen.
 
