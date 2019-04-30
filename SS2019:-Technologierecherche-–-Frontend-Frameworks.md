@@ -168,9 +168,8 @@ Bulma ist ein freies und Open-Source Frontend-CSS-Framework basierend auf Flexbo
 
 **Grundaspekte:**
 * flexbox basiert
-* modular (mit Sass gebaut, man die Komponenten verwenden, die gebraucht sind)
+* modular (Besteht aus 39 .sass-Dateien, die Sie einzeln importiert sein können. Man die Komponenten verwenden, die gebraucht sind)
 * Installation über npm oder Integration über CDN.
-* Besteht aus 39 .sass-Dateien, die Sie einzeln importiert sein können.
 * responsive & mobile-first
 
 Da Bulma Flexbox basiert ist, um einen flexiblen Layouts mit Spalten gleicher Größe zu erstellen wird nur eine ```.column``` - Klasse benötigt. Im responsiven Ansicht die Columns werden vertikal gestapelt. 
