@@ -3,6 +3,10 @@
 CSS-Frameworks sind Sammlungen von Gestaltungsmitteln und -Elementen,  die bei einem einheitlichen und standardisierten Webdesign helfen. Um Websiten und Web-Applikationen responsive* zu gestalten, basieren CSS-Frameworks auf Grid-Gestaltungsrastern und grundlegenen Gestaltungselementen, grafischen Elementen und CSS-Anpassungen, wie Hilfsklassen und Stylesheets. Eine Übersicht der bekanntesten Frameworks bietet die Website [usablica](http://usablica.github.io/front-end-frameworks/compare.html?v=2.0). 
 Einige weitverbreitete Frameworks werden im Folgenden näher vorgestellt.
 
+* erleichtern das Erstellen von optisch und funktional modernen Websites
+* sparen Zeit
+
+
 ## Foundation
 Das Open Source [Framework Foundation](https://foundation.zurb.com) wurde 2011 von ZURB* unter der MIT-Lizenz veröffentlicht. Dieses wurde in HTML, CSS, SASS und Javascript geschrieben und bietet neben einem Grid-System, HTML und CSS UI Elemente für ein responsives Webdesign. 
 Das Foundation-Framework wurde auf Basis von Sass/SCSS entwickelt und kann mit Mixins einfach erweitert werden. Als Grundlage verwendetet das Foundation Framework jQuery, HTML5 Boilerplate und Normalizr.
@@ -128,7 +132,9 @@ Beispiel Syntax für drei Column Grid.
 Beispiel Syntax für Buttons:
 ```
 <button type="button" class="btn btn-outline-primary">Primary</button>
+
 <a href="#" class="btn btn-secondary btn-lg active" role="button" aria-pressed="true">Link</a>
+
 <button type="button" class="btn btn-secondary btn-lg" disabled>Button</button>
 ```
 
@@ -143,8 +149,11 @@ Beispiel Syntax für Buttons:
 * UI/UX Monotonie
 * schwer anpassbar
 
-Showcase:
+[Showcase](https://expo.getbootstrap.com/):
 
+![Bootstrap Beispiel 1](https://i.ibb.co/xqcQRwP/BT1.png)
+![Bootstrap Beispiel 2](https://i.ibb.co/JncStct/BT2.png)
+![Bootstrap Beispiel 3](https://i.ibb.co/w6c6c6L/BT3.png)
 
 ## Bulma
 
@@ -157,9 +166,32 @@ Bulma ist ein freies und Open-Source Frontend-CSS-Framework basierend auf Flexbo
 - 34,422 Stars in Github.
 - Framework size: 129 KB.
 
+**Grundaspekte:**
+* flexbox basiert
+* modular (mit Sass gebaut, man die Komponenten verwenden, die gebraucht sind)
+* Installation über npm oder Integration über CDN.
+* Besteht aus 39 .sass-Dateien, die Sie einzeln importiert sein können.
+* responsive & mobile-first
 
-Verfügbare Erweiterungen (Extentions):
-z.B Pricing Tables, Timeline, Calendar usw.
+Da Bulma Flexbox basiert ist, um einen flexiblen Layouts mit Spalten gleicher Größe zu erstellen wird nur eine ```.column``` - Klasse benötigt. Im responsiven Ansicht die Columns werden vertikal gestapelt. 
+
+![Bulma Columns](https://i.ibb.co/qnzCv21/Bulma-respons.png)
+
+Die Bulma-Syntax verwendet die Schlüsselwörte _is-_ und _has-_, um Modifikatoren in der Basisklasse zu identifizieren. Bei den Buttons ist Button die Basisklasse, und es gibt Modifikator wie ```is-primary```, ```is-small``` und usw.
+
+```
+<a class="button is-primary">
+  Button
+</a>
+
+<a class="button is-primary is-outlined">
+  Button
+</a>
+
+<a class="button is-primary is-small" disabled>
+  Button
+</a>
+```
 
 **Vorteile**
 * leicht, schneller Laden von Webseite
@@ -167,6 +199,9 @@ z.B Pricing Tables, Timeline, Calendar usw.
 * sehr anpassbar (415 sass Variablen)
 * responsive
 * schnell erlenbare Syntax, intuitiv verständliche Klassennamen
+* Verfügbare Erweiterungen (Extentions): z.B Pricing Tables, Timeline, Calendar usw.
+* gute Dokumentation
+* modern
 
 **Nachteile**
 * relativ kleinere Community
@@ -278,15 +313,6 @@ schnelle Übersicht über Kind-Elemente und Modifier
 
 **Benennungsregeln**
 Durch die Aufteilung der Regeln in die fünf Kategorien ist die Namenskonvention von Vorteil, um sofort zu verstehen, zu welcher Kategorie ein bestimmter Stil gehört und welche Rolle er innerhalb des gesamten Umfangs der Seite spielt. Bei großen Projekten ist es wahrscheinlicher, dass die Stile in mehreren Dateien aufgeteilt sind. In diesen Fällen erleichtert die Namenskonvention auch das Auffinden, zu welcher Datei ein Style gehört.
-
-Code-Beispiel
-```
-.card 
-&--label
-…
-
-```
-
 
 **Basisregeln** (Base-Rules) 
 Eine Basisregel wird auf ein Element unter Verwendung eines Elementselektors, eines Nachfolgeselektors oder eines Unterselektors sowie beliebiger Pseudoklassen angewendet. Es enthält keine Klassen- oder ID-Selektoren. Es definiert das Standard-Styling, wie dieses Element in allen Vorkommnissen auf der Seite aussehen soll.
