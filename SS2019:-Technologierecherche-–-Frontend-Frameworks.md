@@ -295,6 +295,12 @@ schnelle Übersicht über Kind-Elemente und Modifier
 * Abhängigkeit bzw. Zugehörigkeit von CSS-Klassen bereits im Code erkennbar ```.navbar__item``` hängt von ```.navbar``` ab
 * einfachere Kommunikation innerhalb eines Teams durch Festlegung einer Syntax
 * Wartung und Ergänzung von CSS viel schneller und einfacher
+* gut für Component-basierte WebApps
+* funktioniert mit SASS
+
+**Nachteile:** 
+* HTML ist schwer zu lesen
+* alle Klassen sind Block-verbunden und können nicht wiederverwendet werden
 
 ## SMACSS - Smacks
 [SMACSS](http://smacss.com) - Scalable and Modular Architecture for CSS - ist eine Sammlung von Empfehlung, um CSS organisierter und strukturierter zu schreiben und ist online frei zugänglich. Der Author von SMACSS Jonathan Snook kategorisiert CSS-Regeln um Muster im Code zu kodifizieren und daraufbezogen Regeln für die einzelnen Kategorien zu erstellen. Dadurch wird der CSS-Code und seine Datenstruktur nach Basisregeln, Layoutregeln, Modulregeln und Stateregeln strukturiert.
