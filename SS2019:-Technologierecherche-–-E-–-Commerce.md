@@ -28,7 +28,13 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * Clear, Beautiful `Images` with _Quick Loading_
 
 ## Zahlungsdienstleistungen
-- - -
+# Payment Gateway : 
+Paypal : ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
+
+Stripe : 
+Adyen  : https://github.com/sdurighello/team5-adyen-vue
+
+
 
 ## Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
