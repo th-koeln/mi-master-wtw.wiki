@@ -102,8 +102,10 @@ Bootstrap ist ein bekannteste und beliebteste CSS-Framework. Es enthält auf HTM
 - 132,879 Stars in Github.
 - Framework size: 714 KB.
 
-Bootstrap erzielte ein responsives Design durch Einführung der Idee eines 12-Spalten-Grids. Das Framework legt ein Grid über die gesamte Page. Das bedeutet, die gesamte Breite wird in Spalten und die Höhe in Zeilen aufgeteilt. Das Grid hat üblicherweise 12 Spalten. 
-<<image>>
+Bootstrap erzielte ein responsives Design durch Einführung der Idee eines 12-Spalten-Grids. Das Framework legt ein Grid über die gesamte Page. Das bedeutet, die gesamte Breite wird in Spalten und die Höhe in Zeilen aufgeteilt. Standardmäßig verwendet Bootstrap ein 12-spaltiges Raster-Layout mit einer Breite von 1140 Pixel (.container).
+Dabei wird die Rasterbreite entsprechend der Displaygröße via CSS-Breakpoints angepasst.
+
+![Bootstrap Grid](https://i.ibb.co/QjqyjHc/1.png)
 
 Beispiel Syntax für drei Column Grid.
 ```
@@ -170,8 +172,11 @@ z.B Pricing Tables, Timeline, Calendar usw.
 * relativ kleinere Community
 * schwer integrierbar in die Projekten mit BEM oder SMACSS Conventionen
 
-Showcase:
+[Showcase](https://bulma.io/expo/):
 
+![Bulma Beispiel 1](https://i.ibb.co/6rfWTyC/Bulma.png)
+![Bulma Beispiel 2](https://i.ibb.co/GR1sBwb/Bulma2.png)
+![Bulma Beispiel 3](https://i.ibb.co/2PR2HMv/Bulma3.png)
 
 *******
 
