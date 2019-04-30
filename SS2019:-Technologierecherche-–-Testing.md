@@ -34,6 +34,22 @@ fun num_ways_bottom_up(n: Int):Int{
 
 Der eigentlich Test für eine Funktion ist, je nach Programmiersprache (hier Kotlin), meist sehr kurz. Dieser Test überprüft nur eine Eingabe auf eine bestimmte Rückgabe. Es werden aber oft auch unterschiedliche Eingaben überprüft. Wichtig ist, dass Tests nicht nur Rückgaben nach bestimmten Eingaben überprüfen, sondern allgemein die Rückgabe einer Funktion beziehungsweise _Unit_ oder das Verhalten verschiedener Komponenten miteinander beziehungsweise zueinander (dazu später mehr).
 
+## Assert
+Getestet wird mit Behauptungen(Asserts), welche in den meisten Testing-Libraries ähnliche Syntaxen aufweisen. Das heißt, es wird zum Beispiel behauptet, dass der Rückgabewert einer Funktion bei einem bestimmten Eingabeparameter einem Erwartungswert entspricht. Die folgenden Beispiele werden in JUnit verwendet(Java und Kotlin)
+
+**assert(boolean value)** Die einfachste Behauptung für Tests. Wenn eine Funktion nur einen boolean Wert zurückliefert, können mit dieser Behauptung, zum Beispiel innerhalb eines if-Statements, weitere Behauptungen mit dieser Vorbedingung aufgestellt werden.
+```kotlin
+if(assert(isCardDisabled())){
+    assertTrue(retainCard(card))
+    assertEquals("Card has been retained", briefCustomer(card))
+}
+```
+
+**assertTrue(boolean condition) & assertFalse(boolen condition)**  Erweiterung von assert(), wobei hier, ohne ein if-Statement, geprüft werden kann, ob die Rückgabe einer Funktion Wahr oder Falsch ist.
+
+**assertEquals(int expected, int actual)** Mit dieser Behauptung kann der Rückgabewert einer Funktion auf alle von der Sprache unterstützen Datentypen geprüft werden. 
+
+
 **Weitere Tests:**
 ```kotlin
 assertEquals(1, sample().num_ways_bottom_up(1))
@@ -93,24 +109,48 @@ given("n = 4") {
         assertEquals(5, sample().num_ways_bottom_up(4))
     }
 ```
+oder
+
+```kotlin
+//Szenario 3
+given("the card is disabled") {
+    it("should be that retain(card) = true") {
+        assertTrue(retain(card))
+    }
+    it("schould be that briefCustomer(card) = 'Card has been retained'"){
+        assertEquals("Card has been retained", briefCustomer(card))
+    }
+```
 
 # Testing Levels
 Beim TDD/BDD wird auf verschiedenen Levels/Ebenen getestet. Auf jeder Ebene wird ein anderer Teil der Software getestet beziehungsweise ein anderer Status des Systems. Dabei haben sich 4 Ebenen etabliert:
 
-![Tssting Levels](https://www.guru99.com/images/1/041318_0535_LevelsofTes1.png)
+![Testing Levels](https://www.guru99.com/images/1/041318_0535_LevelsofTes1.png)
 
 _Quelle: https://www.guru99.com/levels-of-testing.html_
 
 ## Unit Testing
 Jede Funktion kann als Unit bezeichnet werden und fällt somit unter das Unit Testing. Gemeint ist der kleinste zu testende
-Teil eines Systems.
+Teil eines Systems, sprich eine Funktion.
 
-> Example?
+```kotlin
+fun sum(x:Int, y:Int):Int{
+    return x+y
+}
+@Test
+fun sumTest(){
+    assertEquals(5, sum(2,3))
+}
+```
 
 ## Integration Testing
 Auf dieser Ebene wird die Kommunikation beziehungsweise das Verhalten von Komponenten eines Systems untereinander getestet. Aber auch das Testen der Kommunikation mit anderen Services oder Software erfolgt auf dieser Ebene.
 
-> Example?
+```kotlin
+assertEquals(200, fetch(google.com).statusCode)
+
+assertEquals("Bob", getUserName(localhost:3000/user/1).name)
+```
 
 ## System Testing
 Sobald das System deployed wurde und noch bevor es zum Beispiel dem Kunden übergeben wird, findet auf dieser Ebene ein kompletter System-Test statt. Dabei wird unter anderem die Interaktion aller Komponenten des fertigen Systems getestet. Zudem finden hier auch die Tests für die Performance, Zuverlässigkeit und Sicherheit des Systems statt. Für Web-Applikationen ist zum Beispiel der Load-Test besonders wichtig, da hier festgestellt wird, ob und welche Teile des Systems zu langsam oder, im Falle eines Timeouts, gar nicht geladen werden.
