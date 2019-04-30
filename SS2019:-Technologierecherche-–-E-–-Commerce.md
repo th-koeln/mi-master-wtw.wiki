@@ -34,8 +34,11 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 
 
 ## Payment Gateway : 
-### Paypal : https://github.com/develodesign/vsf-payment-paypal
+### Paypal : 
+Vue JS : https://github.com/develodesign/vsf-payment-paypal
 https://vuejsexamples.com/paypal-payment-module-for-vue-storefront/
+React JS : https://github.com/paypal/paypal-checkout-components
+
  ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
 
 ### Stripe : https://github.com/seanrobenalt/stripe-microservice
