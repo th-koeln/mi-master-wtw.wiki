@@ -14,8 +14,9 @@ assertEquals(5, sample().num_ways_bottom_up(4))
 ```
 **Zu testender Code:**
 ```kotlin
-// Amazon: There's a staircase with N steps, and you can climb 1 or 2 steps at a time. Given N, write a function that 
-// returns the number of unique ways you can climb the staircase. The order of the steps matters.
+// Amazon: There's a staircase with N steps, and you can climb 1 or 2 steps at a time. 
+// Given N, write a function that returns the number of unique ways you can 
+// climb the staircase. The order of the steps matters.
 
 fun num_ways_bottom_up(n: Int):Int{
    if(n==0) return 0
@@ -31,6 +32,18 @@ fun num_ways_bottom_up(n: Int):Int{
    return bottom_up[n]
 }
 ```
+
+**Weitere Tests:**
+```kotlin
+assertEquals(1, sample().num_ways_bottom_up(1))
+assertEquals(0, sample().num_ways_bottom_up(0))
+assertEquals(10946, sample().num_ways_bottom_up(20))
+```
+
+So sehen diese Tests in der IntelliJ IDE mit kotlin aus:
+
+![Bildschirmfoto 2019-04-30 um 11 49 21](https://user-images.githubusercontent.com/22646309/56954009-05be1b00-6b3e-11e9-82ca-ce2f431b39db.png)
+
 
 Der eigentlich Test für eine Funktion ist, je nach Programmiersprache (hier Kotlin), meist sehr kurz. Dieser Test überprüft nur eine Eingabe auf eine bestimmte Rückgabe. Es werden aber oft auch unterschiedliche Eingaben überprüft. Wichtig ist, dass Tests nicht nur Rückgaben nach bestimmten Eingaben überprüfen, sondern allgemein die Rückgabe einer Funktion beziehungsweise _Unit_ oder das Verhalten verschiedener Komponenten miteinander beziehungsweise zueinander (dazu später mehr).
 
@@ -48,14 +61,6 @@ if(assert(isCardDisabled())){
 **assertTrue(boolean condition) & assertFalse(boolen condition)**  Erweiterung von assert(), wobei hier, ohne ein if-Statement, geprüft werden kann, ob die Rückgabe einer Funktion Wahr oder Falsch ist.
 
 **assertEquals(int expected, int actual)** Mit dieser Behauptung kann der Rückgabewert einer Funktion auf alle von der Sprache unterstützen Datentypen geprüft werden. 
-
-
-**Weitere Tests:**
-```kotlin
-assertEquals(1, sample().num_ways_bottom_up(1))
-assertEquals(0, sample().num_ways_bottom_up(0))
-assertEquals(10946, sample().num_ways_bottom_up(20))
-```
 
 ## Behaviour Driven Development
 Diese Methode erweitert das TDD insofern, dass nicht nur getestet wird, ob eine Funktion korrekt arbeitet, sondern auch welche Tests überhaupt für eine Funktion des Systems notwendig sind. Wie der Name schon sagt, steht bei dieser Methode das Verhalten des Systems in bestimmten Situation im Vordergrund und sollte getestet werden. BDD setzt dabei auf eine ubiquitous (allgegenwärtige) Sprache, so dass eine Kommunikation zwischen Entwicklern oder mit Verantwortlichen, welche nicht das technische Know-How haben, vereinfacht wird. Das Verhalten des Systems wird in Szenarios ausgedrückt, welche Teil einer Story sind, die wiederum eine Funktion des Systems beschreibt.
