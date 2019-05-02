@@ -23,11 +23,3 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 * **Accessible:** Inhalte müssen für Menschen mit Behinderungen zugänglich sein.
 
 * **Credible:** Nutzer müssen sich trauen und glauben, was man ihnen sagt.
-
-
-![](https://www.usabilis.com/wp/wp-content/uploads/2017/02/ux-honeycomb-morville.jpg)
-
-### Fragen
-* Werden alle Benutzer genau wissen, was jedes Navigationsoffeln bedeutet?
-* Wird der Nutzer verstehen, wie er zu relevanten Inhalten zurückkehren kann?
-* Wissen die Nutzern, wo sie sich auf Ihrer Website befinden und wie sie dorthin gekommen sind?
