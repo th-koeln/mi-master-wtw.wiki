@@ -28,18 +28,175 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * Clear, Beautiful `Images` with _Quick Loading_
 
 # Zahlungsdienstleistungen
+## Welches Payment Gateway sollten wir nutzen?
 
+![stripe-vs-paypal](https://user-images.githubusercontent.com/15965492/57197413-57640c80-6f67-11e9-92a3-da56a9c50cc4.png)
+
+Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment Gateways und fungieren als Vermittler zwischen Händlern und den entsprechenden Kreditkartennetzwerken bzw. Finanzinstituten, um Zahlungen zu autorisieren und zu akzeptieren.
+** Ein Payment Gateway ist nicht die einzige Lösung für die Annahme von Online-Zahlungen, aber es ist eine der einfacheren Optionen
 
 <img width="553" alt="aaa" src="https://user-images.githubusercontent.com/15965492/56957920-fbede500-6b48-11e9-9c27-8c746b20955b.PNG">
 
+## Transaktionskosten und Gebühren
 
-## Payment Gateway : 
-### Paypal : 
-* Vue JS : https://github.com/develodesign/vsf-payment-paypal
-* https://vuejsexamples.com/paypal-payment-module-for-vue-storefront/
-* React JS : https://github.com/paypal/paypal-checkout-components
+**Paypal Mikro-Payment Gebühren** 🏆 🥇 
+* $1.00: 5% von 1$ = 5¢ und 5¢ + 5¢ = **10¢**
+* $5.00: 5% von 5$ = 25¢ und 25¢ +5¢ = **30¢**
+
+**Stripe Mikro-Payment Gebühren**
+* $1.00: 2.9% von $1 = 2.9¢ und 2.9¢ + 30¢ = **32.9¢**
+* $5.00: 2.9% von $5 = 14.5¢ und 14.5¢ +30¢ = **44.5¢**
+
+- **Standardgebühren**
+* `PayPal`’s aktuelle Gebühr  beträgt 2.9% + .30 pro Transaktion.
+* `Stripe`’s Gebührenordnung sieht ebenfalls 2,9% + .30 vor.
+
+* **PayPal** berechnet 4,4% für Transaktionen, bei denen die Gelder von außerhalb der USA stammen
+
+![paypal-gebuhren](https://user-images.githubusercontent.com/15965492/57197594-a317b580-6f69-11e9-8e85-0e5bcdca8d3b.png)
+
+* **Stripe** ist bei den Gebühren etwas entgegenkommender und erhebt zusätzlich zu seiner festen Gebühr von ,30 nur insgesamt 3,9%.
+
+![stripe-gebuhren](https://user-images.githubusercontent.com/15965492/57197604-b4f95880-6f69-11e9-92d4-ed3c9cbc1b25.png)
+
+**=> Gewinner: `Stripe`** 🏆 🥇 
+
+##Chargeback- und Mahngebühren
+
+Eine Rückbuchung von **PayPal** und die damit verbundenen Gebühren umfasst Fälle von nicht autorisierten Transaktionen, nicht erhaltenen Produkten und Produkten, die deutlich von der Beschreibung abweichen. 
+Wenn der Kunde eine Rückbuchung einleitet, wird der Betrag zurückerstattet, und das Kreditkartennetzwerk verlangt vom Händler eine Gebühr von bis zu 20.00$. 
+ 
+**Stripe** hingegen verfolgt einen geradlinigeren Ansatz und kategorisiert Rückzahlungen einfach als Rückbuchungen in ihrer Dokumentation. 
+Rückzahlungen über Stripe sind mit einer kleineren, rückerstattbaren Gebühr von 15.00$ verbunden, die bei Auszahlung fällig wird. Zusätzlich gibt Stripe Händlern die Möglichkeit, Kreditkartenbetrug mit ihrem neuen und erstaunlichen Stripe Radar Feature zu verhindern.
+
+**=> Gewinner: `Stripe`** 🏆 🥇 
+
+## Integration
+
+# Paypal : 
 
  ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
+
+### Vue JS Storefront PayPal Payment Extension :  https://github.com/develodesign/vsf-payment-paypal
+
+## Installation:
+
+By hand (preferer):
+```shell
+$ git clone git@github.com:develodesign/vsf-payment-paypal.git ./vue-storefront/src/modules/paypal
+```
+
+Add the following also to your `config/local.json` need set `paypal.env` to `sandbox` or `production`.
+```json
+"paypal": {
+  "env": "sandbox",
+  "endpoint": {
+    "create": "http://localhost:8080/api/ext/payment-paypal/create",
+    "execute": "http://localhost:8080/api/ext/payment-paypal/execute"
+  }
+}
+```
+
+## Registration the Paypal module
+
+Open in you editor `./src/modules/index.ts`
+
+```js
+...
+import { Paypal } from './paypal'
+
+export const registerModules: VueStorefrontModule[] = [
+  ...,
+  Paypal
+]
+```
+
+## PayPal payment API extension
+
+Install additional extension for `vue-storefront-api`:
+```shell
+$ cp -f ./API/paypal ../vue-storefront-api/src/api/extensions/
+```
+
+Go to api config  `./vue-storefront-api/config/local.json` and register the Paypal Api extension:
+```
+"registeredExtensions": [
+    ...
+    "paypal"
+]
+```
+
+And add the `paypal` settings to `extensions` key:
+```
+  "extensions": {
+    "mailchimp": {
+      ...
+    },
+    "paypal": {
+      "api": "https://api.sandbox.paypal.com",
+      "client": "",
+      "secret": ""
+    }
+  }
+```
+
+## Paypal payment Checkout Review
+Under your theme `components/core/blocks/Checkout/OrderReview.vue` add the following import to your script
+
+```js
+import PaypalButton from 'src/modules/paypal/components/Button'
+
+export default {
+  components: {
+    ...
+    PaypalButton
+  },
+  ...
+  data () {
+    return {
+      payment: this.$store.state.checkout.paymentDetails
+    }
+  },
+```
+
+And to you template add the paypal button before `button-full`:
+
+```html
+<paypal-button v-if="payment.paymentMethod === 'vsfpaypal'"/>
+<button-full
+  v-else
+  @click.native="placeOrder"
+  data-testid="orderReviewSubmit"
+  class="place-order-btn"
+  :disabled="$v.orderReview.$invalid"
+>
+  {{ $t('Place the order') }}
+</button-full>
+```
+
+## Magento2 integration
+
+This API extension execute payment to PayPal gateway.
+It use `develodesign/m2-paypal-payment` [The custom Paypal payment method for Magento2](https://github.com/develodesign/m2-paypal-payment) composer module so you have to install it in your Magento instance.
+
+## Customization
+
+Also we can use `paypal.style` option for more customizable PayPal button view. For more info [PayPal](https://developer.paypal.com/demo/checkout/#/pattern/checkout).
+
+```json
+"paypal": {
+  ...
+  "style": {
+    "size": "small",
+    "color": "gold",
+    "shape": "pill"
+  }
+}
+```
+
+* https://vuejsexamples.com/paypal-payment-module-for-vue-storefront/
+
+### Smart Payment Buttons Overview : https://developer.paypal.com/docs/checkout/#
 
 ### Stripe : https://github.com/seanrobenalt/stripe-microservice
 * React JS : https://github.com/stripe/react-stripe-elements
