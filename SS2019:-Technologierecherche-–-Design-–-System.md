@@ -21,7 +21,6 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 ## Tools für die Erstellung eines Design Systems:
 
 ***
-
 #  UXPin
 
 [UXPin](https://www.uxpin.com) ist ein Prototyping-Tool, das direkt im Browser nutzbar ist. Es muss nicht installiert werden. Nach der Registrierung können verschiedene Projekte angelegt und bearbeitet werden.
@@ -50,10 +49,12 @@ Drückt man den Play Button oben rechts über der Arbeitsfläche, öffnet sich d
 * Einige Funktionalitäten sind schwer zu erlernen (Wie z.B. Knopf-Zustände).
 * Die kostenlose Probezeit sollte mehr als 7 Tage dauern.
 
-** Screenshots**
+**Screenshots**
 
 ![](https://cdn-images-1.medium.com/max/1600/1*s9fUmHpmhyF-EHkuHl71mg.png)
 ![](https://erlebe-software.de/files/2014/01/UXPin-660x355.png)
+
+**Installation**
 
 ***
 
@@ -62,15 +63,35 @@ Drückt man den Play Button oben rechts über der Arbeitsfläche, öffnet sich d
 
 Figma ist eine browserbasierte UI und UX-Design-Anwendung, mit hervorragenden Design-, Prototypen-und Code-Generation-Tools. Es ist derzeit das führende Interface-Design-Tool der Branche, mit robusten Funktionen, die Teams unterstützen, die an jeder Phase des Designprozesses arbeiten.
 
+**Dokumentation**
+
+Components: [https://www.figma.com/blog/component-architecture-in-figma/](https://www.figma.com/blog/component-architecture-in-figma/)
+
+Libraries: [https://www.figma.com/blog/team-libraries-in-figma/](https://www.figma.com/blog/team-libraries-in-figma/)
+
+**Vorteile:**
+
+
+* Einfach mit Entwicklern zu teilen.
+* Erlaubt Kommentare von Benutzern, so dass Sie direkt im Tool zusammenarbeiten können.
+* Einfach zu erlernen, wenn Sie in der Vergangenheit andere Design-Tools verwendet haben.
+* Style Guide und Komponenten sind einfach zu erstellen und zu verwenden.
+
+**Nachteile:**
+
+* Es kann langsam laden, wenn Sie mehrere Tabs geöffnet haben.
+
 **Screenshots**
 
 ![](https://images.ctfassets.net/1khq4uysbvty/1ECmDehHU4OwiSkY6CG8Gg/3c502330b41477afbcb9f89b434d6b56/og-image-2017-03-30.png)
 ![](https://apiumhub.com/wp-content/uploads/2017/01/figma-ux-design-tool.png)
 ![](https://cdn-images-1.medium.com/max/800/0*npSUmz0csRYzimcR)
-**Vorteile:**
 
-**Nachteile:**
+**Installation**
 
+Download link : [https://www.figma.com/downloads/](https://www.figma.com/downloads/)
+
+***
 
 # Axure RP
 
@@ -96,10 +117,30 @@ Widgets sind unter anderem:
 
 Nutzer erstellen kundenspezifische Bedienelemente, indem sie bestehende Widgets kombinieren und Aktionen als Reaktion auf Ereignisse wie OnClick, OnMouseOver und OnMouseOut zuordnen oder Gesten wie Pinch and Swipe berühren. Zum Beispiel können Interface-Panels eine Reihe von Zuständen haben, die jeweils durch Klicken auf ein Element wie eine Tab-Taste, List-Box-Artikel oder Aktionsknopf aktiviert werden.
 
+**Dokumentation**
+
+Documentation link: [https://docs.axure.com/axure-rp/installing-activating/activating-rp/](https://docs.axure.com/axure-rp/installing-activating/activating-rp/)
+
+
+
+**Vorteile:**
+
+* Multiuser - Projektarbeit möglich
+* detailierte Einstellungsmöglichkeiten für Kommentare (Autor, Zielperson, Status etc.)
+* Interaktive Bedienbarkeit der Prototypen
+* Breite Auswahl und Kombinationsmöglichkeiten von Links, Verzweigungen und Aktionen
+* Große Community: Download von Shapes
+* Gute Onlinehilfe: Video Tutorials
+
+**Nachteile:**
+
+* Vorschau von Prototypen ist sehr langsam, da nur über die Generierung eines HTML - Prototyps möglich
+
 **Screenshots**
 
 ![](https://github.com/ramichr/mi-master-wtw/blob/master/Axure%20RP.PNG?raw=true)
 ![](https://docs.axure.com/assets/axure-rp-environment.png)
-**Vorteile:**
 
-**Nachteile:**
+**Installation**
+
+Download Link: [https://www.axure.com/download](https://www.axure.com/download) 
