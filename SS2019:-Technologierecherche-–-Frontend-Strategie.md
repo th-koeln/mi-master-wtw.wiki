@@ -155,6 +155,8 @@ Bei der Network, falling back to cache-Strategie wird versucht die Ressourcen/Da
 
 * Cache, falling back to network-Strategie
 
+Bei der Cache, falling back to network-Strategie soll zuerst versucht werden die Ressourcen/Daten aus dem Cache zu laden. Sollte diese Variante kein Ergebnis liefern wird versucht die Ressourcen/Daten über das Netzwerk anzufragen.
+
 ![ss-falling-back-to-network-2](https://user-images.githubusercontent.com/49209272/57220766-cfc8dd00-6ffc-11e9-9942-2a7a5512ef58.png)
 
 <img width="802" alt="Cache, falling back to network" src="https://user-images.githubusercontent.com/49209272/57223438-51713880-7006-11e9-879c-91e2ed331d57.png">
@@ -170,6 +172,8 @@ Bei der Network, falling back to cache-Strategie wird versucht die Ressourcen/Da
 <img width="803" alt="Cache then network" src="https://user-images.githubusercontent.com/49209272/57223464-706fca80-7006-11e9-92f9-f0957f04abf5.png">
 
 * Generic Fallback-Strategie
+
+Die Generic Fallback-Strategie ist eine Erweiterung der Cache, falling back to Network-Strategie. Es kann vorkommen, dass die angefragten Ressourcen/Daten weder aus dem Cache noch über das Netzwerk angefragt werden können. Für den Fall das keine Netzwerkverbindung besteht und die Ressourcen/Daten nicht im Cache liegen wird eine Fallback bereitgestellt, um die Seite nicht komplett leer zu lassen.
 
 ![ss-generic-fallback-3](https://user-images.githubusercontent.com/49209272/57220800-fedf4e80-6ffc-11e9-87a9-ff31058a9dee.png)
 
