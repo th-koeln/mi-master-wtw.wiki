@@ -106,8 +106,8 @@ React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zus
 
 ## Intro
 
-Ein Service Worker ist ein Skript, dass separat vom Browser läuft. Service Worker befinden sich dabei zwischen Web Apps, bzw. dem Webbrowser und dem Netzwerk und fungieren hierbei im Wesentlichen als Vermittler. Dabei werden sie in einem separaten Thread abgrenzend von der Benutzeroberfläche ausgeführt. Wird eine Web App geschlossen läuft der Service Worker im Hintergrund weiter.
-Mit dem Service Worker sollen insbesondere Ressourcen dem Cache hinzugefügt werden, damit diese bei einem Offline-Zustand geladen werden. Als Alternative kann der Service Worker ebenfalls Ressourcen über das Netzwerk anfragen und anschließend dem Cache hinzugefügt werden.
+Ein Service Worker ist ein Skript, dass separat vom Browser läuft. Service Worker befinden sich dabei zwischen Web Apps, bzw. dem Webbrowser und dem Netzwerk und fungieren hierbei im Wesentlichen als Vermittler (Proxy). Dabei werden sie in einem separaten Thread abgrenzend von der Benutzeroberfläche ausgeführt. Wird eine Web App geschlossen läuft der Service Worker im Hintergrund weiter.
+Mit dem Service Worker sollen insbesondere Ressourcen dem Cache hinzugefügt werden, damit diese bei einem Offline-Zustand geladen werden können. Als Alternative kann der Service Worker ebenfalls Ressourcen über das Netzwerk anfragen und anschließend dem Cache hinzugefügt werden.
 
 ![](https://user-images.githubusercontent.com/49209272/56159405-dac3bb00-5fc4-11e9-9e32-aa267f5d67a9.png)
 Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-Macht-des-Service-Worker-3740464.html
@@ -115,6 +115,22 @@ Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-M
 ## Möglichkeiten von Service Worker
 
 ### Caching
+
+## Caching-Strategien
+
+# Network only-Strategie
+
+# Cache only-Strategie
+
+# Network, falling back to network-Strategie
+
+# Cache, falling back to network-Strategie
+
+# Cache then network-Strategie
+
+# Generic Fallback-Strategie
+
+
 
 ### Offline
 
