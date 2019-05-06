@@ -1,7 +1,6 @@
 # Progressive Web App
 ***
 
-
 ## Intro
 
 PWA ist eine App-Strategie und eine Zusammensetzung aus den Stärken von Native Apps und Web Apps. Dabei werden die vorhandenen Techniken, wie die Realisierung der Offline-Nutzung oder der Installation auf dem Homescreen implementiert. 
@@ -124,7 +123,8 @@ Des Weiteren hat der Entwickler die Entscheidungsfreiheit, ob die angefragten Re
 Es gibt verschiedenen Caching-Strategien die eingesetzt und implementiert werden können, um z.B. die Anwendung den Nutzern Offline zur Verfügung zu stellen oder um die Performance zu verbessern.
 
 **Caching-Strategien**
-
+    
+     
 * Network only-Strategie
 
 Bei der Network only-Strategie wird von vorne rein versucht die Ressourcen/Daten über das Netzwerk anzufragen. Da spielt es keine Rolle welche Ressourcen zuvor gecached wurden.
@@ -134,7 +134,8 @@ Bei der Network only-Strategie wird von vorne rein versucht die Ressourcen/Daten
 Code-Beispiel:
 
 <img width="801" alt="network-only" src="https://user-images.githubusercontent.com/49209272/57223397-30a8e300-7006-11e9-84bb-6e59515e0bc8.png">
-
+     
+      
 * Cache only-Strategie
 
 Bei der Cache only-Strategie wird versucht Ressourcen/Daten ausschließlich vom Cache anzufordern.
@@ -142,8 +143,8 @@ Bei der Cache only-Strategie wird versucht Ressourcen/Daten ausschließlich vom 
 ![ss-cache-only](https://user-images.githubusercontent.com/49209272/57220713-ae67f100-6ffc-11e9-8f24-193331f56a73.png)
 
 <img width="801" alt="cache-only" src="https://user-images.githubusercontent.com/49209272/57223405-3999b480-7006-11e9-8a45-279cd64a7e9c.png">
-
-
+    
+     
 * Network, falling back to cache-Strategie
 
 Bei der Network, falling back to cache-Strategie wird versucht die Ressourcen/Daten über das Netzwerk anzufordern. Sollte das nicht gelingen wird geschaut ob sich die Ressourcen/Daten im Cache befinden und aus diesem geladen. Jedoch kann das dazu führen, dass Nutzer eventuell nicht die neusten Ressourcen/Daten ausgeliefert bekommen. Deshalb ist es unter anderem auch notwendig den Cache immer zu aktualisieren.
@@ -151,8 +152,8 @@ Bei der Network, falling back to cache-Strategie wird versucht die Ressourcen/Da
 ![ss-network-falling-back-to-cache](https://user-images.githubusercontent.com/49209272/57220792-f71faa00-6ffc-11e9-8427-521e28025f38.png)
 
 <img width="800" alt="network, falling back to cache" src="https://user-images.githubusercontent.com/49209272/57223425-46b6a380-7006-11e9-847c-d0c36d160789.png">
-
-
+    
+    
 * Cache, falling back to network-Strategie
 
 Bei der Cache, falling back to network-Strategie soll zuerst versucht werden die Ressourcen/Daten aus dem Cache zu laden. Sollte diese Variante kein Ergebnis liefern wird versucht die Ressourcen/Daten über das Netzwerk anzufragen.
@@ -164,13 +165,15 @@ Bei der Cache, falling back to network-Strategie soll zuerst versucht werden die
 * Cache & Network Race
 
 ![ss-cache-and-network-race](https://user-images.githubusercontent.com/49209272/57220786-f25af600-6ffc-11e9-95bb-05ca9b4a4e67.png)
-
+     
+     
 * Cache then network-Strategie
 
 ![ss-cache-then-network](https://user-images.githubusercontent.com/49209272/57220795-fbe45e00-6ffc-11e9-9a98-1cba1600e563.png)
 
 <img width="803" alt="Cache then network" src="https://user-images.githubusercontent.com/49209272/57223464-706fca80-7006-11e9-92f9-f0957f04abf5.png">
-
+     
+     
 * Generic Fallback-Strategie
 
 Die Generic Fallback-Strategie ist eine Erweiterung der Cache, falling back to Network-Strategie. Es kann vorkommen, dass die angefragten Ressourcen/Daten weder aus dem Cache noch über das Netzwerk angefragt werden können. Für den Fall das keine Netzwerkverbindung besteht und die Ressourcen/Daten nicht im Cache liegen wird eine Fallback bereitgestellt, um die Seite nicht komplett leer zu lassen.
