@@ -400,7 +400,7 @@ Beispiel: in HTML wird nav-Element um .is-selected erweitern
         &.is-selected
             color:blue
 ```
-```
+
 
 **Themenregeln** (Theme Rules)
 Die optionalen Themenregeln sind ähnlich wie die Zustandsregeln, da sie beschreiben, wie Module oder Layouts aussehen könnten. Die meisten Websites erfordern jedoch keine Thematisierungsebene.
