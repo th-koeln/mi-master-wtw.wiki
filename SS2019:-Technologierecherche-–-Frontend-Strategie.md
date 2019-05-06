@@ -116,8 +116,12 @@ Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-M
 
 ### Caching
 
-**Caching-Strategien**
+Der Service Worker verfügt über ein Cache Interface, das den Entwicklern die Kontrolle gibt, welche Ressourcen und Daten gespeichert werden sollen. Unter anderem können Entwickler selbst entscheiden welche Ressourcen und Daten zuvor gespeichert werden und als statische Ressourcen gelten und welche dynamischen Ressourcen bei immer ständig ändernden Daten dem Cache hinzugefügt werden sollen.
 
+Des Weiteren hat der Entwickler die Entscheidungsfreiheit, ob die angefragten Ressourcen zuerst versucht werden soll aus dem Cache zu holen und bei keinem Ergebnis eine Netzwerkanfrage starten soll oder umgekehrt. 
+Es gibt verschiedenen Caching-Strategien die eingesetzt und implementiert werden können, um z.B. die Anwendung den Nutzern Offline zur Verfügung zu stellen oder um die Performance zu verbessern.
+
+**Caching-Strategien**
 
 * Network only-Strategie
 
