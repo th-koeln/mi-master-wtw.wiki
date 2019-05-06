@@ -8,6 +8,8 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 
 ### UX Design Foundations:
 
+![](https://www.usability.gov/sites/default/files/images/honeycomb.jpg)
+
 * **Useful:** Ihr Inhalt sollte originell sein und ein Bedürfnis erfüllen.
 * **Usable:** Das Produkt muss einfach zu bedienen sein.
 * **Desirable:** Image, Identität, Marke und andere Design Elemente werden verwendet, um Emotionen hervorzurufen.
@@ -16,11 +18,11 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 * **Accessible:** Inhalte müssen für Menschen mit Behinderungen zugänglich sein.
 * **Credible:** Nutzer müssen sich trauen und glauben, was man ihnen sagt.
 
-## Werkzeuge für das Erstellen eines Design Systems:
+## Tools für die Erstellung eines Design Systems:
 
 ***
 
-# 1. UXPin
+#  UXPin
 
 [UXPin](https://www.uxpin.com) ist ein Prototyping-Tool, das direkt im Browser nutzbar ist. Es muss nicht installiert werden. Nach der Registrierung können verschiedene Projekte angelegt und bearbeitet werden.
 
@@ -45,7 +47,8 @@ Drückt man den Play Button oben rechts über der Arbeitsfläche, öffnet sich d
 
 
 **Nachteile:**
-
+* Einige Funktionalitäten sind schwer zu erlernen (Wie z.B. Knopf-Zustände).
+* Die kostenlose Probezeit sollte mehr als 7 Tage dauern.
 
 
 # Figma
