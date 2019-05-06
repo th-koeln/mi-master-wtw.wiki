@@ -116,19 +116,19 @@ Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-M
 
 ### Caching
 
-## Caching-Strategien
+**Caching-Strategien**
 
-# Network only-Strategie
+* Network only-Strategie
 
-# Cache only-Strategie
+* Cache only-Strategie
 
-# Network, falling back to network-Strategie
+* Network, falling back to network-Strategie
 
-# Cache, falling back to network-Strategie
+* Cache, falling back to network-Strategie
 
-# Cache then network-Strategie
+* Cache then network-Strategie
 
-# Generic Fallback-Strategie
+* Generic Fallback-Strategie
 
 
 
