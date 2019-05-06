@@ -63,41 +63,6 @@ Quelle: https://developers.google.com/web/fundamentals/architecture/app-shell
 * Schnellere, einfachere und kostengünstigere Entwicklung
 * App-Store unabhängig
 * ...
-
-***
-# React
-***
-
-## Intro
-
-React ist eine JavaScript-Bibliothek und ein komponentenorientierter Ansatz zum Erstellen von Benutzeroberflächen. React wird unter anderem von Facebook, Instagram oder AirBnB verwendet. React machte schnell auf sich aufmerksam wegen seines virtuellen DOMs und der Renderingperformanz.
-Die Motivation hinter React war es, seinen Frontendcode leichter darstellbar und besser wartbar zu machen.
-
-Mit React können zusammensetztbare UI-Komponenten erstellt werden. Diese Komponenten enthalten eine XML/HTML-Ähnliche Syntax. Dabei reagieren die einzelnen Komponenten auf Datenänderungen. Durch die Datenänderungen werden die Komponenten in einen neuen Zustand gebracht und erhalten neue Daten.
-
-## Bestandteile von React
-* Komponentenarchitektur
-* Virtueller DOM
-
-## Erstellung einer React-Komponente
-
-![](https://user-images.githubusercontent.com/49209272/56195420-3af24580-6035-11e9-94b7-7977918ae78c.png)
-![](https://user-images.githubusercontent.com/49209272/56196129-8ce79b00-6036-11e9-8157-1cd65961cede.png)
-
-Eines der stärksten Features von React ist die Komponentenzusammensetzung, was auch als component composition bezeichnet wird. Durch dieses Feature ist es möglich das UI in kleine unabhängige Komponenten aufzuteilen.
-
-## Virtueller DOM
-
-Für die Performanz ist von Vorteil, unbrauchbare DOM-Manipulationen zu minimieren oder zu vermeiden. Bei Datenänderungen lässt React es so aussehen, als ob die gesamte Seite neu gerendert wird. Dies funktioniert mit dem virtuellen DOM
-
-![](https://user-images.githubusercontent.com/49209272/56197344-ef419b00-6038-11e9-8fd9-8ad22cfadf25.png)
-
-Anstatt das reale DOM bei jeder Änderung zu aktualisieren, erstellt React eine virtuelle Struktur, die wie der gewünschte Zustand des DOM aussieht.
-React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zustands der Anwendung verwendet React Algorithmen (diffing-Algorithmus, um das echte DOM mit den virtuellen zu vergleichen. Durch den Vergleich versucht dieser Algorithmus so wenig Veränderungen wie möglich vorzunehmen. Dabei kann der diffing-Algorithmus die Differenz zum realen DOM berechnen und nur den Teil des DOM aktualisieren, der geändert wurde. 
- 
- 
- 
- 
  
 ***
 # Service Worker
@@ -211,3 +176,36 @@ Die Generic Fallback-Strategie ist eine Erweiterung der Cache, falling back to N
 ## Webserver - Webserver for Chrome
 
 ## Texteditor
+
+
+***
+# React
+***
+
+## Intro
+
+React ist eine JavaScript-Bibliothek und ein komponentenorientierter Ansatz zum Erstellen von Benutzeroberflächen. React wird unter anderem von Facebook, Instagram oder AirBnB verwendet. React machte schnell auf sich aufmerksam wegen seines virtuellen DOMs und der Renderingperformanz.
+Die Motivation hinter React war es, seinen Frontendcode leichter darstellbar und besser wartbar zu machen.
+
+Mit React können zusammensetztbare UI-Komponenten erstellt werden. Diese Komponenten enthalten eine XML/HTML-Ähnliche Syntax. Dabei reagieren die einzelnen Komponenten auf Datenänderungen. Durch die Datenänderungen werden die Komponenten in einen neuen Zustand gebracht und erhalten neue Daten.
+
+## Bestandteile von React
+* Komponentenarchitektur
+* Virtueller DOM
+
+## Erstellung einer React-Komponente
+
+![](https://user-images.githubusercontent.com/49209272/56195420-3af24580-6035-11e9-94b7-7977918ae78c.png)
+![](https://user-images.githubusercontent.com/49209272/56196129-8ce79b00-6036-11e9-8157-1cd65961cede.png)
+
+Eines der stärksten Features von React ist die Komponentenzusammensetzung, was auch als component composition bezeichnet wird. Durch dieses Feature ist es möglich das UI in kleine unabhängige Komponenten aufzuteilen.
+
+## Virtueller DOM
+
+Für die Performanz ist von Vorteil, unbrauchbare DOM-Manipulationen zu minimieren oder zu vermeiden. Bei Datenänderungen lässt React es so aussehen, als ob die gesamte Seite neu gerendert wird. Dies funktioniert mit dem virtuellen DOM
+
+![](https://user-images.githubusercontent.com/49209272/56197344-ef419b00-6038-11e9-8fd9-8ad22cfadf25.png)
+
+Anstatt das reale DOM bei jeder Änderung zu aktualisieren, erstellt React eine virtuelle Struktur, die wie der gewünschte Zustand des DOM aussieht.
+React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zustands der Anwendung verwendet React Algorithmen (diffing-Algorithmus, um das echte DOM mit den virtuellen zu vergleichen. Durch den Vergleich versucht dieser Algorithmus so wenig Veränderungen wie möglich vorzunehmen. Dabei kann der diffing-Algorithmus die Differenz zum realen DOM berechnen und nur den Teil des DOM aktualisieren, der geändert wurde. 
+ 
