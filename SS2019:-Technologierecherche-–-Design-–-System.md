@@ -50,6 +50,12 @@ Drückt man den Play Button oben rechts über der Arbeitsfläche, öffnet sich d
 * Einige Funktionalitäten sind schwer zu erlernen (Wie z.B. Knopf-Zustände).
 * Die kostenlose Probezeit sollte mehr als 7 Tage dauern.
 
+** Screenshots**
+
+![](https://cdn-images-1.medium.com/max/1600/1*s9fUmHpmhyF-EHkuHl71mg.png)
+![](https://erlebe-software.de/files/2014/01/UXPin-660x355.png)
+
+***
 
 # Figma
 **Beschreibung:**
@@ -66,10 +72,29 @@ Figma ist eine browserbasierte UI und UX-Design-Anwendung, mit hervorragenden De
 **Nachteile:**
 
 
-# Axure
+# Axure RP
+
+Axure RP ist ein Wireframing, Rapid Prototyping, Dokumentation und Spezifikation Tool, das sich an Web-, Mobil-und Desktop-Anwendungen richtet. Es hilft User-Experience-Spezialisten, Wirtschaftsanalytikern und Produktmanagern bei der Gestaltung von Anwendungen und Websites. Es bietet Drag-and-Drop-Platzierung, Verkleinerung und Formatierung von Widgets.
 
 **Beschreibung:**
-Axure ist ein Wireframing, Rapid Prototyping, Dokumentation und Spezifikation Tool, das sich an Web-, Mobil-und Desktop-Anwendungen richtet. Es hilft User-Experience-Spezialisten, Wirtschaftsanalytikern und Produktmanagern bei der Gestaltung von Anwendungen und Websites. Es bietet Drag-and-Drop-Platzierung, Verkleinerung und Formatierung von Widgets.
+
+Das Anwendungsfenster Axure RP Pro ist in 7 Hauptbereiche unterteilt:
+
+* Sitemap-eine hierarchische Seitenliste
+* Widgets (Seitenobjekte)
+* Meister (Vorlagen oder wiederverwendbare Sammlungen von Widgets)
+* Gestaltungsbereich
+* Seitennotizen und Interaktionen
+* Widget-Anmerkungen und Interaktionen
+* Widget-Manager-eine Liste aller Elemente auf der Seite
+
+Widgets sind unter anderem:
+
+* Drahtgestell: Bild, Texttafel, Hyperlink, Rechteck, Tabelle, Linie (horizontal/vertikal), Menü (horizontal/vertikal), Baum
+* Formularsteuerung: Button (verschiedene Formen, einschließlich Tab-Buttons), Textfeld, Textbereich, Dropdown-Liste, Listenbox, Kästchen, Radio-Taste.
+* Platzhalter, Inline-Rahmen, dynamisches Panel (zur Interaktivität).
+
+Nutzer erstellen kundenspezifische Bedienelemente, indem sie bestehende Widgets kombinieren und Aktionen als Reaktion auf Ereignisse wie OnClick, OnMouseOver und OnMouseOut zuordnen oder Gesten wie Pinch and Swipe berühren. Zum Beispiel können Interface-Panels eine Reihe von Zuständen haben, die jeweils durch Klicken auf ein Element wie eine Tab-Taste, List-Box-Artikel oder Aktionsknopf aktiviert werden.
 
 **Vorteile:**
 
