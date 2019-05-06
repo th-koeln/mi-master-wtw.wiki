@@ -66,8 +66,10 @@ Figma ist eine browserbasierte UI und UX-Design-Anwendung, mit hervorragenden De
 **Nachteile:**
 
 
-# Framer X
+# Axure
+
 **Beschreibung:**
+Axure RP ist der Standard in der interaktiven Wireframe-Software, die Ihnen die Möglichkeit gibt, schneller und einfacher als nur typische Modellwerkzeuge zu liefern. Es hilft Anwendererfahrung Spezialisten, Business-Analysten und Produktmanagern Design-Anwendungen und Websites. Es bietet Drag-and-Drop-Platzierung, Verkleinerung und Formatierung von Widgets.
 
 **Vorteile:**
 
