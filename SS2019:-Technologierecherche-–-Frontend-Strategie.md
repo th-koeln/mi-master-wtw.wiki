@@ -113,6 +113,8 @@ Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-M
 
 ## Service Worker Lifecycle
 
+### Caching
+
 ## Möglichkeiten von Service Worker
 
 ### Caching
