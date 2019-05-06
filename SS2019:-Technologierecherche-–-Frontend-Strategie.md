@@ -120,4 +120,8 @@ React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zus
 
 ## Tools für den Workshop
 
-## Intro
+## Webbrowser - Google Chrome / Google Chrome Canary
+
+## Webserver - Webserver for Chrome
+
+## Texteditor
