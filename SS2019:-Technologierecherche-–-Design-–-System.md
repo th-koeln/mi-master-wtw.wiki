@@ -37,10 +37,12 @@ Am rechten Rand befindet sich der Bereich, über den die Elemente formatiert wer
 Drückt man den Play Button oben rechts über der Arbeitsfläche, öffnet sich die Simulation des Prototypen. Auf diese Weise kann man direkt ausprobieren, ob alles so aussieht wie gewollt und ob die Interaktionen das tun, was sie sollen.
 
 **Vorteile:**
-* Material dealing (and other) components built in
-* Easy to use
-* Built in prototypes for devices 
-* Easy to share and colaborarte just by sending link
+* Einfach zu bedienen.
+* Es wird in Prototypen für Geräte eingebaut. 
+* Teammitglieder können am gleichen Projekt gleichzeitig arbeiten.
+* Konsistenz beim Arbeiten (einmal erstellte Elemente oder ausgesuchte Farben können abgespeichert, benannt und wieder verwendet werden.)
+* Elemente können einfach aus der linken Seite per Drag and Drop auf der Fläche angeordnet werden.
+
 
 **Nachteile:**
 
