@@ -101,6 +101,7 @@ React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zus
  
 ***
 # Service Worker
+![serviceworker_img](https://user-images.githubusercontent.com/49209272/57239240-a2475800-702b-11e9-88ac-6b1b0912a348.png)
 ***
 
 ## Intro
