@@ -112,6 +112,8 @@ Mit dem Service Worker sollen insbesondere Ressourcen dem Cache hinzugefügt wer
 ![](https://user-images.githubusercontent.com/49209272/56159405-dac3bb00-5fc4-11e9-9e32-aa267f5d67a9.png)
 Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-Macht-des-Service-Worker-3740464.html
 
+## Service Worker Lifecycle
+
 ## Möglichkeiten von Service Worker
 
 ### Caching
@@ -125,7 +127,13 @@ Es gibt verschiedenen Caching-Strategien die eingesetzt und implementiert werden
 
 * Network only-Strategie
 
+Bei der Network only-Strategie wird von vorne rein versucht die Ressourcen und Daten über das Netzwerk anzufragen. Da spielt es keine Rolle welche Ressourcen zuvor gecached wurden.
+
 ![ss-network-only](https://user-images.githubusercontent.com/49209272/57220758-c93a6580-6ffc-11e9-8be3-68625f4c682e.png)
+
+Code-Beispiel:
+
+
 
 * Cache only-Strategie
 
@@ -159,8 +167,6 @@ Es gibt verschiedenen Caching-Strategien die eingesetzt und implementiert werden
 ### Web Push
 
 ### Background Sync
-
-## Service Worker Lifecycle
 
 ## Tools für den Workshop
 
