@@ -96,6 +96,10 @@ Widgets sind unter anderem:
 
 Nutzer erstellen kundenspezifische Bedienelemente, indem sie bestehende Widgets kombinieren und Aktionen als Reaktion auf Ereignisse wie OnClick, OnMouseOver und OnMouseOut zuordnen oder Gesten wie Pinch and Swipe berühren. Zum Beispiel können Interface-Panels eine Reihe von Zuständen haben, die jeweils durch Klicken auf ein Element wie eine Tab-Taste, List-Box-Artikel oder Aktionsknopf aktiviert werden.
 
+**Screenshots**
+
+![](https://github.com/ramichr/mi-master-wtw/blob/master/Axure%20RP.PNG?raw=true)
+![](https://docs.axure.com/assets/axure-rp-environment.png)
 **Vorteile:**
 
 **Nachteile:**
