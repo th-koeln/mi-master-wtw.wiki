@@ -48,17 +48,24 @@ Drückt man den Play Button oben rechts über der Arbeitsfläche, öffnet sich d
 
 
 
+# Figma
+**Beschreibung:**
+
+Figma ist eine browserbasierte UI und UX-Design-Anwendung, mit hervorragenden Design-, Prototypen-und Code-Generation-Tools. Es ist derzeit das führende Interface-Design-Tool der Branche, mit robusten Funktionen, die Teams unterstützen, die an jeder Phase des Designprozesses arbeiten.
+
+**Screenshots**
+
+![](https://images.ctfassets.net/1khq4uysbvty/1ECmDehHU4OwiSkY6CG8Gg/3c502330b41477afbcb9f89b434d6b56/og-image-2017-03-30.png)
+![](https://apiumhub.com/wp-content/uploads/2017/01/figma-ux-design-tool.png)
+![](https://cdn-images-1.medium.com/max/800/0*npSUmz0csRYzimcR)
+**Vorteile:**
+
+**Nachteile:**
+
+
 # Framer X
 **Beschreibung:**
 
 **Vorteile:**
 
 **Nachteile:**
-
-# Figma
-**Beschreibung:**
-
-**Vorteile:**
-
-**Nachteile:**
-
