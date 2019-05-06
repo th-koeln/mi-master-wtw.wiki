@@ -118,6 +118,8 @@ React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zus
 
 ### Background Sync
 
+## Service Worker Lifecycle
+
 ## Tools für den Workshop
 
 ## Webbrowser - Google Chrome / Google Chrome Canary
