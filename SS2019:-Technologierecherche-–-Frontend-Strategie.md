@@ -127,7 +127,7 @@ Es gibt verschiedenen Caching-Strategien die eingesetzt und implementiert werden
 
 * Network only-Strategie
 
-Bei der Network only-Strategie wird von vorne rein versucht die Ressourcen und Daten über das Netzwerk anzufragen. Da spielt es keine Rolle welche Ressourcen zuvor gecached wurden.
+Bei der Network only-Strategie wird von vorne rein versucht die Ressourcen/Daten über das Netzwerk anzufragen. Da spielt es keine Rolle welche Ressourcen zuvor gecached wurden.
 
 ![ss-network-only](https://user-images.githubusercontent.com/49209272/57220758-c93a6580-6ffc-11e9-8be3-68625f4c682e.png)
 
@@ -137,12 +137,16 @@ Code-Beispiel:
 
 * Cache only-Strategie
 
+Bei der Cache only-Strategie wird versucht Ressourcen/Daten ausschließlich vom Cache anzufordern.
+
 ![ss-cache-only](https://user-images.githubusercontent.com/49209272/57220713-ae67f100-6ffc-11e9-8f24-193331f56a73.png)
 
 <img width="801" alt="cache-only" src="https://user-images.githubusercontent.com/49209272/57223405-3999b480-7006-11e9-8a45-279cd64a7e9c.png">
 
 
 * Network, falling back to cache-Strategie
+
+Bei der Network, falling back to cache-Strategie wird versucht die Ressourcen/Daten über das Netzwerk anzufordern. Sollte das nicht gelingen wird geschaut ob sich die Ressourcen/Daten im Cache befinden und aus diesem geladen. Jedoch kann das dazu führen, dass Nutzer eventuell nicht die neusten Ressourcen/Daten ausgeliefert bekommen. Deshalb ist es unter anderem auch notwendig den Cache immer zu aktualisieren.
 
 ![ss-network-falling-back-to-cache](https://user-images.githubusercontent.com/49209272/57220792-f71faa00-6ffc-11e9-8427-521e28025f38.png)
 
