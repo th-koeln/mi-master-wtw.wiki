@@ -93,6 +93,33 @@ Im Vergleich zu anderen Optionen überwiegen bei JWT die Vorteile:
 
 ![](https://heise.cloudimg.io/width/765/q50.png-lossy-50.webp-lossy-50.foil1/_www-heise-de_/developer/imgs/06/2/1/5/9/5/7/4/abb5-56f8ee31420ffde0.jpeg)
 
+# Passwort Hashing
+
+**Was ist Passwort Hashing?**
+
+Passwort Hashing bedeutet das Anwenden einer Hashfunktion auf ein Passwort. Eine Hashfunktion (“hash'” ist englisch und steht für zerhacken) ist eine sogenannte Streuwertfunktion, die es ermöglichst große Eingabemengen auf (meist kleinere) Zielmengen zu projizieren. Oftmals haben die Zielmengen auch festgelegte Länge.
+
+Für den Secure Hash Algorithm (kurz SHA) beträgt die Länge der Zielmenge z.B. immer 160 Bit, die wiederum oftmals als 40-stellige Hexadezimalzahl notiert wird.
+
+Moderne Web-Applikationen bieten häufig die Verwendung von Benutzerkonten an und müssen deshalb unvermeidlich Benutzerdaten speichern. Für die Authentifizierung gegenüber der Web-Applikation werden im Normalfall Benutzernamen und Passwörter verwendet.
+
+![](http://www.unixwiz.net/images/password-hash-1.gif)
+
+![](https://filosophy.org/images/writing/what-is-a-password-anyway--2.jpeg)
+
+Häufig werden Hashfunktionen verwendet, um die gespeicherten Passwörter unkennbar zu machen. Die Wahl der Hashfunktion ist essentiell, da viele weit verbreitete Methoden veraltet sind und somit kaum Sicherheit bieten.
+
+Der Hashing Algorithmus MD5 ist immer noch häufig im Einsatz, obwohl bereits 1996 die ersten Schwachstellen in dem Algorithmus entdeckt wurden. Auch der oft verwendete Nachfolger SHA1 weist mittlerweile Sicherheitslücken auf. Als sichere Hashingfunktion kann SHA2, zukünftig SHA-3, angesehen werden.
+
+**Hinzufügen von Salt zum Hashing: Eine bessere Möglichkeit, Passwörter zu speichern**
+
+![](https://cdn.auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/password-salt-example.png)
+
+**Passwortspeicherung mit Hashfunktionen**
+
+![](https://learncryptography.com/assets/content/images/DatabaseHashLogin.jpg)
+
+![](http://crppit.epfl.ch/documentation/Hash_Function/Documentation/iguide-crypto-hashes_fichiers/password-hash-2.gif)
 
 # HTTPS
 HTTP (Hypertext Transfer Protocol) ist das grundlegende Protokoll zum Senden von Daten zwischen Ihrem Webbrowser und den von Ihnen besuchten Websites. Und HTTPS ist die sichere Version davon. (Das „S“ steht einfach für „secure“ (sicher).
