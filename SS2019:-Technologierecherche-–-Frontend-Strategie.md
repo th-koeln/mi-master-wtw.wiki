@@ -133,19 +133,27 @@ Bei der Network only-Strategie wird von vorne rein versucht die Ressourcen und D
 
 Code-Beispiel:
 
-
+<img width="801" alt="network-only" src="https://user-images.githubusercontent.com/49209272/57223397-30a8e300-7006-11e9-84bb-6e59515e0bc8.png">
 
 * Cache only-Strategie
 
 ![ss-cache-only](https://user-images.githubusercontent.com/49209272/57220713-ae67f100-6ffc-11e9-8f24-193331f56a73.png)
 
+<img width="801" alt="cache-only" src="https://user-images.githubusercontent.com/49209272/57223405-3999b480-7006-11e9-8a45-279cd64a7e9c.png">
+
+
 * Network, falling back to cache-Strategie
 
 ![ss-network-falling-back-to-cache](https://user-images.githubusercontent.com/49209272/57220792-f71faa00-6ffc-11e9-8427-521e28025f38.png)
 
+<img width="800" alt="network, falling back to cache" src="https://user-images.githubusercontent.com/49209272/57223425-46b6a380-7006-11e9-847c-d0c36d160789.png">
+
+
 * Cache, falling back to network-Strategie
 
 ![ss-falling-back-to-network-2](https://user-images.githubusercontent.com/49209272/57220766-cfc8dd00-6ffc-11e9-9942-2a7a5512ef58.png)
+
+<img width="802" alt="Cache, falling back to network" src="https://user-images.githubusercontent.com/49209272/57223438-51713880-7006-11e9-879c-91e2ed331d57.png">
 
 * Cache & Network Race
 
@@ -155,9 +163,13 @@ Code-Beispiel:
 
 ![ss-cache-then-network](https://user-images.githubusercontent.com/49209272/57220795-fbe45e00-6ffc-11e9-9a98-1cba1600e563.png)
 
+<img width="803" alt="Cache then network" src="https://user-images.githubusercontent.com/49209272/57223464-706fca80-7006-11e9-92f9-f0957f04abf5.png">
+
 * Generic Fallback-Strategie
 
 ![ss-generic-fallback-3](https://user-images.githubusercontent.com/49209272/57220800-fedf4e80-6ffc-11e9-87a9-ff31058a9dee.png)
+
+<img width="797" alt="Generic fallback" src="https://user-images.githubusercontent.com/49209272/57223470-782f6f00-7006-11e9-9db7-eae27764f33f.png">
 
 
 ### Offline
