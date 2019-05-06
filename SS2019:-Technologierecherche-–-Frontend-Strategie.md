@@ -115,15 +115,15 @@ Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-M
 
 ![sw-lifecycle](https://user-images.githubusercontent.com/49209272/57236292-00bd0800-7025-11e9-990a-b739cc37dd7c.png)
 
-* Install: Um den Service Worker für die Anwendung installieren zu können muss diese registriert werden (**nicht** in der Service-Worker-Datei). Zum Error kann es kommen wenn statischen Ressourcen/Daten nicht gecached werden konnten.
+* **Install:** Um den Service Worker für die Anwendung installieren zu können muss diese registriert werden (**nicht** in der Service-Worker-Datei). Zum Error kann es kommen wenn statischen Ressourcen/Daten nicht gecached werden konnten.
 
-* Activate: Nach der Installation folgt die Aktivierung des Service Workers. Nach der Aktivierung des Service Workers ist die Installation abgeschlossen und der Service Worker kann unter dem angegebenen Scope (Geltungsbereich) genutzt werden.
+* **Activate:** Nach der Installation folgt die Aktivierung des Service Workers. Nach der Aktivierung des Service Workers ist die Installation abgeschlossen und der Service Worker kann unter dem angegebenen Scope (Geltungsbereich) genutzt werden.
 
-* Idle: Keines der registrierten Events wird aufgerufen und der Service Worker wartet auf neue Events.
+* **Idle:** Keines der registrierten Events wird aufgerufen und der Service Worker wartet auf neue Events.
 
-* Fetch: Der Service Worker agiert als Proxy zwischen Anwendung und Netzwerk und überwacht Anfragen an das Netzwerk.
+* **Fetch:** Der Service Worker agiert als Proxy zwischen Anwendung und Netzwerk und überwacht Anfragen an das Netzwerk.
 
-* Terminated: Der Service Worker wird nicht weiter benötigt und wurde beendet.
+* **Terminated:** Der Service Worker wird nicht weiter benötigt und wurde beendet.
 
 ## Möglichkeiten von Service Worker
 
