@@ -118,27 +118,34 @@ Quelle: https://www.heise.de/developer/artikel/Progressive-Web-Apps-Teil-2-Die-M
 
 **Caching-Strategien**
 
-![ss-cache-only](https://user-images.githubusercontent.com/49209272/57220713-ae67f100-6ffc-11e9-8f24-193331f56a73.png)
-![ss-network-only](https://user-images.githubusercontent.com/49209272/57220758-c93a6580-6ffc-11e9-8be3-68625f4c682e.png)
-![ss-falling-back-to-network-2](https://user-images.githubusercontent.com/49209272/57220766-cfc8dd00-6ffc-11e9-9942-2a7a5512ef58.png)
-![ss-cache-and-network-race](https://user-images.githubusercontent.com/49209272/57220786-f25af600-6ffc-11e9-95bb-05ca9b4a4e67.png)
-![ss-network-falling-back-to-cache](https://user-images.githubusercontent.com/49209272/57220792-f71faa00-6ffc-11e9-8427-521e28025f38.png)
-![ss-cache-then-network](https://user-images.githubusercontent.com/49209272/57220795-fbe45e00-6ffc-11e9-9a98-1cba1600e563.png)
-![ss-generic-fallback-3](https://user-images.githubusercontent.com/49209272/57220800-fedf4e80-6ffc-11e9-87a9-ff31058a9dee.png)
-
 
 * Network only-Strategie
 
+![ss-network-only](https://user-images.githubusercontent.com/49209272/57220758-c93a6580-6ffc-11e9-8be3-68625f4c682e.png)
+
 * Cache only-Strategie
 
-* Network, falling back to network-Strategie
+![ss-cache-only](https://user-images.githubusercontent.com/49209272/57220713-ae67f100-6ffc-11e9-8f24-193331f56a73.png)
+
+* Network, falling back to cache-Strategie
+
+![ss-network-falling-back-to-cache](https://user-images.githubusercontent.com/49209272/57220792-f71faa00-6ffc-11e9-8427-521e28025f38.png)
 
 * Cache, falling back to network-Strategie
 
+![ss-falling-back-to-network-2](https://user-images.githubusercontent.com/49209272/57220766-cfc8dd00-6ffc-11e9-9942-2a7a5512ef58.png)
+
+* Cache & Network Race
+
+![ss-cache-and-network-race](https://user-images.githubusercontent.com/49209272/57220786-f25af600-6ffc-11e9-95bb-05ca9b4a4e67.png)
+
 * Cache then network-Strategie
+
+![ss-cache-then-network](https://user-images.githubusercontent.com/49209272/57220795-fbe45e00-6ffc-11e9-9a98-1cba1600e563.png)
 
 * Generic Fallback-Strategie
 
+![ss-generic-fallback-3](https://user-images.githubusercontent.com/49209272/57220800-fedf4e80-6ffc-11e9-87a9-ff31058a9dee.png)
 
 
 ### Offline
