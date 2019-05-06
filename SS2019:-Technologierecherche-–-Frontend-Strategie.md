@@ -103,3 +103,21 @@ React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zus
 ***
 # Service Worker
 ***
+
+## Intro
+
+## Möglichkeiten von Service Worker
+
+### Caching
+
+### Offline
+
+### Performance
+
+### Web Push
+
+### Background Sync
+
+## Tools für den Workshop
+
+## Intro
