@@ -1,6 +1,6 @@
 # CSS Frameworks
 
-CSS-Frameworks sind Sammlungen von Gestaltungsmitteln und -Elementen,  die bei einem einheitlichen und standardisierten Webdesign helfen. Um Websiten und Web-Applikationen responsive* zu gestalten, basieren CSS-Frameworks auf Grid-Gestaltungsrastern und grundlegenen Gestaltungselementen, grafischen Elementen und CSS-Anpassungen, wie Hilfsklassen und Stylesheets. Eine Übersicht der bekanntesten Frameworks bietet die Website [usablica](http://usablica.github.io/front-end-frameworks/compare.html?v=2.0). 
+CSS-Frameworks sind Sammlungen von Gestaltungsmitteln und -Elementen, die bei einem einheitlichen und standardisierten Webdesign helfen. Um Websiten und Web-Applikationen responsive* zu gestalten, basieren CSS-Frameworks auf Grid-Gestaltungsrastern und grundlegenen Gestaltungselementen, grafischen Elementen und CSS-Anpassungen, wie Hilfsklassen und Stylesheets. Eine Übersicht der bekanntesten Frameworks bietet die Website [usablica](http://usablica.github.io/front-end-frameworks/compare.html?v=2.0). 
 Einige weitverbreitete Frameworks werden im Folgenden näher vorgestellt.
 
 * erleichtern das Erstellen von optisch und funktional modernen Websites
@@ -31,7 +31,7 @@ Installation über [GitHub](https://github.com/zurb/foundation-sites), [Download
 
 
 **Nachteile**
-	- 
+
 	
 **Beispiel-Syntax für Basic Flex Grid**
 
@@ -324,39 +324,26 @@ Eine Basisregel wird auf ein Element unter Verwendung eines Elementselektors, ei
 Zu den Basis-Stilen gehören die Einstellung von Überschriftengrößen, Standardlinkstilen, Standardschriftarten und Körperhintergründen. Es sollte nicht nötig sein, !important in einem Base Style zu verwenden.
 
 Codebeispiel für Base-Styles
+`_base.sass`
 ```
-html, body, form { 
-margin: 0; padding: 0; 
-} 
+body
+    font-family: ..
 
-input[type=text] { 
-border: 1px solid #999; 
-}
+*
+    box-sizing: ..
 
-a {
- color: #039; 
-} 
-
-a:hover {
- color: #03C;
-}
+a
+    color: ..
+    &:hover:
+        color: ...
 ```
 
 **Layout-Styles/Rules**
-Layoutregeln unterteilen die Seite in Abschnitte. Layouts halten ein oder mehrere Module zusammen. Divs, margin und floats betreffend
-	- Element-Selektoren vermeiden
+Layoutregeln unterteilen die Seite in Abschnitte. Layouts halten ein oder mehrere Module zusammen. Dabei legen Sie nur fest, wie Übergeordnete Elemente, wie Header, Footer, SideBars angeordnet werden, nicht wie die einzelnen Elemente in diesen gestaltet werden.
 
 Code-Beispiel
 ```
- #article {
-    float: left;
-}
-
 #sidebar {
-    float: right;
-}
-
-.l-flipped #article {
     float: right;
 }
 
@@ -364,48 +351,55 @@ Code-Beispiel
     float: left;
 }
 
-.l-grid {
-    margin: 0;
-    padding: 0;
-    list-style-type: none;
-}
-
-.l-grid > li {
-    display: inline-block;
-    margin: 0 0 10px 10px; 
-} 
 ```
 
 **Modul-Styles**
-Module sind die wiederverwendbaren, modularen Teile unseres Designs. Sie sind konkrete Komponenten einer Seite, wie Navigationsleisten, Widgets etc. Module befinden sich innerhalb von Layoutkomponenten. Module können manchmal auch in anderen Modulen eingesetzt werden. Jedes Modul sollte so konzipiert sein, dass es als eigenständige Komponente existiert. Dadurch wird die Seite flexibler.
+Module sind die wiederverwendbaren, modularen Teile einer Website. Sie sind die konkreten Komponenten einer Seite, wie Navigationsleisten, Widgets etc. Module befinden sich innerhalb von Layoutkomponenten und können manchmal innerhalb anderen Modulen sein. Jedes Modul sollte so konzipiert sein, dass es als eigenständige Komponente existiert. Dadurch wird die Seite flexibler. Zu jedem er unten 
 
-Code-Beispiel
+Code-Beispiel (HTML/Jade)
+
 ```
-<div class="fld">
-    <span>Folder Name</span>
-</div>
+header#header                   //Layout-Komponente
+    ul.nav                      //Modul-Element
+        li.nav--item test
+```
 
-/* The Folder Module */
-.fld > span {
-    padding-left: 20px;
-    background: url(icon.png);
-}
+```
+main#main
+.card
+    .card--label test1
+    .card--text Lorem ipsum..
+    ul.card--tags.tag Lorem
+        li.tags--tag ipsum
+
+```
+CSS
+
+```
+.card
+
+    max-width: 400px
+
+    &--label.                      //Nesting-Feature SASS
+        padding: 2px 3px
+        margin-bottom: 10px
+        background-color: black
+        color: white
 ```
 
 **Zustandsregeln** (State Rules)
-Zustandsregeln sind Möglichkeiten, zu beschreiben, wie unsere Module oder Layouts in einem bestimmten Zustand aussehen werden. Ist es versteckt oder erweitert? Ist es aktiv oder inaktiv? Es geht darum, zu beschreiben, wie ein Modul oder Layout auf kleineren oder größeren Bildschirmen aussieht. Es geht auch darum, zu beschreiben, wie ein Modul in verschiedenen Ansichten wie der Homepage oder der Innenseite aussehen könnte.
+Zustandsregeln sind Möglichkeiten, zu beschreiben, wie die Module oder Layouts in einem bestimmten Zustand aussehen werden. Dieser kann versteckt oder erweitert, aktiv oder inaktiv sein. Dabei wird beschrieben, wie ein Modul oder Layout auf kleineren oder größeren Bildschirmen und verschiedenen Ansichten aussieht.
 
 Code-Beispiel
+`_state.sass`
+Beispiel: in HTML wird nav-Element um .is-selected erweitern
 ```
-.tab {
-    background-color: purple;
-    color: white;
-}
-
-.is-tab-active {
-    background-color: white;
-    color: black;
-}
+.nav
+    
+    &--item
+        &.is-selected
+            color:blue
+```
 ```
 
 **Themenregeln** (Theme Rules)
@@ -413,7 +407,7 @@ Die optionalen Themenregeln sind ähnlich wie die Zustandsregeln, da sie beschre
 Hierbei werden durch Variablen das Layout und die Darstellung einer Seite je nach Theme gestaltet.
 
 ## OOCSS (Object-Oriented CSS)
-Das OOCSS wurde 2008 von Nicole Sullivan entwickelt. Es nutzt Prinzipien der Object Orientierten Programmierung
+Das [OOCSS](http://oocss.org) wurde 2008 von Nicole Sullivan entwickelt. Es nutzt Prinzipien der Object Orientierten Programmierung
 * Decoupling
 * Single Responsibility Prinzip & Seperation of Concerns
 * Encapsulation (für Wiederverwendbarkeit)
