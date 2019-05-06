@@ -1,8 +1,98 @@
-# Sicherheit 
+#  Sicherheit 
 
 Haben Sie Zweifel, ob eine Website sicher ist? Sie befürchten, dass eine zwielichtige Video-Streaming-Website Ihren PC infizieren könnte? Sie suchen nach einem Online-Shop und wissen nicht, wem Sie Ihre Kreditkartendaten anvertrauen können?
 
 Vorsicht ist immer angebracht und es ist von größter Wichtigkeit, zu überprüfen, ob eine Website sicher ist, bevor Sie persönliche Informationen (z. B. Kreditkartennummern, Passwörter, Adressen usw.) übermitteln. In dieser Anleitung gebe ich Ihnen einige schnelle und einfache Tipps, mit denen Sie riskante URLs meiden und die Vertrauenswürdigkeit einer Website überprüfen können.
+
+# JSON Web Token (JWT) 
+JWT ist die Abkürzung für “JSON Web Token”, das für den Einsatz im Web konzipiert wurde. Typisches Einsatzgebiet für JWT ist die fortlaufende Authentifizierung bei SSO (“single sign-on”), JWT ist aber flexibel einsetzbar für alle Bereiche, in denen kompakte, signierte und  verschlüsselte Informationen übertragen werden müssen.
+
+ **Wie wird das JWT genutzt**
+
+Da JWT erst sinnvoll ist, wenn eine Signatur verwendet wird, muss vor der eigentlichen Nutzung ein Schlüssel (der RFC 7519 spricht vom “secret”) festgelegt werden. Dieser kann – z.B. als Antwort auf ein Login – zwischen den Kommunikationspartnern ausgetauscht werden. Asymmetrische Verfahren werden auch unterstützt, es werden dann die öffentlichen Schlüssel ausgetauscht. Der Schlüssel sollte mindestens über eine gesicherte HTTP-Verbindung (HTTPS) übertragen werden, um ein einfaches Auslesen zu vermeiden. Noch besser ist natürlich der Gebrauch asymmetrischer Verfahren.
+
+Mit dem Austausch des Schlüssels kann nun die Kommunikation zwischen den beiden Partnern durchgeführt werden. Dazu generiert die Applikation für ihren Request den vereinbarten JWT mit dem Schlüssel des Partners und liefert das JWT als Parameter (z.B. ‘jwt’ bei GET-Requests) oder als “Authorization”-Header (bei POST, PUT, OPTIONS, DELETE) an den Partner aus.
+
+**Aufbau eines JWT-Token**
+
+Das JWT ist ein einfacher String, der als Request-Parameter oder im Header übertragen wird. 
+
+Ein JWT hat den folgenden Aufbau:
+
+``` HEADER.PAYLOAD.SIGNATURE```
+
+Ein JWT-Token besteht also aus drei Teilen
+
+* Header
+* Payload
+* Signatur
+
+**Header**
+
+Der **Header** beschreibt den Signatur- und/oder Verschlüsselungsalgorithmus und den Token-Typ. Die Daten werden im JSON-Format abgelegt und Base64-kodiert. 
+
+Das vorliegende Beispiel sieht im Klartext so aus:
+
+```{"alg":"HS256","typ":"JWT"}```
+
+Im Beispiel wurde die Payload des JWT mit HMAC SHA256 (abgekürzt “HS256”) signiert.
+
+![](https://image.slidesharecdn.com/bonn-agile-2017-de-web-170503081839/95/autorisierung-und-authentifizierung-in-microserviceumgebungen-20-638.jpg?cb=1493799769)
+
+**Payload**
+
+Als **Payload** wird das JSON-Objekt bezeichnet, das aus einer “beliebigen” Anzahl von Key/Value-Paaren besteht. Diese Key/Value-Paare werden ”Claims” genannt . Der Payload  wird ebenfalls Base64-kodiert.
+
+Im Beispiel hat der Payload folgenden Inhalt:
+
+```{ "id": "1234567890", "name": "Martha Tester" , "role" :"admin" }```
+
+Claims können in drei verschiedene Typen aufgeteilt werden: registrierte, öffentliche und private Claims.
+
+**Registrierte Claims**
+
+Es handelt sich hierbei um Keys, deren Zweck in einem Standard festgelegt ist.  Die Spezifikation definiert, dass alle Claims optional sind! Applikationen können also frei wählen, ob sie diese Felder nutzen. Wenn sie genutzt werden, sind öffentliche Claims wie folgt zu nutzen 
+* “iss” (Issuer): identifiziert die Einheit, die das JWT ausgegeben hat; Beispiel: die ID einer bestimmten JIRA-Applikation
+* “sub” (Subject): Dieses Feld wird dazu genutzt, den Nutzer, auf den sich eine Aktion bezieht, zu identifizieren; Beispiel: der Nutzer, der in JIRA eine Aktion ausgelöst hat
+* “aud” (Audience): identifiziert potenzielle Empfänger des JWT
+* “exp” (expiration time): der Zeitpunkt, zu dem das JWT-Token nicht mehr akzeptiert werden darf
+
+**Öffentliche (“Public”) Claims**
+
+Diese Claims bezeichnen Key/Values, die zusätzlich zum Standard genutzt werden können. Um Kollisionen in der Semantik der Keys ausschließen zu können, sind diese Claims öffentlich registriert.
+
+**Private Claims**
+
+Hierbei handelt es sich um Keys, die bei verschiedenen JWT-Nutzungen eine unterschiedliche Semantik aufweisen können. Die Keys sind für Parteien gedacht, die über JWT kommunizieren wollen und für ihren Anwendungsfall einen Key explizit vereinbaren wollen. Die Namen sind nicht öffentlich registriert 
+
+![](https://cdn-images-1.medium.com/max/1600/1*tW-8Y2edq04b4__zF0Jm9Q.png)
+
+
+**Signatur**
+
+Das letzte Element ist die **Signatur**, die aus dem Header und der Payload berechnet wird.
+
+```content = base64UrlEncode(header) + "." + base64UrlEncode(payload);```
+
+```signature = HMACSHA256(content, secret);```
+
+Auch die daraus entstehende Signatur wird ebenfalls Base64-kodiert und bildet den dritten Abschnitt des JWT.
+
+![](https://image.slidesharecdn.com/restfulauthenticationsystems-141124004257-conversion-gate01/95/token-based-authentication-systems-9-638.jpg?cb=1416789862)
+
+**Vorteile**
+
+Im Vergleich zu anderen Optionen überwiegen bei JWT die Vorteile: 
+
+* die einfache Integrierbarkeit in viele Programmiersprachen
+* die zuverlässige Authentifizierung bei gleichzeitigem Reduzieren des Netzwerk-Overheads
+* die Nutzbarkeit im SSO-Fall sowie bei Login-Autorisierungen.
+* Zusätzlich haben die JWTs verglichen mit SAML-Anwendungen den deutlich kleineren Footprint. JSON Web Tokens scheinen demnach für die Nutzer-Authentifizierung in einer Microservice-Umgebung die geeignetste Variante zu sein.
+
+**Benutzerauthentifizierung in Microservice-Umgebungen**
+
+![](https://heise.cloudimg.io/width/765/q50.png-lossy-50.webp-lossy-50.foil1/_www-heise-de_/developer/imgs/06/2/1/5/9/5/7/4/abb5-56f8ee31420ffde0.jpeg)
+
 
 # HTTPS
 HTTP (Hypertext Transfer Protocol) ist das grundlegende Protokoll zum Senden von Daten zwischen Ihrem Webbrowser und den von Ihnen besuchten Websites. Und HTTPS ist die sichere Version davon. (Das „S“ steht einfach für „secure“ (sicher).
