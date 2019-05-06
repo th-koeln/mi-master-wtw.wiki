@@ -95,11 +95,11 @@ Für die Performanz ist von Vorteil, unbrauchbare DOM-Manipulationen zu minimier
 
 Anstatt das reale DOM bei jeder Änderung zu aktualisieren, erstellt React eine virtuelle Struktur, die wie der gewünschte Zustand des DOM aussieht.
 React hält das reale DOM mit dem virtuellen synchron. Bei der Änderung des Zustands der Anwendung verwendet React Algorithmen (diffing-Algorithmus, um das echte DOM mit den virtuellen zu vergleichen. Durch den Vergleich versucht dieser Algorithmus so wenig Veränderungen wie möglich vorzunehmen. Dabei kann der diffing-Algorithmus die Differenz zum realen DOM berechnen und nur den Teil des DOM aktualisieren, der geändert wurde. 
-
-
-
-
-
+ 
+ 
+ 
+ 
+ 
 ***
 # Service Worker
 ***
