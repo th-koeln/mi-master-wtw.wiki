@@ -26,7 +26,7 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 
 UXPin bietet einige Möglichkeiten. So kann man mit mehreren Personen parallel am Prototypen arbeiten, ohne dass entsprechende Teile des Prototypen für andere Nutzer gesperrt werden müssen. Des Weiteren kann jeder, der den entsprechenden Link hat, ohne Account auf den Prototypen zugreifen und direkt im Prototypen Kommentare hinterlassen. Die Zusammenarbeit und Kommunikation mit dem Entwicklungsteam wird so deutlich vereinfacht. Außerdem können Spezifikationen direkt im Tool zu dem entsprechenden Element erzeugt werden. Automatisch mitgeliefert werden hier Styles, wie genutzte Schriftarten, Größen, Farben etc. Auch auf diese Spezifikation, das sogenannte “Design System”, können die Entwickler einfach über einen Link zugreifen.
  
-### Beschreibung
+**Beschreibung:**
 
 Über Edit design gelangt man in den Bereich, in dem der Entwurf eines Prototypen stattfindet. Dabei ist der mittlere Bereich die Arbeitsfläche, auf der die Elemente per Drag and Drop angeordnet werden können. Am linken Rand befinden sich die Elemente, die zum Aufbau des Prototypen genutzt werden können. In den UXPin-eigenen Libraries stehen grundlegende Elemente, sowie einige spezifische Elemente z. B. für iOS oder Android zur Verfügung. Außerdem kann man selber Elemente erstellen und als UI-Pattern in einer eigenen Library speichern. Auch Farben, Typographie und Bilder können gespeichert werden. Diese Library ist ebenfalls links am Rand zur weiteren Verwendung zu finden.
 
@@ -36,9 +36,27 @@ Am rechten Rand befindet sich der Bereich, über den die Elemente formatiert wer
 
 Drückt man den Play Button oben rechts über der Arbeitsfläche, öffnet sich die Simulation des Prototypen. Auf diese Weise kann man direkt ausprobieren, ob alles so aussieht wie gewollt und ob die Interaktionen das tun, was sie sollen.
 
+**Vorteile:**
+* Material dealing (and other) components built in
+* Easy to use
+* Built in prototypes for devices 
+* Easy to share and colaborarte just by sending link
+
+**Nachteile:**
 
 
 
-# React Sketch app
 # Framer X
+**Beschreibung:**
+
+**Vorteile:**
+
+**Nachteile:**
+
 # Figma
+**Beschreibung:**
+
+**Vorteile:**
+
+**Nachteile:**
+
