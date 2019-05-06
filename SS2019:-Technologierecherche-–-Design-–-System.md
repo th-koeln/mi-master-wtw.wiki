@@ -54,7 +54,9 @@ Drückt man den Play Button oben rechts über der Arbeitsfläche, öffnet sich d
 ![](https://cdn-images-1.medium.com/max/1600/1*s9fUmHpmhyF-EHkuHl71mg.png)
 ![](https://erlebe-software.de/files/2014/01/UXPin-660x355.png)
 
-**Installation**
+**Webseite**
+
+[https://www.uxpin.com/](https://www.uxpin.com/)
 
 ***
 
@@ -101,6 +103,8 @@ Axure RP ist ein Wireframing, Rapid Prototyping, Dokumentation und Spezifikation
 
 Das Anwendungsfenster Axure RP Pro ist in 7 Hauptbereiche unterteilt:
 
+![](https://docs.axure.com/assets/axure-rp-environment.png)
+
 * Sitemap-eine hierarchische Seitenliste
 * Widgets (Seitenobjekte)
 * Meister (Vorlagen oder wiederverwendbare Sammlungen von Widgets)
@@ -139,7 +143,7 @@ Documentation link: [https://docs.axure.com/axure-rp/installing-activating/activ
 **Screenshots**
 
 ![](https://github.com/ramichr/mi-master-wtw/blob/master/Axure%20RP.PNG?raw=true)
-![](https://docs.axure.com/assets/axure-rp-environment.png)
+
 
 **Installation**
 
