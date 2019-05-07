@@ -133,7 +133,6 @@ Documentation link: [https://docs.axure.com/axure-rp/installing-activating/activ
 * detailierte Einstellungsmöglichkeiten für Kommentare (Autor, Zielperson, Status etc.)
 * Interaktive Bedienbarkeit der Prototypen
 * Breite Auswahl und Kombinationsmöglichkeiten von Links, Verzweigungen und Aktionen
-* Große Community: Download von Shapes
 * Gute Onlinehilfe: Video Tutorials
 
 **Nachteile:**
@@ -147,4 +146,24 @@ Documentation link: [https://docs.axure.com/axure-rp/installing-activating/activ
 
 **Installation**
 
-Download Link: [https://www.axure.com/download](https://www.axure.com/download) 
+Download Link: [https://www.axure.com/download](https://www.axure.com/download)
+
+***
+
+# Andere Vorschläge:
+
+## Framer X :
+
+[https://www.framer.com/docs](https://www.framer.com/docs) 
+
+## InVision DSM 
+
+[https://www.invisionapp.com/design-system-manager/](https://www.invisionapp.com/design-system-manager/)
+
+## EOS Design System — an open source and customizable built on top of Bootstrap following the Atomic Design concept. 
+
+[https://www.eosdesignsystem.com/](https://www.eosdesignsystem.com/)
+
+## Specify — a tool to create, scale and maintain a design system.
+
+[https://www.specifyapp.com/](https://www.specifyapp.com/)
