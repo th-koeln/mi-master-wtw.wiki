@@ -16,7 +16,7 @@ UX design steht für User Experience Design. Nicht zu verwechseln mit dem UI-Des
 * **Learnable:** Die Inhalte müssen befahrbar und einfach genug sein, um vom Benutzer während der Nutzung erlernt zu werden.
 * **Mamorable:** Der Benutzer sollte in der Lage sein, zum Produkt zurückzukehren, ohne es neu erlernen zu müssen
 * **Accessible:** Inhalte müssen für Menschen mit Behinderungen zugänglich sein.
-* **Credible:** Nutzer müssen sich trauen und glauben, was man ihnen sagt.
+* **Credible:** Nutzer müssen sich trauen und glauben, was in dem Inhalt ist.
 
 ## Tools für die Erstellung eines Design Systems:
 
