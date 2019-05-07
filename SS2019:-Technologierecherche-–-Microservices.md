@@ -125,7 +125,7 @@ Solche Informationen sind z.B. Name des Services, Informationen über den Source
 ***
 
 # Integration und Kommunikation 
-Microservices müssen auf unterschiedlichen Ebenen integriert werden und kommunizieren miteinander.
+Microservices müssen auf unterschiedlichen Ebenen integriert werden und kommunizieren miteinander. Dies findet auch verschiedenen Ebenen statt. Die erste Ebene ist für den Client bestimmt. Dort kann die Integration über eine Web-Schnittstelle über verschiedene Möglichkeiten stattfinden. Für die Kommunikation zwischen den Microservices gibt es verschiedene Lösungsansätze, wie REST oder Messaging. Die Ebene der Datenbank wird durch die Aufteilung der MS in Bounded Kontexts bestimmt. Als Letztes sind Schnittstellen eine wichtige Grundlage für die Kommunikation. Dabei sind Aspekte, wie Änderbarkeit, Routing und das Robustheitsprinzip zu beachten.
 
 ## Microfrontends vs Monolith Frontends
 Die Autoren des[Microservices](https://microservices-buch.de)-Buches empfehlen, dass jeder Microservice seine eigene UI mitbringen solle. Die Gründe dafür sind nicht nur der Konsistenz des Architektur-Stils zuzuschreiben. Die Autoren unterscheiden dabei folgende Ansätze: 
@@ -155,9 +155,6 @@ Auf Datenbankebene können Microservices sich eine Datenbank teilen und so gemei
 Eine mögliche Alternative ist die Replikation von Daten und die Nutzung von Schemata in einer gemeinsam genutzt Datenbank. Dabei darf es keine Beziehungen zwischen den Schemata geben und die Replikation darf keine Abhängigkeit der Datenbankschemata einführen. Durch die Replikation entsteht jedoch eine redundante Speicherung der Daten. Das bedeutet, es dauert einige Zeit, bis Änderungen überall repliziert wurden. Um Lese- und Schreibfehler zu vermeiden, empfehlen die Autoren des Buches die eigene Implementierung der Replikation. 
 
 
-*** 
-
-_// Todo_
-
-Schnittstellen
+## Schnittstellen
 Jedes MS-System hat verschiedene Arten von Schnittstellen. Dabei gibt es interne Schnittstellen zwischen den Microservices und externe Schnittstellen, die Entwickler außerhalb der Organisation nutzen können. Die Änderungen an Schnittstellen bringen immer auch Aufwand für das Team oder die Teams mit sich. Tests können dabei helfen, dass Schnittstellenänderungen abgesichert werden. Wenn ein MS eine Schnittstelle ändern, sollte auch die alte Version noch verfügbar sein. Dadurch müssen die Microservices, die von der alten Schnittstelle abhängen nicht sofort neu deployt werden.
+Schnittstellen sollen sich nach dem Robustheitsprinzip verhalten. Dies besagt, dass alle Komponenten bei der Nutzung von anderen Komponenten sich an die Vorgaben für diese halten sollen, aber bei Fehlern bei der eigenen Nutzung diese kompensieren. Dies verbessert die Interoperabilität.
