@@ -93,6 +93,10 @@ Im Vergleich zu anderen Optionen überwiegen bei JWT die Vorteile:
 
 ![](https://heise.cloudimg.io/width/765/q50.png-lossy-50.webp-lossy-50.foil1/_www-heise-de_/developer/imgs/06/2/1/5/9/5/7/4/abb5-56f8ee31420ffde0.jpeg)
 
+Quele :https://blog.codecentric.de/2016/11/json-web-token-jwt-im-detail/
+
+https://www.heise.de/developer/artikel/Nutzer-Authentifizierung-in-Microservice-Umgebungen-3651632.html?seite=all
+
 # Passwort Hashing
 
 **Was ist Passwort Hashing?**
@@ -100,6 +104,12 @@ Im Vergleich zu anderen Optionen überwiegen bei JWT die Vorteile:
 Passwort Hashing bedeutet das Anwenden einer Hashfunktion auf ein Passwort. Eine Hashfunktion (“hash'” ist englisch und steht für zerhacken) ist eine sogenannte Streuwertfunktion, die es ermöglichst große Eingabemengen auf (meist kleinere) Zielmengen zu projizieren. Oftmals haben die Zielmengen auch festgelegte Länge.
 
 Für den Secure Hash Algorithm (kurz SHA) beträgt die Länge der Zielmenge z.B. immer 160 Bit, die wiederum oftmals als 40-stellige Hexadezimalzahl notiert wird.
+
+Hat man also das Passwort “Geheim” und wendet darauf SHA1 an, so ergibt sich folgende Ausgabe:
+
+```('Geheim') => 4d376b70dad934828fb73fb4aab5d0217ff88d15```
+
+Trotz der viel längeren Eingabe hat die Zielmenge immer noch dieselbe Länge von 40 Zeichen. Hieraus ergibt sich ein Problem von Hashfunktionen. Da die Eingabemenge größer sein kann als die Zielmenge, kann es vorkommen, dass zwei unterschiedliche Eingaben den gleichen Hashwert erzeugen. Dies nennt man eine Kollisionen.
 
 Moderne Web-Applikationen bieten häufig die Verwendung von Benutzerkonten an und müssen deshalb unvermeidlich Benutzerdaten speichern. Für die Authentifizierung gegenüber der Web-Applikation werden im Normalfall Benutzernamen und Passwörter verwendet.
 
@@ -109,7 +119,17 @@ Moderne Web-Applikationen bieten häufig die Verwendung von Benutzerkonten an un
 
 Häufig werden Hashfunktionen verwendet, um die gespeicherten Passwörter unkennbar zu machen. Die Wahl der Hashfunktion ist essentiell, da viele weit verbreitete Methoden veraltet sind und somit kaum Sicherheit bieten.
 
+Wenn für kryptologische Hashfunktionen dennoch Kollisionen gefunden werden, dann ist entweder eine Schwachstelle im Algorithmus entdeckt worden oder der Aufwand zum Finden einer Kollision ist im Verhältnis zum technischen Fortschritt nicht mehr groß genug um eine Kollisionsresistenz zu sichern. In diesem Falle spricht man davon, dass der jeweilige Algorithmus “broken” (=zerbrochen, kaputt) ist. Von der Nutzung solcher Algorithmen sollte abgesehen werden. (Dies gilt z.B. auch für die MD5-Funktion.)
+
 Der Hashing Algorithmus MD5 ist immer noch häufig im Einsatz, obwohl bereits 1996 die ersten Schwachstellen in dem Algorithmus entdeckt wurden. Auch der oft verwendete Nachfolger SHA1 weist mittlerweile Sicherheitslücken auf. Als sichere Hashingfunktion kann SHA2, zukünftig SHA-3, angesehen werden.
+
+```Wiederholung 0:     MD5(password)                              = 5f4dcc3b5aa765d61d8327deb882cf99```
+
+```Wiederholung 1:     MD5(5f4dcc3b5aa765d61d8327deb882cf99)       = 696d29e0940a4957748fe3fc9efd22a3```
+
+```Wiederholung 2:     MD5(696d29e0940a4957748fe3fc9efd22a3)       = 5a22e6c339c96c9c0513a46e44c39683```
+
+```Wiederholung 1000:  MD5(addbcea06efdd20f934b35e3b2111e55)       = d0fbc0823db90a58f25120f458350723```
 
 **Hinzufügen von Salt zum Hashing: Eine bessere Möglichkeit, Passwörter zu speichern**
 
@@ -119,8 +139,37 @@ Der Hashing Algorithmus MD5 ist immer noch häufig im Einsatz, obwohl bereits 19
 
 ![](https://learncryptography.com/assets/content/images/DatabaseHashLogin.jpg)
 
+Der Standard Ablauf zur Verwaltung von Nutzerdaten und Passwörtern unter Verwendung von Hashfunktionen sieht wie folgt aus:
+
+* Der Nutzer registriert sich mit Nutzernamen und Passwort.
+* Das Passwort wird vorm Speichern in der Datenbank gehasht und nur der Hash wird in der Datenbank abgelegt.
+* Will sich der Nutzer nun einloggen, gibt er Nutzername und Passwort an. Sein Passwort wird wieder gehasht und mit dem Hash verglichen, der in der Datenbank für seinen Nutzernamen abgelegt ist.
+* Stimmen die Hashes überein, wird der Nutzer eingeloggt, anderenfalls erhält er eine Fehlermeldung.
+
+
 ![](http://crppit.epfl.ch/documentation/Hash_Function/Documentation/iguide-crypto-hashes_fichiers/password-hash-2.gif)
 
+Quele :https://www.securai.de/veroeffentlichungen/blog/sichere-passwort-speicherung-in-web-applikationen/
+
+https://code-bude.net/2015/03/30/grundlagen-sicheres-passwort-hashing-mit-salts/
+
+# Cookies
+
+Cookies sind kleine Dateien, die nach dem Besuch einer Internetseite auf dem PC oder Smartphone abgelegt werden. In dieser Datei werden Informationen gespeichert, die im Zusammenhang mit der jeweiligen besuchten Internetseite stehen. Sie merken das z. B. daran, dass Sie beim Ausfüllen des Online-Bestellzettels Daten, die sie einmal eingetragen haben, nicht immer wieder eintippen müssen. In den Browseroptionen können Sie einstellen, ob und von welcher Webseite Cookies gespeichert werden und wann diese gelöscht werden sollen.
+
+Weil Cookies keine ausführbaren Programme sind, stellen sie kein direktes Sicherheitsrisiko dar. Dennoch sind sie nicht unproblematisch: Cookies werden auch eingesetzt, um Internetseiten auf Ihre persönlichen Wünsche zuzuschneiden. Problematisch ist, dass hierbei ein sehr genaues Nutzerprofil angelegt werden kann. Unternehmen setzen solche Cookies zum Beispiel ein, um passende Werbung anzuzeigen.
+
+**Zwei Arten von Cookies**
+
+Es sind zwei Arten von Cookies zu unterscheiden: Die dauerhaften Cookies und die Session-Cookies. 
+
+**Dauerhafte Cookies** bleiben über Monate oder gar Jahre auf Ihrem Computer – zumindest dann, wenn sie nicht automatisch oder manuell gelöscht werden.
+
+Die **Session-Cookies** dagegen werden automatisch immer dann gelöscht, wenn der Browser geschlossen wird
+
+Diese nutzten etwa Banken für das Online-Banking. Ein Sicherheitsrisiko stellen diese Cookies nicht dar. Problematisch sind die dauerhaften Cookies. Denn diese können über eine lange Zeit das Nutzungsverhalten des Anwenders protokollieren – etwa, nach welchen Produkten in welchen Online-Shops er sucht.
+
+Ein weiteres Risiko bergen Cookies auf öffentlich zugänglichen Computern. Manche soziale Netzwerke sorgen durch Cookies dafür, dass Anwender angemeldet bleiben, wenn sie nur den Browser geschlossen, sich aber nicht aktiv ausgeloggt haben. Der nächste Benutzer des öffentlichen Computers kann dann im Profil des vorherigen Anwenders stöbern und gegebenenfalls Schaden anrichten
 # HTTPS
 HTTP (Hypertext Transfer Protocol) ist das grundlegende Protokoll zum Senden von Daten zwischen Ihrem Webbrowser und den von Ihnen besuchten Websites. Und HTTPS ist die sichere Version davon. (Das „S“ steht einfach für „secure“ (sicher).
 
