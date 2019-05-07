@@ -1,8 +1,11 @@
 #  Sicherheit 
 
+Was unter Sicherheit zu verstehen ist, lässt sich nicht einfach beantworten. Obgleich sie als „zentraler Wertebegriff demokratischer Gesellschaften“ und „eine der wesentlichen Voraussetzungen aller Bereiche des öffentlichen Lebens“
+beschrieben wird, ist Sicherheit begrifflich nicht genau definiert. Doch was Sicherheit konkret bedeutet, wer für Sicherheit sorgen sollte und welches Maß an Sicherheit das richtige ist
+
 Haben Sie Zweifel, ob eine Website sicher ist? Sie befürchten, dass eine zwielichtige Video-Streaming-Website Ihren PC infizieren könnte? Sie suchen nach einem Online-Shop und wissen nicht, wem Sie Ihre Kreditkartendaten anvertrauen können?
 
-Vorsicht ist immer angebracht und es ist von größter Wichtigkeit, zu überprüfen, ob eine Website sicher ist, bevor Sie persönliche Informationen (z. B. Kreditkartennummern, Passwörter, Adressen usw.) übermitteln. In dieser Anleitung gebe ich Ihnen einige schnelle und einfache Tipps, mit denen Sie riskante URLs meiden und die Vertrauenswürdigkeit einer Website überprüfen können.
+Vorsicht ist immer angebracht und es ist von größter Wichtigkeit, zu überprüfen, ob eine Website sicher ist, bevor Sie persönliche Informationen (z. B. Kreditkartennummern, Passwörter, Adressen usw.) übermitteln. 
 
 # JSON Web Token (JWT) 
 JWT ist die Abkürzung für “JSON Web Token”, das für den Einsatz im Web konzipiert wurde. Typisches Einsatzgebiet für JWT ist die fortlaufende Authentifizierung bei SSO (“single sign-on”), JWT ist aber flexibel einsetzbar für alle Bereiche, in denen kompakte, signierte und  verschlüsselte Informationen übertragen werden müssen.
@@ -157,7 +160,9 @@ https://code-bude.net/2015/03/30/grundlagen-sicheres-passwort-hashing-mit-salts/
 
 Cookies sind kleine Dateien, die nach dem Besuch einer Internetseite auf dem PC oder Smartphone abgelegt werden. In dieser Datei werden Informationen gespeichert, die im Zusammenhang mit der jeweiligen besuchten Internetseite stehen. Sie merken das z. B. daran, dass Sie beim Ausfüllen des Online-Bestellzettels Daten, die sie einmal eingetragen haben, nicht immer wieder eintippen müssen. In den Browseroptionen können Sie einstellen, ob und von welcher Webseite Cookies gespeichert werden und wann diese gelöscht werden sollen.
 
-Weil Cookies keine ausführbaren Programme sind, stellen sie kein direktes Sicherheitsrisiko dar. Dennoch sind sie nicht unproblematisch: Cookies werden auch eingesetzt, um Internetseiten auf Ihre persönlichen Wünsche zuzuschneiden. Problematisch ist, dass hierbei ein sehr genaues Nutzerprofil angelegt werden kann. Unternehmen setzen solche Cookies zum Beispiel ein, um passende Werbung anzuzeigen.
+Cookies speichern Informationen über den Besuch auf Webseiten, wie Formulardaten oder Suchbegriffe, und ermöglichen so das Protokollieren des Nutzungsverhaltens im Netz. Es empfiehlt sich, Cookies standardmäßig beim Schließen des Browsers oder (sollte man nicht darauf verzichten wollen) zumindest in regelmäßigen Abständen zu löschen, um die Privatsphäre im Internet zu wahren. Alternativ bieten manche Web-Browser hierfür auch einen sogenannten Inkognito oder privaten Modus an.
+
+
 
 **Zwei Arten von Cookies**
 
@@ -170,6 +175,24 @@ Die **Session-Cookies** dagegen werden automatisch immer dann gelöscht, wenn de
 Diese nutzten etwa Banken für das Online-Banking. Ein Sicherheitsrisiko stellen diese Cookies nicht dar. Problematisch sind die dauerhaften Cookies. Denn diese können über eine lange Zeit das Nutzungsverhalten des Anwenders protokollieren – etwa, nach welchen Produkten in welchen Online-Shops er sucht.
 
 Ein weiteres Risiko bergen Cookies auf öffentlich zugänglichen Computern. Manche soziale Netzwerke sorgen durch Cookies dafür, dass Anwender angemeldet bleiben, wenn sie nur den Browser geschlossen, sich aber nicht aktiv ausgeloggt haben. Der nächste Benutzer des öffentlichen Computers kann dann im Profil des vorherigen Anwenders stöbern und gegebenenfalls Schaden anrichten
+
+Es gibt verschiedene Möglichkeiten, Cookies in Browsern zuzulassen oder zu sperren. Hier führen wir einige auf. Bitte beachten Sie: Nicht jeder Browser bietet alle Möglichkeiten.
+
+* Sie können in den meisten Browsern einstellen, dass dauerhafte Cookies automatisch nach jedem Schließen des Browsers gelöscht werden (Session-Cookies werden immer automatisch gelöscht).
+* Sie lassen dauerhafte Cookies prinzipiell zu, stellen den Browser aber so ein, dass sie erst nach Rückfrage gespeichert werden.
+* Sie sperren dauerhafte Cookies, legen auf einer Liste aber Ausnahmen von Webseiten fest, die dauerhafte Cookies anlegen dürfen.
+* Sie lassen dauerhafte Cookies prinzipiell zu, legen auf einer Liste aber Ausnahmen von Webseiten fest, die keine dauerhaften Cookies auf Ihrem Computer anlegen dürfen.
+
+# OTP
+
+Ein OTP (One-Time Password, Einmal-Passwort) ist eine automatisch generierte Zahl oder alphanumerische Zeichenkette, mit der sich ein Anwender für eine einzige Sitzung authentifiziert. Auch für Transaktionen verwendet man diese Technologie.Ein One-Time Password ist sicherer als ein statisches Passwort.
+
+OTP-Token haben üblicherweise die Größe einer Taschenuhr. Sie besitzen einen kleinen Bildschirm, der die Zahlen anzeigt. Die Ziffern ändern sich alle 30 bis 60 Sekunden. Hier kommt es darauf an, wie der Token konfiguriert ist. Für eine Zwei-Faktor-Authentifizierung gibt der Anwender seine ID, PIN und das Einmal-Passwort ein, um auf das entsprechende System Zugriff zu erhalten.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK7KJ10Czwaw7HlUPHKDr4oyJIdrK_7seUlstOx_01BCY3xG3iSA)
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2izuCRIxeRMqSPRnFFUkt_ruZhXy97caTRnwZ_nUlSNaLMsY31A)
+
 # HTTPS
 HTTP (Hypertext Transfer Protocol) ist das grundlegende Protokoll zum Senden von Daten zwischen Ihrem Webbrowser und den von Ihnen besuchten Websites. Und HTTPS ist die sichere Version davon. (Das „S“ steht einfach für „secure“ (sicher).
 
@@ -190,29 +213,30 @@ Single Sign-on wird als zentraler Authentifizierungsprozess verstanden. Mit SSO 
 
 ![](https://www.architrave.de/res/uploads/2017/06/sso_schema-300x224.jpg)
 
+![](https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/salesforce1_security/salesforce1_security_sso/images/de-DE/c2f13fa25724322f91a595f771580f94_salesforce1_security_sso.png)
+
 # Seitenbetreiber schützen eigene Website oft schlecht
 
 Website-Betreiber sind sich der Risiken eines Hacking-Angriffs auf ihre Webpräsenz zwar bewusst, handeln aber oft nicht danach. 53 Prozent der Betreiber ergreifen keine Maßnahmen zur Website-Sicherheit, obwohl die Angst vor dem Ausfall der Website und der damit einhergehende Reputationsverlust ihnen große Sorgen bereitet. Mit den Ergebnissen der Umfrage unter 6.000 deutschen Website-Betreibern möchte Host Europe dafür sensibilisieren, Online-Auftritte besser zu schützen.
 
 ![](https://images.vogel.de/vogelonline/bdb/1203900/1203998/39.jpg)
 
-Wussten Sie zum Beispiel, dass sich die Wahrscheinlichkeit eines Cyber-Angriffs allein durch die Anzahl der eingesetzten Plug-Ins deutlich erhöhen kann. Eine WordPress-Seite mit 20 oder mehr Plug-Ins ist durchschnittlich bis zu 3 x anfälliger, als eine normale WordPress-Seite. Ebenso können Links zu Social-Media-Kanälen wie Facebook oder Twitter Ihre Website-Sicherheit gefährden: Je mehr Follower Sie haben, desto größer das Risiko.
-
 
 # Was können Sie gegen angreifen tun?
-Tipp 1- Verwenden Sie sichere Passwörter
 
-Tipp 2- Installieren Sie Antivirus-Software auf Ihrem Computer
+*  Verwenden Sie sichere Passwörter
 
-Tipp 3- Verwenden Sie Ihre Browser-Sicherheits Tools
+*  Installieren Sie Antivirus-Software auf Ihrem Computer
 
-Tipp 4- Prüfen Sie jede URLS zweimal
+* Verwenden Sie Ihre Browser-Sicherheits Tools
 
-Tipp 5- Führen Sie eine Online-Sicherheitsüberprüfung für Websites durch
+*  Prüfen Sie jede URLS zweimal
 
-Tipp 6- Aktualisieren Sie regelmäßig WordPress und WordPress-Plugins
+*  Führen Sie eine Online-Sicherheitsüberprüfung für Websites durch
 
-Tipp 7- Installieren Sie nur vertrauenswürdige Software auf Ihrem Server
+*  Aktualisieren Sie regelmäßig WordPress und WordPress-Plugins
+
+*  Installieren Sie nur vertrauenswürdige Software auf Ihrem Server
 
 # Fragen 
 * Welche Maßnahmen sollten Programmierer Webseiten für mehr Sicherheit berücksichtigen?
