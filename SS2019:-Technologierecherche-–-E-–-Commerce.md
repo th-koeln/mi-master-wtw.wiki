@@ -174,25 +174,6 @@ And to you template add the paypal button before `button-full`:
 </button-full>
 ```
 
-## Magento2 integration
-
-This API extension execute payment to PayPal gateway.
-It use `develodesign/m2-paypal-payment` [The custom Paypal payment method for Magento2](https://github.com/develodesign/m2-paypal-payment) composer module so you have to install it in your Magento instance.
-
-## Customization
-
-Also we can use `paypal.style` option for more customizable PayPal button view. For more info [PayPal](https://developer.paypal.com/demo/checkout/#/pattern/checkout).
-
-```json
-"paypal": {
-  ...
-  "style": {
-    "size": "small",
-    "color": "gold",
-    "shape": "pill"
-  }
-}
-```
 
 * Paypal payment module for Vue Storefront :  https://vuejsexamples.com/paypal-payment-module-for-vue-storefront/
 * Smart Payment Buttons Overview (Documentation): https://developer.paypal.com/docs/checkout/#
