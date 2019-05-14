@@ -258,7 +258,10 @@ export default {
 
 ### React JS : https://github.com/stripe/react-stripe-elements
 ### Doc : https://stripe.com/docs/payments/checkout
+--
 ### Stripe : https://github.com/seanrobenalt/stripe-microservice
+Microservice verwenden , um Stripe einfach in die App zu integrieren, ohne Stripe Checkout oder Elemente verwenden zu müssen. 
+
 
 
 
