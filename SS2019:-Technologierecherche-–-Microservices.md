@@ -147,6 +147,7 @@ Damit die Microservices auch untereinander Code aufrufen können, bietet REST Ei
 
 Das Team um [innoq](https://www.innoq.com/de/articles/2016/09/rest-spas-nicht-immer-loesung/) hat zu Rest einen interessanten Artikel geschrieben, in dem sie zusätzlich die positiven und negativen Eigenschaften von REST aufzeigen, um selbst abzuwägen, wann man REST nutzen sollte und wann nicht.
 ![innoq_auswertung Rest](https://i.imgur.com/70qlNEz.png)
+![innoq_Auswertung Rest](https://i.imgur.com/ssH3WPA.png)
 
 ## Messaging
 Eine weitere Möglichkeit für die Kommunikation zwischen Microservices sind Messaging-Systeme. Diese basieren darauf, Messages zwischen Services zu verschicken. Gerade bei verteilten Systemen haben Messaging-Systeme mehrere Vorteile. Nachrichten können z.B. auch bei Ausfällen des Netzwerkes übertragen werden, da Das System diese zwischen speichert. Außerdem können sie die korrekte Übertragung und Verarbeitung der Nachricht gewährleisten. In einer Messaging-Architektur werden Nachrichten asynchron übertragen und bearbeitet. Das bedeutet, die Nachricht wird an eine Message-Queue gesendet und von dort weiter verarbeitet. Dadurch sind Sender und Empfänger voneinander entkoppelt. Messaging-Systeme sind ebenfalls eine gute Basis für die Nutzung von Event-Drives Architektur.
