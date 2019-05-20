@@ -151,14 +151,57 @@ Eher untypisch mehrere Microservices direkt mit einem Client anzufragen (Gateway
 ## Service-zu-Service Kommunikation
 REST-Schnittstellen vermeiden. An dieser Stelle eher GraphQL mit einer WebSocket/MessageQueue-Verbindung (als Broker) verwenden. Man formuliert per GraphQL die Query im Payload. Pro Service gibt es einen GraphQL-Endpoint.
 
-Spezielle HTTP basierten Features und Authetifikation trotzdem auf REST-Endpoints auslagern.
+Spezielle HTTP basierten Features und Authentifikation trotzdem auf REST-Endpoints auslagern.
 
-# Schema Definition Language (SDL) & Resolver
+# Schema Definition Language (SDL) / Typsystem & Resolver
 Quelle: [GraphQL-Spezifikation Typsystem (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Type-System)
+
+Folgende Beispiele für Resolver-Funktionen werden anhand von dem Framework GraphQL-Yoga definiert, da sich diese in den unterschiedlichen Frameworks formal nicht groß unterscheiden und diese in der Spezifikation sehr abstrakt beschrieben sind. (Quelle: [GraphQL-Yoga GitHub](https://github.com/prisma/graphql-yoga))
+
 ## Queries / Mutations
 ### Beschreibung:
+Queries und Mutations gehören zu den Root-Typen des Typsystems von GraphQL und sind somit die Eintrittspunkte für eine Anfrage. Sie können mit Funktionen verglichen werden, welche einen Funktionsnamen, Übergabeparameter und Rückgabewerte besitzen. Queries dienen hierbei der reinen Anfrage von Daten, Mutations der Erstellung und Veränderung von Entitäten. Auf CRUD bezogen sind Queries also das READ und Mutations das CREATE, UPDATE und DELETE.
+
 ### Typdefinition:
+Bei der Typdefinition ist darauf zu achten, dass Queries und Mutations als eigenständige Typen gelten, deren Attribute die eigentlichen Anfragen darstellen.
+
+```javascript
+type Query {
+  QueryName(Parameter-Name: Parameter-Typ) : Rückgabe-Typ
+
+  getProduct(productId: ID!) : Product
+}
+  
+type Mutation {
+  Mutation-Name(Parameter-Name: Parameter-Typ) : Rückgabe-Typ
+
+  rateProduct(productId: ID!, customerId: ID!, score: Int!, comment: String!) : Rating!
+}
+```
+
 ### Resolver:
+Query- und Mutation-Resolver sind, wie der jeweilige Typ, einem Query- / Mutation-Objekt als Attribut zuzuordnen. Der Attributs-Name ist hierbei identisch zu dem Type-Attribut aus dem Schema. Weiterhin sind diese Resolver Funktionen, welche vier Parameter übergeben bekommen: parent, args, context und info. Solche Funktionen sind oft asynchron, da sie auf andere Datenquellen zugreifen.
+
+* parent: Beinhaltet das Objekt, was von einem vorherigen Resolver zurückgegeben wurde.
+* args: Beinhaltet alle, von dem anfragenden Client, übergebenen Argumente.
+* context: Beinhaltet geteilten internen state, welcher in jedem Resolver erreichbar ist (und beim Start des Servers festgesetzt wurde).
+* info: Beinhaltet genaue Informationen über die Anfrage und dessen momentanen Status. (Welche Attribute wurden angefragt? Auf welcher Verschachtelungsebene befinde ich mich? etc.)
+
+```javascript
+Query {
+  QueryName: (parent, args, context, info) => {
+    // 1. Benötigte Argumente und andere Informationen aus den Übergabeparametern ermitteln
+    // 2. Benötigte Daten anfordern (z.B. aus einer Datenbank oder anderem Service)
+    // 3. Daten zurückgeben
+  }
+
+  getProduct: async (parent, args, context, info) => {
+    const { productId } = args
+    const product = await productDB.get(productId)
+    return product
+  }
+}
+```
 
 ## Scalar Type
 ### Beschreibung:
