@@ -156,7 +156,8 @@ Spezielle HTTP basierten Features und Authentifikation trotzdem auf REST-Endpoin
 # Schema Definition Language (SDL) / Typsystem & Resolver
 Quelle: [GraphQL-Spezifikation Typsystem (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Type-System)
 
-Folgende Beispiele für Resolver-Funktionen werden anhand von dem Framework GraphQL-Yoga definiert, da sich diese in den unterschiedlichen Frameworks formal nicht groß unterscheiden und diese in der Spezifikation sehr abstrakt beschrieben sind. (Quelle: [GraphQL-Yoga GitHub](https://github.com/prisma/graphql-yoga))
+Folgende Beispiele für Resolver-Funktionen werden anhand von [graphql.js](https://github.com/graphql/graphql-js) definiert, da dieses die Grundlage für die meisten GraphQL-Javascript-Frameworks darstellt und Resolver 
+in der Spezifikation sehr abstrakt beschrieben sind.
 
 ## Queries / Mutations
 ### Beschreibung:
