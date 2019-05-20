@@ -122,6 +122,10 @@ Allgemein ist GraphQL vor allem auf die Web-Welt zugeschnitten. Gerade Projekte 
 
 * Im Gegensatz zu REST ist GraphQL noch recht neu, wodurch die Akzeptanz und Verständlichkeit der API zunächst geringer ausfallen kann (jeder kennt REST und weiß wie es funktioniert)
 
+## GraphQL vs REST
+![GraphQL_vs_REST](https://www.altexsoft.com/media/2019/03/word-image-5.png)
+(Quelle: https://www.altexsoft.com/blog/engineering/graphql-core-features-architecture-pros-and-cons/)
+
 ## GraphQL-Client
 
 * Client spezifiziert auf welcher Ebene eine Entität abgefragt wird (SQL-ähnlich)  
