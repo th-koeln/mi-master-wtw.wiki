@@ -148,18 +148,53 @@ Beispiel: Shopping Cart -> Items
 
 Eher untypisch mehrere Microservices direkt mit einem Client anzufragen (Gateway-Lösung) ]
 
-### Service-zu-Service Kommunikation
+## Service-zu-Service Kommunikation
 REST-Schnittstellen vermeiden. An dieser Stelle eher GraphQL mit einer WebSocket/MessageQueue-Verbindung (als Broker) verwenden. Man formuliert per GraphQL die Query im Payload. Pro Service gibt es einen GraphQL-Endpoint.
 
 Spezielle HTTP basierten Features und Authetifikation trotzdem auf REST-Endpoints auslagern.
 
-## Interessante Features
+# Schema Definition Language (SDL) & Resolver
+
+## Queries / Mutations
+### Beschreibung:
+### Typdefinition:
+### Resolver:
+
+## Scalar Type
+### Beschreibung:
+### Nullability:
+### Typdefinition:
+### Resolver:
+
+## Object Type
+### Beschreibung:
+### Typdefinition:
+### Resolver:
+
+## Input Type
+### Beschreibung:
+### Typdefinition:
+### Resolver:
+
+## Enum Type
+### Beschreibung:
+### Typdefinition:
+### Resolver:
+
+## Interface & Union Type
+### Beschreibung:
+### Typdefinition:
+### Resolver:
+
+# GraphQL-Abfragen
+
+# Interessante Features
 
 * GraphiQL
 * GraphCMS (Backend mit Interface (vgl. Wordpress))
 * Graphcool (Backend ohne Interface)
 
-## Fragen
+# Fragen
 
 * GraphQL Server auch als API-Gateway?
 * (Geringe) Nutzlast bei der Übertragung von Medien (Produktbilder) bei der Verwendung von GraphQL?
