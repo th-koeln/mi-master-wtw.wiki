@@ -20,7 +20,7 @@ GraphQL ist eine Abfragesprache für APIs und eine serverseitige Laufzeitumgebun
 
 ![graphql](https://user-images.githubusercontent.com/22655464/56164716-95f25100-5fd1-11e9-98e9-5faf1cb0d446.PNG)
 
-GraphQL-Schnittstellen unterliegen hierbei folgenden Design-Prinzipien (Quelle: https://graphql.github.io/graphql-spec/June2018/#sec-Overview):
+GraphQL-Schnittstellen unterliegen hierbei folgenden Design-Prinzipien (Quelle: [GraphQL-Spezifikation Overview (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Overview)):
 
 * Eine GraphQL-Schnittstelle ist hierarchisch aufgebaut. Datenstrukturen sind verschachtelt um ihre Zusammenhänge aufzuzeigen und logische Verknüpfungen herzustellen (im JSON-Format). Auch die Abfrage eines Clients ist dementsprechend hierarchisch aufgebaut, wodurch eine natürliche Datenüberführung erreicht werden soll.
 
@@ -154,7 +154,7 @@ REST-Schnittstellen vermeiden. An dieser Stelle eher GraphQL mit einer WebSocket
 Spezielle HTTP basierten Features und Authetifikation trotzdem auf REST-Endpoints auslagern.
 
 # Schema Definition Language (SDL) & Resolver
-
+Quelle: [GraphQL-Spezifikation Typsystem (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Type-System)
 ## Queries / Mutations
 ### Beschreibung:
 ### Typdefinition:
@@ -186,7 +186,8 @@ Spezielle HTTP basierten Features und Authetifikation trotzdem auf REST-Endpoint
 ### Typdefinition:
 ### Resolver:
 
-# GraphQL-Abfragen
+# GraphQL Query Language (GQL)
+Quelle: [GraphQL-Spezifikation GQL (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Language)
 
 # Interessante Features
 
