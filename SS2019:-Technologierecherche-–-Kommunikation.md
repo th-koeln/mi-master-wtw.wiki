@@ -167,13 +167,13 @@ Bei der Typdefinition ist darauf zu achten, dass Queries und Mutations als eigen
 
 ```javascript
 type Query {
-  QueryName(Parameter-Name: Parameter-Typ) : Rückgabe-Typ
+  QueryName(ParameterName: ParameterTyp) : RueckgabeTyp
 
   getProduct(productId: ID!) : Product
 }
   
 type Mutation {
-  Mutation-Name(Parameter-Name: Parameter-Typ) : Rückgabe-Typ
+  MutationName(ParameterName: ParameterTyp) : RueckgabeTyp
 
   rateProduct(productId: ID!, customerId: ID!, score: Int!, comment: String!) : Rating!
 }
@@ -205,9 +205,70 @@ Query {
 
 ## Scalar Type
 ### Beschreibung:
-### Nullability:
+Wie in Java oder anderen objektorientierten Sprachen finden sich auch bei GraphQL Scalar-Typen, welche als grundlegende Typen gelten, aus denen sich alle anderen Typen zusammensetzen. Diese sind unter anderem:
+
+* Int
+* Float
+* String
+* Boolean
+* ID : Ähnlich dem String-Type. Hat eher eine symbolische Bedeutung und repräsentiert einzigartige und nicht menschlich lesbare (ausgehend vom Sinn) Identifikationen.
+
+Es können zudem eigene Scalar-Types definiert werden, hierbei ist jedoch anzugeben wie diese serialisiert und deserialisiert werden.
+
 ### Typdefinition:
+```javascript
+  scalar DateTime
+```
+
 ### Resolver:
+Ein Resolver für Scalar-Types muss mindestens 4 Eigenschaften angeben:
+
+* name: Name des Typen.
+* serialize: Wie wird der Wert vom Server serialisiert, bevor er an den den Client geschickt wird.
+* parseValue: Wie wird ein Wert interpretiert, der als Variable übergeben wurde.
+* parseLiteral: Wie wird ein Wert interpretiert, der inline direkt in einer Query als String angegeben wurde.
+* (Optional) description: Beschreibung des Typen.
+
+(sehr gut beschrieben [hier](https://stackoverflow.com/a/41513681))
+
+```javascript
+DateTime: new GraphQLScalarType({
+  name: 'DateTime',
+  description: 'The `DateTime` scalar represents a date and time following the ISO 8601 standard',
+  serialize(value) {
+    // value sent to the client
+    return value
+  },
+  parseValue(value) {
+    // value from the client
+    if (!moment(value).isValid) {
+      throw new TypeError(
+        `DateTime must be in a recognized RFC2822 or ISO 8601 format ${String(value)}.`
+      )
+    }
+
+    return moment.utc(value).toISOString()
+  },
+  parseLiteral(ast) {
+    if (ast.kind !== Kind.STRING) {
+      throw new TypeError(
+        `DateTime cannot represent non string type ${String(ast.value != null ? ast.value : null)}`
+      )
+    }
+
+    return moment.utc(ast.value).toISOString()
+  },
+})
+```
+Quelle: [graphql-type-datetime GitHub](https://github.com/waitandseeagency/graphql-type-datetime/blob/master/src/index.js)
+
+## Nullability:
+Jedes Objekt / Jeder Typ einer GraphQL-Schnittstelle kann nullbar oder nicht nullbar sein. Wird ein Typ mit einem Ausrufezeichen ergänzt, so ist dieser immer vorhanden und kann nicht null sein. Spezialfälle finden sich bei Arrays. Diese können wie folgt gekennzeichnet werden:
+
+* [Typ] : Sowohl das Array, als auch dessen Inhalt kann null sein.
+* [Typ]! : Das Array muss vorhanden sein, dessen Inhalt kann jedoch null sein.
+* [Typ!] : Das Array kann null sein, dessen Inhalt muss jedoch vorhanden sein. (Der am häufigsten auftretende Fall)
+* [Typ!]! : Sowohl das Array, als auch dessen Inhalt müssen vorhanden sein.
 
 ## Object Type
 ### Beschreibung:
