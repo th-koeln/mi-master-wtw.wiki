@@ -272,7 +272,7 @@ Jedes Objekt / Jeder Typ einer GraphQL-Schnittstelle kann nullbar oder nicht nul
 
 ## Object Type
 ### Beschreibung:
-Object-Types sind Repräsentationen der Entitäten einer Schnittstelle / eines Systems. Diese besitzen einen Namen und verschiedene Attribute, welchen jeweils ein Typ zugeordnet wird. So können Object-Types aus Scalar-Types und anderen Object-Types zusammengesetzt werden um deren Zusammengehörigkeiten zu definieren.
+Object-Types sind Repräsentationen der Entitäten einer Schnittstelle / eines Systems. Diese besitzen einen Namen und verschiedene Attribute, welchen jeweils ein Typ zugeordnet wird. So können Object-Types, abgesehen von [Input-Types](##input-type), aus allen Typen zusammengesetzt werden um deren Zusammengehörigkeiten zu definieren.
 
 ### Typdefinition:
 Der Aufbau eines Object-Types im Schema ähnelt dem eines JSON-Objektes, nur dass dem Objektnamen das Schlagwort "type" vorausgestellt ist und den Keys keine direkten Ausprägungen, sondern lediglich Typen zugeordnet werden.
@@ -333,18 +333,117 @@ Customer: {
 
 ## Input Type
 ### Beschreibung:
+Input-Types sind ähnlich den Object-Types, nur dass diese als Übergabeparameter genutzt werden um die Parameterliste zu reduzieren. Im Gegensatz zu Object-Types können hier jedoch keine erweiterten Strukturen wie [Interfaces oder Union-Types](##interfaces-&-union-type) genutzt werden.
+
 ### Typdefinition:
+Vor dem Typ-Namen wird hierbei das Schlagwort "input" genutzt.
+
+```javascript
+""" Ohne input type """
+type Mutation {
+  rateProduct(productId: ID!, customerId: ID!, score: Int!, comment: String!) : Rating!
+}
+
+""" Mit input type """
+type Mutation {
+  rateProduct(productId: ID!, ratingInput: RatingCreateInput!) : Rating!
+}
+
+input RatingCreateInput {
+  customerId: ID!
+  score: Int!
+  comment: String!
+}
+```
+
 ### Resolver:
+Da Input-Types Eingaben des Nutzers repräsentieren, wird für sie kein Resolver benötigt.
 
 ## Enum Type
 ### Beschreibung:
+Ähnlich anderen Sprachen findet sich auch bei GraphQL / SDL ein Enum-Type, welcher eine Auswahl fest definierter Ausprägungen darstellt.
+
 ### Typdefinition:
+Die Ausprägungen werden per Konvention groß geschrieben.
+
+```javascript
+enum Day {
+  MONDAY
+  TUESDAY
+  WEDNESDAY
+  THURSDAY
+  FRIDAY
+  SATURDAY
+  SUNDAY
+}
+```
 ### Resolver:
+Der Resolver eines Enum-Types überführt die Ausprägungen in den jeweils zugehörigen Wert (meist String oder Int), welcher für Datenrepräsentationen im Backend / Datenbanken genutzt wird. So kann die Eingabe eines Clients in den entsprechenden String, bzw. der String bei einer Ausgabe in die entsprechende Ausprägung überführt werden.
+
+```javascript
+Day: {
+  MONDAY: "monday",
+  TUESDAY: "tuesday",
+  WEDNESDAY: "wednesday",
+  THURSDAY: "thursday",
+  FRIDAY: "friday",
+  SATURDAY: "saturday",
+  SUNDAY: "sunday"
+}
+```
 
 ## Interface & Union Type
 ### Beschreibung:
+Auch in GraphQL gibt es abstrakte Datentypen, hier Interfaces und Union Types. Interfaces repräsentieren eine Oberkategorie mit Eigenschaften, welche andere Typen implementieren können. Diese Datenstruktur wird gewählt, wenn verschiedene Typen geteilte Eigenschaften besitzen und eine logische Verwandtschaft ersichtlich ist. Auch Union-Types stellen eine Zusammenführung verschiedener Typen dar, jedoch finden sich hier keine geteilten Eigenschaften. Union-Types werden genutzt, wenn Typen unterschiedlicher Arten für bestimmte Zwecke zu einer Kategorie zusammengeführt werden müssen (siehe Typdefinition).
+
 ### Typdefinition:
+Sub-Typen eines Interfaces müssen die geteilten Attribute jeweils redundant noch einmal selber definieren, können jedoch noch eigene Attribute ergänzen.
+
+```javascript
+""" Interfaces """
+interface User {
+  id: ID!
+  name: String!
+}
+
+type Producer implements User{
+  id: ID!
+  name: String!
+  products: [Product]!
+}
+
+type Consumer implements User{
+  id: ID!
+  name: String!
+  transfer_accounts: [TransferAccount]!
+}
+
+""" Union-Types """
+TransferAccount = Paypal | Bank
+
+type Paypal {
+  email: String!
+}
+
+type Bank {
+  account_number: String!
+  bank_code: String!
+  bank_name: String!
+}
+```
+
 ### Resolver:
+Damit der Server bei einer Ausgabe von Daten zwischen den unterschiedlichen Sub-Typen bzw. Teil-Objekten unterscheiden kann, muss hier für das jeweilige Interface oder den Union-Type ein Resolver geschrieben werden, welche das Objekt erhält und die Unterscheidung vornimmt. Dieser ist für die beiden erweiterten Typen identisch aufgebaut und muss als Rückgabewert den Namen des identifizierten Sub-Typen bieten. Häufige Anhaltspunkte zur Ermittlung des Sub-Typen sind das Vorhandensein bestimmter Attribute (gerade bei Union-Types) oder eine bestimmte Ausprägung eines Attributs (z.B. type als Enum).
+
+```javascript
+TransferAccount: {
+  __resolveType: (object) => {
+    if (object.email) return "Paypal"
+    if (object.account_number) return "Bank"
+    throw new Error("Could not identify account.")
+  }
+}
+```
 
 # GraphQL Query Language (GQL)
 Quelle: [GraphQL-Spezifikation GQL (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Language)
