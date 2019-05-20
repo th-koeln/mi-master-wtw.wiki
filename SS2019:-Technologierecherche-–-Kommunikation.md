@@ -131,10 +131,9 @@ Allgemein ist GraphQL vor allem auf die Web-Welt zugeschnitten. Gerade Projekte 
 * Der Client spezifiziert, welche Eigenschaften einer Entität abgefragt werden / er benötigt (SQL-ähnlich). Hierbei greift er auf die von dem Server vorgegebene Schnittstelle und dessen Queries / Mutations zu, kann jedoch nicht benötigte Attribute und verschachtelte Objekte auslassen, um die Datenmenge auf das von ihm benötigte Minimum zu reduzieren.
 * Der Client erstellt anhand der benötigten Anfragen und Attribute eine eigene, Kontext-spezifische Abfragesprache (ggf. sogar DSL), welche als Sub-Set des, vom Server, angebotenen Schemas gesehen werden kann.
 
-Beispiel:  
-Shopping Cart-> Items  
-Desktop alle Produktinformationen  
-Mobile eine Teilmenge (Bsp nur Titel, Bild und Preis)  
+Beispiel: Shopping Cart -> Items  
+ * Desktop alle Produktinformationen  
+ * Mobile eine Teilmenge (Bsp nur Titel, Bild und Preis)  
 
 ## GraphQL-Server
 
@@ -143,11 +142,11 @@ Mobile eine Teilmenge (Bsp nur Titel, Bild und Preis)
 * Der Server interpretiert und dekonstruiert die Anfragen des Clients, um zu ermitteln, welche Daten von diesem benötigt / angefragt wurden (da eine Anfrage dynamisch vom Client auf dessen Bedürfnisse angepasst werden kann).
 * Der Server stellt ermittelte Daten zu einem Objekt mit der vom Client angeforderten Struktur zusammen und übermittelt dieses an den Client.
 
-Resolver implementieren. Bsp: Wie kommt man von Carts zu Items? (REST-Schnittstelle im Hintergrund - nur einen Endpoint mit einer GraphQL Library)
+[ Resolver implementieren. Bsp: Wie kommt man von Carts zu Items? (REST-Schnittstelle im Hintergrund - nur einen Endpoint mit einer GraphQL Library)
 
 **Backend einmal bauen** Es muss nichts geändert werden, bei einem REST-Ansatz schon. Reduziert die Abstimmungsaufwände erheblich!
 
-Eher untypisch mehrere Microservices direkt mit einem Client anzufragen (Gateway-Lösung)
+Eher untypisch mehrere Microservices direkt mit einem Client anzufragen (Gateway-Lösung) ]
 
 ### Service-zu-Service Kommunikation
 REST-Schnittstellen vermeiden. An dieser Stelle eher GraphQL mit einer WebSocket/MessageQueue-Verbindung (als Broker) verwenden. Man formuliert per GraphQL die Query im Payload. Pro Service gibt es einen GraphQL-Endpoint.
