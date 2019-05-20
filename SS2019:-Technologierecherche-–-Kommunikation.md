@@ -272,8 +272,64 @@ Jedes Objekt / Jeder Typ einer GraphQL-Schnittstelle kann nullbar oder nicht nul
 
 ## Object Type
 ### Beschreibung:
+Object-Types sind Repräsentationen der Entitäten einer Schnittstelle / eines Systems. Diese besitzen einen Namen und verschiedene Attribute, welchen jeweils ein Typ zugeordnet wird. So können Object-Types aus Scalar-Types und anderen Object-Types zusammengesetzt werden um deren Zusammengehörigkeiten zu definieren.
+
 ### Typdefinition:
+Der Aufbau eines Object-Types im Schema ähnelt dem eines JSON-Objektes, nur dass dem Objektnamen das Schlagwort "type" vorausgestellt ist und den Keys keine direkten Ausprägungen, sondern lediglich Typen zugeordnet werden.
+
+```javascript
+type Product {
+  id: ID!
+  title: String!
+  description: String!
+  imageUrl: String
+  ratings: [Rating]!
+  averageRatingScore: Float
+}
+  
+type Customer {
+  id: ID!
+  name: String!
+  ratings: [Rating]!
+}
+  
+  
+type Rating {
+  id: ID!
+  product: Product!
+  customer: Customer!
+  score: Int!
+  comment: String!
+}
+```
+
+Quelle: [Einführung in GraphQL - JAXEnter](https://jaxenter.de/einfuehrung-in-graphql-71048)
 ### Resolver:
+Für jeden Object-Type kann ein eigenes Resolver-Objekt implementiert werden. Dies ist jedoch nur notwendig, wenn die Objektstruktur der Rückgabe einer Query / Mutation von der des korrespondierenden Typen (aus dem Schema) variiert. Beinhaltet die Rückgabe einer Query / Mutation für den Typen "Customer" (siehe oberes Beispiel) als ratings lediglich ein Array von Referenzen zu den eigentlichen Objekten, so wird für dieses Attribut ein eigener Resolver benötigt, welcher die Referenzen auflöst und die vollständigen Objekte ergänzt. Hierzu kann er über das parent Objekt auf die Ausgabe der zuvor durchlaufenen Query zugreifen. Diese Auflösung könnte auch in dem jeweiligen Query- / Mutation-Resolver vorgenommen werden, jedoch werden Resolver für Object-Types immer aufgerufen wenn dieser Typ angefragt wird, sodass eine automatische Wiederverwendung gegeben ist und Redundanzen im Code vermieden werden. Auch diese Resolver erhalten die Parameter: parent, args, context und info.
+
+```javascript
+/** Datenstruktur des Customers in der Datenbank
+ * {
+ *   id: "sjhd23oah",
+ *   name: "peter lustig",
+ *   ratingIds: ["asklhd234", "asodao123", "ioho23hii"],
+ * }
+*/
+
+Query: {
+  getCustomers: async (parent, args, context, info) => {
+    const customers = await customerDB.getCustomers()
+    return customers
+  },
+},
+Customer: {
+  ratings: async (parent, args, context, info) => {
+    const { ratingIds } = parent
+    const ratings = await ratingDB.getRatingsByIdArray(ratingIds)
+    return ratings
+  }
+}
+```
 
 ## Input Type
 ### Beschreibung:
