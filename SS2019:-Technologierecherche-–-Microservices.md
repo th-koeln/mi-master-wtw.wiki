@@ -40,6 +40,7 @@ Jeder dieser Bounded Context ist nun an Daten des Kunden interessiert. Jeder Bou
 Um die "Abhängigkeiten" zwischen den Bounded Contexts darzustellen, kann eine **Context Map** erstellt werden.
 
 ![Beispiel_ContextMap_Wolff](https://i.imgur.com/ifU52rD.jpg)
+_Beispiel Context Map - Bestellvorgang_
 
 ***
 
