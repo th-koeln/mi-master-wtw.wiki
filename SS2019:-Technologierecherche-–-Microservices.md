@@ -49,8 +49,11 @@ _Beispiel Context Map - Bestellvorgang_
 * Fachliche Architektur im Vordergrund
 * Microservices sollen in Fachlichkeiten aufgeteilt werden, die abgeschlossene Funktionalität darstellen
 * Abhängigkeiten managen: 
+
     Extern: Lose Kopplung
+
     Intern: Hohe Kohäsion
+
 * Probleme in der Architektur zeigen sich oft auch in der Kommunikation der Organisation
 * Architektur muss änderbar sein, Änderungen müssen so früh wie möglich besprochen werden 
 * START BIG - Dann in kleine Services aufteilen
