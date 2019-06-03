@@ -82,6 +82,13 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 * Vue JS : https://github.com/sdurighello/team5-adyen-vue
 * Doc : https://docs.adyen.com/developers
 
+## Sollte dieser Prozess ein Microservice sein?
+
+* Multiple Rates of Change
+* Independent Life Cycles
+* Independent Scalability
+* Isolated Failure
+* The Freedom to Choose the Right Tech
 
 ## Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
