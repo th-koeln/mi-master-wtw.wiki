@@ -35,9 +35,9 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment Gateways und fungieren als Vermittler zwischen Händlern und den entsprechenden Kreditkartennetzwerken bzw. Finanzinstituten, um Zahlungen zu autorisieren und zu akzeptieren.
 ** Ein Payment Gateway ist nicht die einzige Lösung für die Annahme von Online-Zahlungen, aber es ist eine der einfacheren Optionen
 
-<img width="553" alt="aaa" src="https://user-images.githubusercontent.com/15965492/56957920-fbede500-6b48-11e9-9c27-8c746b20955b.PNG">
 
-## Transaktionskosten und Gebühren
+![main-qimg-6943acbe0d603f0b78429fa341943922](https://user-images.githubusercontent.com/15965492/58828105-f3576580-8644-11e9-9d27-fd2e9d38a5ad.png)
+
 
 **Paypal Mikro-Payment Gebühren** 🏆 🥇 
 * $1.00: 5% von 1$ = 5¢ und 5¢ + 5¢ = **10¢**
@@ -48,10 +48,10 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 * $5.00: 2.9% von $5 = 14.5¢ und 14.5¢ +30¢ = **44.5¢**
 
 - **Standardgebühren**
-* `PayPal`’s aktuelle Gebühr  beträgt 2.9% + .30 pro Transaktion.
-* `Stripe`’s Gebührenordnung sieht ebenfalls 2,9% + .30 vor.
+* `PayPal`’s aktuelle Gebühr  beträgt 2.9% + 0.30 pro Transaktion.
+* `Stripe`’s Gebührenordnung sieht ebenfalls 2,9% + 0.30 vor.
 
-* **PayPal** berechnet 4,4% für Transaktionen, bei denen die Gelder von außerhalb der USA stammen
+* **PayPal** berechnet 4,4% für Transaktionen, bei denen die Gelder von **außerhalb der USA** stammen
 
 ![paypal-gebuhren](https://user-images.githubusercontent.com/15965492/57197594-a317b580-6f69-11e9-8e85-0e5bcdca8d3b.png)
 
@@ -61,15 +61,6 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 
 **=> Gewinner: `Stripe`** 🏆 🥇 
 
-##Chargeback- und Mahngebühren
-
-Eine Rückbuchung von **PayPal** und die damit verbundenen Gebühren umfasst Fälle von nicht autorisierten Transaktionen, nicht erhaltenen Produkten und Produkten, die deutlich von der Beschreibung abweichen. 
-Wenn der Kunde eine Rückbuchung einleitet, wird der Betrag zurückerstattet, und das Kreditkartennetzwerk verlangt vom Händler eine Gebühr von bis zu 20.00$. 
- 
-**Stripe** hingegen verfolgt einen geradlinigeren Ansatz und kategorisiert Rückzahlungen einfach als Rückbuchungen in ihrer Dokumentation. 
-Rückzahlungen über Stripe sind mit einer kleineren, rückerstattbaren Gebühr von 15.00$ verbunden, die bei Auszahlung fällig wird. Zusätzlich gibt Stripe Händlern die Möglichkeit, Kreditkartenbetrug mit ihrem neuen und erstaunlichen Stripe Radar Feature zu verhindern.
-
-**=> Gewinner: `Stripe`** 🏆 🥇 
 
 ## Integration
 
@@ -77,195 +68,14 @@ Rückzahlungen über Stripe sind mit einer kleineren, rückerstattbaren Gebühr 
 
  ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
 
-### Vue JS Storefront PayPal Payment Extension :  https://github.com/develodesign/vsf-payment-paypal
-
-## Installation:
-
-By hand (preferer):
-```shell
-$ git clone git@github.com:develodesign/vsf-payment-paypal.git ./vue-storefront/src/modules/paypal
-```
-
-Add the following also to your `config/local.json` need set `paypal.env` to `sandbox` or `production`.
-```json
-"paypal": {
-  "env": "sandbox",
-  "endpoint": {
-    "create": "http://localhost:8080/api/ext/payment-paypal/create",
-    "execute": "http://localhost:8080/api/ext/payment-paypal/execute"
-  }
-}
-```
-
-## Registration the Paypal module
-
-Open in you editor `./src/modules/index.ts`
-
-```js
-...
-import { Paypal } from './paypal'
-
-export const registerModules: VueStorefrontModule[] = [
-  ...,
-  Paypal
-]
-```
-
-## PayPal payment API extension
-
-Install additional extension for `vue-storefront-api`:
-```shell
-$ cp -f ./API/paypal ../vue-storefront-api/src/api/extensions/
-```
-
-Go to api config  `./vue-storefront-api/config/local.json` and register the Paypal Api extension:
-```
-"registeredExtensions": [
-    ...
-    "paypal"
-]
-```
-
-And add the `paypal` settings to `extensions` key:
-```
-  "extensions": {
-    "mailchimp": {
-      ...
-    },
-    "paypal": {
-      "api": "https://api.sandbox.paypal.com",
-      "client": "",
-      "secret": ""
-    }
-  }
-```
-
-## Paypal payment Checkout Review
-Under your theme `components/core/blocks/Checkout/OrderReview.vue` add the following import to your script
-
-```js
-import PaypalButton from 'src/modules/paypal/components/Button'
-
-export default {
-  components: {
-    ...
-    PaypalButton
-  },
-  ...
-  data () {
-    return {
-      payment: this.$store.state.checkout.paymentDetails
-    }
-  },
-```
-
-And to you template add the paypal button before `button-full`:
-
-```html
-<paypal-button v-if="payment.paymentMethod === 'vsfpaypal'"/>
-<button-full
-  v-else
-  @click.native="placeOrder"
-  data-testid="orderReviewSubmit"
-  class="place-order-btn"
-  :disabled="$v.orderReview.$invalid"
->
-  {{ $t('Place the order') }}
-</button-full>
-```
-
-
-* Paypal payment module for Vue Storefront :  https://vuejsexamples.com/paypal-payment-module-for-vue-storefront/
-* Smart Payment Buttons Overview (Documentation): https://developer.paypal.com/docs/checkout/#
-
-
-# Stripe :
-## Vue JS  : https://github.com/fromAtoB/vue-stripe-elements
-
-# Vue Stripe Elements
-
-A Vue 2 component collection for [stripe elements](https://stripe.com/docs/elements).
-
-## Usage example
-
-Install package:
-
-```
-$ npm i vue-stripe-elements-plus --save
-```
-
-Add Stripe.js library to **index.html**:
-
-```
-<script src="https://js.stripe.com/v3/"></script>
-```
-
-Build a Vue component using the Card element:
-
-```html
-<template>
-  <div id='app'>
-    <h1>Please give us your payment details:</h1>
-    <card class='stripe-card'
-      :class='{ complete }'
-      stripe='pk_test_XXXXXXXXXXXXXXXXXXXXXXXX'
-      :options='stripeOptions'
-      @change='complete = $event.complete'
-    />
-    <button class='pay-with-stripe' @click='pay' :disabled='!complete'>Pay with credit card</button>
-  </div>
-</template>
-
-<script>
-import { stripeKey, stripeOptions } from './stripeConfig.json'
-import { Card, createToken } from 'vue-stripe-elements-plus'
-
-export default {
-  data () {
-    return {
-      complete: false,
-      stripeOptions: {
-        // see https://stripe.com/docs/stripe.js#element-options for details
-      }
-    }
-  },
-
-  components: { Card },
-
-  methods: {
-    pay () {
-      // createToken returns a Promise which resolves in a result object with
-      // either a token or an error key.
-      // See https://stripe.com/docs/api#tokens for the token object.
-      // See https://stripe.com/docs/api#errors for the error object.
-      // More general https://stripe.com/docs/stripe.js#stripe-create-token.
-      createToken().then(data => console.log(data.token))
-    }
-  }
-}
-</script>
-
-<style>
-.stripe-card {
-  width: 300px;
-  border: 1px solid grey;
-}
-.stripe-card.complete {
-  border-color: green;
-}
-</style>
-```
-
 ### React JS : https://github.com/stripe/react-stripe-elements
+### Vue JS Storefront PayPal Payment Extension :  https://github.com/develodesign/vsf-payment-paypal
 ### Doc : https://stripe.com/docs/payments/checkout
 --
-### Stripe : https://github.com/seanrobenalt/stripe-microservice
+# Stripe : https://github.com/seanrobenalt/stripe-microservice
 Microservice verwenden , um Stripe einfach in die App zu integrieren, ohne Stripe Checkout oder Elemente verwenden zu müssen. 
 
-
-
-
-### Adyen  : 
+# Adyen  : 
 * Vue JS : https://github.com/sdurighello/team5-adyen-vue
 * Doc : https://docs.adyen.com/developers
 
