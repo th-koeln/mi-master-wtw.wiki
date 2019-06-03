@@ -64,21 +64,21 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 
 ## Integration
 
-# Paypal : 
+### Paypal : 
 
  ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
 
 
-### Vue JS Storefront PayPal Payment Extension :  https://github.com/develodesign/vsf-payment-paypal
+* Vue JS Storefront PayPal Payment Extension :  https://github.com/develodesign/vsf-payment-paypal
 
 --
-# Stripe : 
-### React JS : https://github.com/stripe/react-stripe-elements
-### Doc : https://stripe.com/docs/payments/checkout
-### Stripe MS : https://github.com/seanrobenalt/stripe-microservice
+### Stripe : 
+* React JS : https://github.com/stripe/react-stripe-elements
+* Doc : https://stripe.com/docs/payments/checkout
+* Stripe MS : https://github.com/seanrobenalt/stripe-microservice
 **Microservice verwenden , um Stripe einfach in die App zu integrieren, ohne Stripe Checkout oder Elemente verwenden zu müssen.**
 
-# Adyen  : 
+### Adyen  : 
 * Vue JS : https://github.com/sdurighello/team5-adyen-vue
 * Doc : https://docs.adyen.com/developers
 
