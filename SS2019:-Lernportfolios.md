@@ -14,6 +14,9 @@ Technologierecherche für Projekt Q zum Thema [Docker/CI](https://github.com/th-
 Technologierecherche für Projekt Q zum Thema [Design System](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Design-%E2%80%93-System) | 30
 
 ## Dennis Dubbert
+| Thema | Aufwand (Std.) | Bewertung?  |
+|:--|---|---|
+Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 30
 
 ## Mario Faske
 | Thema | Aufwand (Std.) | Bewertung?  |
@@ -21,6 +24,9 @@ Technologierecherche für Projekt Q zum Thema [Design System](https://github.com
 Technologierecherche für Projekt Q zum Thema [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing) | 30 
 
 ## Sabine Huschke
+| Thema | Aufwand (Std.) | Bewertung?  |
+|:--|---|---|
+Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 
 
 ## Habib Mokni
 | Thema | Aufwand (Std.) | Bewertung?  |
