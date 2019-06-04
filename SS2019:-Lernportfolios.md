@@ -7,7 +7,7 @@ Technologierecherche für Projekt Q zum Thema [Sicherheit](https://github.com/th
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 10 
-Workshop zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 30 
+Workshop zum Thema Docker(bitte Link setzen) | 30 
 
 ## Rami Cheikh Rouhou
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
@@ -18,6 +18,8 @@ Technologierecherche für Projekt Q zum Thema [Design System](https://github.com
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 30
+Workshop zum Thema GraphQL(bitte Link setzen) | 30 
+Follow Up Workshop zum Thema GraphQL(bitte Link setzen) | 30 
 
 ## Mario Faske
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
@@ -38,11 +40,13 @@ Technologierecherche für Projekt Q zum Thema [E-Commerce](https://github.com/th
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie) | 30
+Workshop zum Thema Service Worker(bitte Link setzen) | 30 
 
 ## Vimal Darius Seetohul
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 30
+Workshop zum Thema GraphQL(bitte Link setzen) | 30 
 
 ## Oleksandra Shekhovtsova
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
