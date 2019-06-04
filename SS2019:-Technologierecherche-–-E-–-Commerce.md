@@ -59,7 +59,7 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 
 ![stripe-gebuhren](https://user-images.githubusercontent.com/15965492/57197604-b4f95880-6f69-11e9-92d4-ed3c9cbc1b25.png)
 
-## Integration
+## Installation
 
 ### Paypal : 
 
@@ -71,8 +71,6 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 --
 ### Stripe : 
 * React JS : https://github.com/stripe/react-stripe-elements
-
-## Installation
 
 ### First, install `react-stripe-elements`.
 
@@ -99,6 +97,8 @@ OR using UMD build (exports a global `ReactStripeElements` object);
 ```html
 <script src="https://js.stripe.com/v3/"></script>
 ```
+
+
 
 
 * Doc : https://stripe.com/docs/payments/checkout
