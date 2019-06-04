@@ -98,8 +98,7 @@ OR using UMD build (exports a global `ReactStripeElements` object);
 <script src="https://js.stripe.com/v3/"></script>
 ```
 
-
-
+[Preview-Checkout](https://checkout.stripe.com/pay/ppage_1EhZToFKnpzPB0MXrQ6AR0AW#fidkdWxOYHwnPyd1blpxYHZxWm9CPHY2XUhhVm9fQzxOYWgwYjA8f2lcYScpJ2hsYXYnP34nYnBsYSc%2FJ2AyMjYwM2Q0KDdjNj0oMWMzNShkMjxmKGA9NzNgZzIzZGRhMScpJ2hwbGEnPyc9ZmZkNTw2NyhkNzc8KDFhNDUoZzYxYSg2Mj03MTMyNzZjMmAnKSd2bGEnPycwNGMyZDE2YSg1ZDA2KDFnMTMoPTwxNyg8YzE3M2EwNTwxZjQneHgl)
 
 * Doc : https://stripe.com/docs/payments/checkout
 * Stripe MS : https://github.com/seanrobenalt/stripe-microservice
