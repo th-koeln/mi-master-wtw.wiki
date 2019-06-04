@@ -39,7 +39,7 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 ![main-qimg-6943acbe0d603f0b78429fa341943922](https://user-images.githubusercontent.com/15965492/58828105-f3576580-8644-11e9-9d27-fd2e9d38a5ad.png)
 
 
-**Paypal Mikro-Payment Gebühren** 🏆 🥇 
+**Paypal Mikro-Payment Gebühren** 🥇 
 * $1.00: 5% von 1$ = 5¢ und 5¢ + 5¢ = **10¢**
 * $5.00: 5% von 5$ = 25¢ und 25¢ +5¢ = **30¢**
 
@@ -59,7 +59,7 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 
 ![stripe-gebuhren](https://user-images.githubusercontent.com/15965492/57197604-b4f95880-6f69-11e9-92d4-ed3c9cbc1b25.png)
 
-**=> Gewinner: `Stripe`** 🏆 🥇 
+**=> Gewinner: `Stripe`**  🥇 
 
 
 ## Integration
