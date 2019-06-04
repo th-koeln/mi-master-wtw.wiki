@@ -452,6 +452,11 @@ Quelle: [GraphQL-Spezifikation GQL (Juni 2018)](https://graphql.github.io/graphq
 # Frameworks
 Ausführliche Auflistung verschiedener Frameworks und Bibliotheken [hier](https://github.com/chentsulin/awesome-graphql#spec)
 
+* Für Mikroservices kann das Prinzip des Schema-Stitchings hilfreich sein (mithilfe von [graphql-tools](https://www.apollographql.com/docs/apollo-server/api/graphql-tools/)). Hierbei greift ein Gateway beim Startup auf die Schnittstellen aller zugehörigen Services zu und vereint diese. (genauere Beschreibung siehe [hier](https://itnext.io/graphql-in-a-microservices-architecture-d17922b886eb))
+* Eine Alternative zum Schema-Stitching findet sich in [Apollo Federation](https://www.apollographql.com/docs/apollo-server/federation/introduction/), welches auf Architekturen mit unterschiedlichen Services ausgelegt ist. Es ist aufgeteilt in zwei eigenständige Apollo Server add-ons.
+  1. [@apollo/federation](https://www.apollographql.com/docs/apollo-server/api/apollo-federation/): Ergänzt die SDL um Primitive, welche für Kompositionen von GraphQL-Schemas genutzt werden können (Typen eines anderen Services können referenziert und ergänzt werden).
+  2. [@apollo/gateway](https://www.apollographql.com/docs/apollo-server/api/apollo-gateway/): Für die Erstellung eines Gateways, welches die Typ-Kompositionen konstruiert und deren Queries bei der Ausführung an den zugehörigen Service weiter leitet.
+
 # Interessante Features
 
 * GraphiQL
