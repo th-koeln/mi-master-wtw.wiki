@@ -449,6 +449,9 @@ TransferAccount: {
 # GraphQL Query Language (GQL)
 Quelle: [GraphQL-Spezifikation GQL (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Language)
 
+# Frameworks
+Ausführliche Auflistung verschiedener Frameworks und Bibliotheken (hier)[https://github.com/chentsulin/awesome-graphql#spec]
+
 # Interessante Features
 
 * GraphiQL
