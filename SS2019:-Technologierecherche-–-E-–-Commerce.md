@@ -89,8 +89,7 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 
 ## GraphQL 
 `
-{
-"payments": [{
+{"payments": [{
         "id": "5c116dced8c10900155a4a1c",
         "amount": "1.20",
         "status": "approved",
@@ -104,7 +103,8 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
           "last4": "1111"
         }
       }
-    ]}`
+    ]}
+`
 
 ## Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
