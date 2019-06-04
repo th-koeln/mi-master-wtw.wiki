@@ -1,49 +1,50 @@
 ## Alamdar Javad
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit)| 30
 
 ## Florian Bräunsbach
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
-Technologierecherche für Projekt Q zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 30 
+Technologierecherche für Projekt Q zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 10 
+Workshop zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 30 
 
 ## Rami Cheikh Rouhou
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Design System](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Design-%E2%80%93-System) | 30
 
 ## Dennis Dubbert
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 30
 
 ## Mario Faske
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing) | 30 
 
 ## Sabine Huschke
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 
 
 ## Habib Mokni
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce) | 30
 
 ## Dennys Plettlinger
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie) | 30
 
 ## Vimal Darius Seetohul
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 30
 
 ## Oleksandra Shekhovtsova
-| Thema | Aufwand (Std.) | Bewertung?  |
+| Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 
