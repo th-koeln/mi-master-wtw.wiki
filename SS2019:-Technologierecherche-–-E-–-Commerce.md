@@ -59,9 +59,6 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 
 ![stripe-gebuhren](https://user-images.githubusercontent.com/15965492/57197604-b4f95880-6f69-11e9-92d4-ed3c9cbc1b25.png)
 
-**=> Gewinner: `Stripe`**  🥇 
-
-
 ## Integration
 
 ### Paypal : 
@@ -89,6 +86,24 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 * Independent Scalability
 * Isolated Failure
 * The Freedom to Choose the Right Tech
+
+## GraphQL 
+`{
+   "payments": [{
+        "id": "5c116dced8c10900155a4a1c",
+        "amount": "1.20",
+        "status": "approved",
+        "customer": {
+          "id": "5c116dced8c10900155a4a19",
+          "email": "name@email.com"
+        },
+        "card": {
+          "id": "5c116dced8c10900155a4a1b",
+          "brand": "visa",
+          "last4": "1111"
+        }
+      }
+    ]}`
 
 ## Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
