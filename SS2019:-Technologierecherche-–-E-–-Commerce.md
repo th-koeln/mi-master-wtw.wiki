@@ -65,7 +65,7 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 
  ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
 
-
+* PayPal Docs : https://developer.paypal.com/docs/
 * Vue JS Storefront PayPal Payment Extension :  https://github.com/develodesign/vsf-payment-paypal
 
 --
