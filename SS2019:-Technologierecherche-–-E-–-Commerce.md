@@ -106,68 +106,6 @@ OR using UMD build (exports a global `ReactStripeElements` object);
 **Microservice verwenden , um Stripe einfach in die App zu integrieren, ohne Stripe Checkout oder Elemente verwenden zu müssen.**
 
 ### Adyen  : 
-
-``` npm install adyen ```
-Adyen Hosted Payment Pages (HPPs)
-Example for the HPP payment
-
-```
-// Init payment
-var
-  HPP = require('adyen').HPP;
-
-  hppPayment = new HPP({
-    test: true,                                     // optional: true for Adyen test environment
-
-    HMACKey: 'YourHMAC_Key',                          
-
-    // Required for the payment
-    merchantReference: 'DummyPaymentID',            // optional (lib do this)
-                                                    //    default: 'PAYMENT-YYYY-MM-DDThh:mm:ssTZD'
-    paymentAmount: 100,                             // EUR 1,00 = 100
-    currencyCode: 'EUR',                            // optional (lib do this), default: 'EUR'
-    shipBeforeDate: 2014-01-25                      // 'YYYY-MM-DD'
-    skinCode: 'YourSkinCode',                         
-    merchantAccount: 'YourMerchantAccountName',       
-    sessionValidity: 'YYYY-MM-DDThh:mm:ssZ',        // optional (lib do this), default: 24h
-
-    // Optional for the payment
-    recurringContract: 'RECURRING',                 // For recurring payments (see Adyen documentation)
-    shopperLocale: 'nl_NL',                         // optional: 'en_US'
-    orderData: 'XY 1 year subscription',            // optional
-    merchantReturnData: '',                         // optional
-    countryCode: 'NL',                              // optional
-    shopperEmail: 'test@test.com',                  // optional
-    shopperReference: 'shopperID'                   // optional
-    // allowedMethods                               // optional: check the Adyen documentation
-    // blockedMethods                               // optional: check the Adyen documentation
-    // offset                                       // optional: check the Adyen documentation
-    // offerEmail                                   // optional: check the Adyen documentation
-    // shopperStatement: ''                         // optional
-    
-    // if skipSelection is enabled the user will not be asked for a payment method but directly comes
-    // to the payment page for the method specified by brandCode (e.g. paypal)
-    // brandCode                                    // optional
-    // skipSelection                                // optional
-    
-    // for redirecting the user to your custom page instead of the adyen confirmation page
-    // resURL                                       // optional
-  });
-  
-
-
-// Get URL to the payment window
-hppPayment.generateRequest(function (err, url, paymentdata) {
-  if (err) {
-    return console.error(err);
-  }
-
-  console.log(paymentData);
-  console.log(url);
-});
-```
-
-
 * Vue JS : https://github.com/sdurighello/team5-adyen-vue
 * Doc : https://docs.adyen.com/developers
 
@@ -179,7 +117,8 @@ hppPayment.generateRequest(function (err, url, paymentdata) {
 * Isolated Failure
 * The Freedom to Choose the Right Tech
 
-## GraphQL - Braintree Payments
+## GraphQL - Braintree Payments \\
+https://graphql.braintreepayments.com/guides/
 ```
 {"payments": [{
         "id": "5c116dced8c10900155a4a1c",
