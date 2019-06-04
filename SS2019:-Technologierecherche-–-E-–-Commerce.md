@@ -55,7 +55,7 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 
 ![paypal-gebuhren](https://user-images.githubusercontent.com/15965492/57197594-a317b580-6f69-11e9-8e85-0e5bcdca8d3b.png)
 
-* **Stripe** ist bei den Gebühren etwas entgegenkommender und erhebt zusätzlich zu seiner festen Gebühr von ,30 nur insgesamt 3,9%.
+* **Stripe** ist bei den Gebühren etwas entgegenkommender und erhebt zusätzlich zu seiner festen Gebühr von ,30 nur insgesamt 3,9%. 🥇 
 
 ![stripe-gebuhren](https://user-images.githubusercontent.com/15965492/57197604-b4f95880-6f69-11e9-92d4-ed3c9cbc1b25.png)
 
