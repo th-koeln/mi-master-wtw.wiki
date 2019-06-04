@@ -71,6 +71,36 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 --
 ### Stripe : 
 * React JS : https://github.com/stripe/react-stripe-elements
+
+## Installation
+
+### First, install `react-stripe-elements`.
+
+Install with `yarn`:
+
+```
+yarn add react-stripe-elements
+```
+
+OR with `npm`:
+
+```
+npm install --save react-stripe-elements
+```
+
+OR using UMD build (exports a global `ReactStripeElements` object);
+
+```html
+<script src="https://unpkg.com/react-stripe-elements@latest/dist/react-stripe-elements.min.js"></script>
+```
+
+### Then, load Stripe.js in your application:
+
+```html
+<script src="https://js.stripe.com/v3/"></script>
+```
+
+
 * Doc : https://stripe.com/docs/payments/checkout
 * Stripe MS : https://github.com/seanrobenalt/stripe-microservice
 **Microservice verwenden , um Stripe einfach in die App zu integrieren, ohne Stripe Checkout oder Elemente verwenden zu müssen.**
@@ -87,7 +117,7 @@ Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment G
 * Isolated Failure
 * The Freedom to Choose the Right Tech
 
-## GraphQL 
+## GraphQL - Braintree Payments
 ```
 {"payments": [{
         "id": "5c116dced8c10900155a4a1c",
