@@ -46,7 +46,7 @@ Workshop zum Thema Service Worker(bitte Link setzen) | 30
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 10
-Workshop zum Thema GraphQL(bitte Link setzen) | 30 
+Workshop zum Thema [GraphQL](https://th-koeln.github.io/mi-master-wtw/workshops/2019/GraphQL-Client/index/) | 30 
 
 ## Oleksandra Shekhovtsova
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
