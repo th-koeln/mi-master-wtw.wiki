@@ -676,7 +676,7 @@ Wurde die Verbindung vom Server akzeptiert, so sendet dieser eine Nachricht mit 
 }
 ```
 
-Möchte ein Client die Verbindung abbrechen, so schickt dieser die Nachricht ```{ id: "1", type:"stop" }```. Fehler sind hierbei stets mit dem Typen "error" gekennzeichnet:
+Möchte ein Client die Verbindung abbrechen, so schickt dieser die Nachricht ```{ id: "1", type:"stop" }```. Server-Fehler sind hierbei stets mit dem Typen "error" gekennzeichnet:
 
 ```javascript
 {
