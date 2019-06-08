@@ -299,6 +299,87 @@ TransferAccount: {
 }
 ```
 
+## Subscriptions
+### Beschreibung:
+In den meisten Architekturen wird eine asynchrone Möglichkeit benötigt, den Client über Neuerungen zu informieren. Für GraphQL wurde in der Spezifikation solch ein Mechanismus nicht erwähnt, jedoch finden sich einige Dritt-Module welche dies ermöglichen. Subscriptions (siehe [hier](https://github.com/apollographql/graphql-subscriptions)) von Apollo ermöglichen ein Pub-Sub System, welches von der dynamischen Art, die GraphQL bietet, profitiert. Subscriptions sind hierbei neben Queries und Mutations eine dritte Root-Operation. Ein Nutzer abonniert indirekt über eine Subscription einen bestimmten Channel und erhält anschließend alle an den Channel gesendeten Nachrichten (meist neue Objekte einer Entität). Über eine Websocket-Verbindung werden diese Nachrichten asynchron an den Client übermittelt.
+
+### Typdefinition:
+Die Definition einer Subscription ist sehr ähnlich zu der einer Query oder Mutation.
+
+```javascript
+type Subscription {
+  productAdded : Product!
+  productAddedForProducer(producerId: ID!) : Product!
+}
+```
+
+Über die erste Subscription erhält ein Client Nachrichten zu allen neu erstellten Produkten. Über die zweite Subscription können diese Nachrichten auch nach einem bestimmten Produzenten gefiltert werden.
+
+### Resolver:
+Der Resolver für eine Subscription übernimmt hier nicht die Aufgabe, die Daten aus einer bestimmten Quelle zu extrahieren und zurückzugeben, sondern den Client an einen bestimmten Channel anzubinden. Der Resolver für die erste Subscription sieht demnach wie folgt aus:
+
+```javascript
+const { PubSub } = require(“graphql-subscriptions”)
+const pubsub = new PubSub()
+
+module.exports = {
+  Subscription: {
+    productAdded: {
+      resolve: (payload, args, context, info) => {
+        // Manipulate and return the new value
+        return payload.productAdded;
+      },
+      subscribe: (parent, args, context, info) => {
+        return pubsub.asyncIterator(“productAddedChannel”)
+      }
+    }
+  },
+}
+```
+
+Bei diesen Resolvern muss für das Attribut "subscribe" eine Funktion definiert werden, welche dieseelben Parameter übergeben bekommt wie die anderen Resolver. Diese Methode muss einen Async-Iterator zurückgibt. Dessen Aufgabe ist die Benachrichtigung des Clients bei eintreffenden Nachrichten den Channels. Zudem wird ein Message-Router (hier pubsub) benötigt, welcher Nachrichten entgegen nimmt und an die Channel verteilt. Das Modul [graphql-subscriptions](https://github.com/apollographql/graphql-subscriptions) bietet uns hier ein PubSub-Objekt, welches diese Aufgabe übernimmt und uns sogar mithilfe der asyncIterator("channelName")-Methode eine Möglichkeit bietet, den Client an einen Channel anzubinden. Wichtig ist hier jedoch, dass im gesamten Server lediglich eine PubSub-Instanz vorhanden sein sollte, auf welche alle Resolver zugreifen können (meist mithilfe des contexts verteilt). Der Payload kann zudem über das "resolve"-Attribut manipuliert werden, sollte dies gewünscht sein (ansonsten kann es weg gelassen werden). Zudem können gleichzeitig mehrere Channel innerhalb einer Subscription abonniert werden. Hierfür wird anstelle eines einzelnen Channel-Namens, ein Array mit mehreren Namen an die "asyncIterator"-Methode übergeben.
+
+Meist möchte eine Client jedoch die Nachrichten nach speziellen Faktoren filtern. Hierzu dient beispielsweise die folgende Form von des Resolvers, welche zu der zweiten Subscription gehört:
+
+```javascript
+const { PubSub, withFilter } = require(“graphql-subscriptions”)
+const pubsub = new PubSub()
+
+module.exports = {
+  Subscription: {
+    productAddedForProducer: {
+      subscribe: withFilter(
+        (parent, args, context, info) => {
+          return pubsub.asyncIterator(“productAddedForProducerChannel”)
+        },
+        (payload, variables) => {
+          return payload.productAddedForProducer.producerId === variables.producerId
+        }
+      )
+    }
+  },
+}
+```
+
+Hier wird zusätzlich die "withFilter"-Funktion des graphql-subscriptions-Moduls genutzt, welche die selbst geschriebene Resolver-Funktion des subscribe-Attributes ersetzt. Diese High-Order-Function nimmt wiederum zwei Funktionen entgegen. Die erste repräsentiert wiederum die Auswahl und Anbindung eines Channels (wie im vorherigen Beispiel). Die zweite Funktion ist für die Filterung der Nachrichten des Channels zuständig. Sie erhält die zwei Parameter "payload" und "variables", wobei ersteres die jeweilige Nachricht beinhaltet und das zweite die vom Client übermittelten Argumente (sonst immer als "args" bezeichnet). Anhand dieser Parameter kann nun entschieden werden, ob die Nachricht den Wünschen des Clients entspricht. Hier wurde beispielsweise überprüft, ob die ID des Produzenten, welcher das jeweilige Produkt erstellt hat, übereinstimmt. Wichtig ist, dass das Payload-Objekt stets so aufgebaut ist, dass die eigentliche Entität (hier das Produkt) in dem Key gespeichert ist, welcher den selben Namen wie die Subscription trägt (payload.productAddedForProducer).
+
+Nun muss solch eine Subscription auch ausgelöst werden. Hierzu wird die "publish"-Methode der PubSub-Instanz genutzt, welche den Namen des Channels, sowie den Payload übergeben bekommt (auch hier die Syntax des Objektes beachten!). Dies findet meist innerhalb einer Mutation statt, da hier neue Objekte einer Entität / eines Typen erstellt, oder diese bearbeitet werden. Im folgenden Beispiel wurde die PubSub-Instanz über den context an die Resolver verteilt.
+
+```javascript
+module.exports = {
+  Mutation: {
+    createProduct: (parent, args, context, info) => {
+      const { pubsub } = context
+      const product = // Produkt erstellen und persistieren
+
+      pubsub.publish("productAddedChannel", { productAdded: product })
+
+      return product
+    },
+  },
+}
+```
+
 # GraphQL Query Language (GQL)
 Quelle: [GraphQL-Spezifikation GQL (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Language)
 
