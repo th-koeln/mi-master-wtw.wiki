@@ -294,4 +294,79 @@ TransferAccount: {
 # GraphQL Query Language (GQL)
 Quelle: [GraphQL-Spezifikation GQL (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Language)
 
+## Query / Mutation nutzen:
+Der Aufruf einer Query oder Mutation ähnelt dem Aufruf einer Funktion. Der Name der Operation wird angegeben, gefolgt von den Parametern in runden Klammern. Der einzige Unterschied liegt darin, dass bei dem Aufruf auch die Rückgabe spezifiziert werden muss (da ein Client auch nur ein Sub-Set der möglichen Attribute anfragen kann). Hierzu werden die gewünschten Attribute einer Entität in geschwungenen Klammern aufgeführt (es muss lediglich der Attributname angegeben werden). Syntaktisch unterscheiden sich Queries und Mutations nicht (abgesehen von dem vorangestellten Schlagwort 'query' bzw. 'mutation').
+
+Solche Aufrufe können anonym sein, aber auch intern benannt werden. Die Benennung ist dann notwendig, wenn mehr als eine Query / Mutation vom Client genutzt werden.
+
+Folgende Beispiele arbeiten mit diesem Typ-System:
+
+```javascript
+type Query {
+  getProducers(producerId: ID) : [Producer!]
+}
+
+type Producer {
+    id: ID!
+    username: String!
+    email: String!
+    description: String
+    products(name: String): [Product!]
+}
+
+type Product {
+  id: ID!
+  title: String!
+  imageUrl: String
+}
+```
+
+### Anonymer Aufruf:
+Alle Produzenten und von jedem Produzenten die ID, den Benutzernamen und die Produkte Anfragen. Da die Produkte ein verschachteltes Attribut darstellen, werden hier wiederum die ID und der Name / Titel angefragt.
+
+```javascript
+{
+  getProducers {
+    id
+    username
+    products {
+      id
+      title
+    }
+  }
+}
+```
+
+### Benannter Aufruf:
+Es werden die selben Attribute wie in dem anonymen Aufruf angefragt. Dieser Aufruf wurde von dem Client jedoch (intern) benannt um so eine Wiedererkennung im Client-Code zu gewährleisten und mehrere Aufrufe voneinander unterscheiden zu können (die Benennung sollte immer genutzt werden). Hierdurch muss der Aufruf zusätzlich mit dem jeweiligen Typen gekennzeichnet werden, in diesem Falle "query".
+
+```javascript
+query alleProduzenten {
+  getProducers {
+    id
+    username
+    products {
+      id
+      title
+    }
+  }
+}
+```
+
+### Benannter Aufruf mit Parametern:
+In diesem Aufruf werden Übergabeparameter genutzt, um einen speziellen Produzenten zu erhalten. Solche Parameter können serverseitig auch für Attribute angeboten werden (siehe Typ-Definition), sodass hier die Produkte eines Produzenten weiterhin nach Namen gefiltert werden.
+
+```javascript
+query alleProduzenten {
+  getProducers(producerId: "aosdha23") {
+    id
+    username
+    products(name: "Apfel") {
+      id
+      title
+    }
+  }
+}
+```
+
 # Microservices mit GraphQL
