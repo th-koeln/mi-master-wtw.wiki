@@ -619,6 +619,74 @@ Response Body: {
     }
 }
 ```
+# Subscriptions nutzen
+Ein Subscription-Aufruf ist identisch zu dem einer Query oder Mutation:
 
+```javascript
+subscription productSubscription {
+  productAdded {
+    id
+    title
+    description
+  }
+}
+```
+
+Durch diesen Aufruf werden alle neu erstellten Produkte abonniert. Im Playground kann diese Subscription sofort genutzt werden, Subscriptions über eigene Websockets erfordern jedoch etwas mehr Aufwand.
+
+(Folgende Informationen habe ich über das Monitoring der Playground-Aktivitäten bei einer Subscription ermittelt)
+
+Hier muss zunächst eine Websocket-Verbindung mit dem Server aufgebaut werden. Läuft dieser lokal auf dem Port 3000, so wäre die Adresse "ws://localhost:3000/". Anschließend muss der Client über die Websocket-Connection eine Nachricht mit folgendem Inhalt schicken:
+
+```javascript
+{
+  payload: {},
+  type: "connection_init"
+}
+```
+
+Hierdurch wird die Verbindung der Subscription initiiert. Anschließend folgt eine Nachricht vom Client, in welcher er die eigentliche Subscription übermittelt:
+
+```javascript
+{
+  id: "1",
+  type: "start",
+  payload: {
+    variables: {},
+    extensions: {},
+    operationName: "productSubscription",
+    query: "subscription productSubscription { productAdded { id title description } }"
+  }
+}
+```
+
+Wurde die Verbindung vom Server akzeptiert, so sendet dieser eine Nachricht mit dem Inhalt ```type: "connection_ack"```. Wird vom Server nun ein Datensatz an den Nutzer geschickt, so sieht dieser wie folgt aus:
+
+```javascript
+{
+  type: "data",
+  id: "1",
+  payload: {
+    data: {
+      productAdded: {
+       // angeforderte Attribute gefüllt
+      }
+    }
+  }
+}
+```
+
+Möchte ein Client die Verbindung abbrechen, so schickt dieser die Nachricht ```{ id: "1", type:"stop" }```. Fehler sind hierbei stets mit dem Typen "error" gekennzeichnet:
+
+```javascript
+{
+  id: "1",
+  type: "error",
+  payload: {
+    message: "Error Nachricht",
+    name: "Error Name"
+  }
+}
+```
 
 # Microservices mit GraphQL
