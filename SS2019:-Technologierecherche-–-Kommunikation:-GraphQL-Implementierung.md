@@ -377,4 +377,96 @@ query alleProduzenten {
 }
 ```
 
+(Wie solch ein Aufruf über einen eigenen HTTP-Request gesendet werden kann wird [hier](#eigene-http-requests
+) beschrieben)
+
+## Variablen
+Im Produktiv-Code werden solche Aufrufe meist wiederverwendet, jedoch bei jeder Verwendung variierende Parameter benötigt. Hierzu können Variablen genutzt, welche als Platzhalter in dem Aufruf definiert und bei der Verwendung gefüllt werden. Hierzu ist die Benennung eines Aufrufs verpflichtend. Die Variablen werden dem benannten Aufruf als Parameter übergeben und können anschließend in diesem verwendet werden.
+
+```javascript
+query alleProduzenten($producerId: ID!, $productName: String!) {
+  getProducers(producerId: $producerId) {
+    id
+    username
+    products(name: $productName) {
+      id
+      title
+    }
+  }
+}
+```
+
+Variablen werden mit einem $-Zeichen gekennzeichnet. Im Playground können anschließend entsprechende Variablen in dem Bereich "Query Variables" wie folgt befüllt werden:
+
+```javascript
+{
+  producerId: "aosdha23",
+  productName: "Apfel"
+}
+```
+
+(Wie solch ein Aufruf über einen eigenen HTTP-Request gesendet werden kann wird [hier](#eigene-http-requests
+) beschrieben)
+
+# Fragmente
+Meist werden Entitäten in unterschiedlichen Aufrufen angefragt. So können Produkte beispielsweise über den jeweiligen Produzenten, aber auch durch eine eigene Produkt-Query erreicht werden. Damit nicht in jeder Query wieder die selben Attribute für eine Entität geschrieben werden müssen, können diese in ein Fragment zusammengefasst und in den unterschiedlichen Queries nun lediglich dieses Fragment referenziert werden.
+
+Ohne Fragmente:
+```javascript
+query alleProduzenten {
+  getProducers {
+    id
+    username
+    products {
+      id
+      title
+      description
+      imageUrl
+    }
+  }
+}
+
+query alleProdukte {
+  getProducts {
+    id
+    title
+    description
+    imageUrl
+  }
+}
+```
+
+Mit Fragmenten:
+```javascript
+fragment ProductFragment on Product {
+  id
+  title
+  description
+  imageUrl
+}
+
+query alleProduzenten {
+  getProducers {
+    id
+    username
+    products {
+      ...ProductFragment
+    }
+  }
+}
+
+query alleProdukte {
+  getProducts {
+    ...ProductFragment
+  }
+}
+```
+
+Fragmente werden (wie in dem Beispiel) stets für einen Typen definiert und benannt. Anschließend können sie mithilfe des "..."-Operators in den Queries und Mutations referenziert werden (ähnlich dem Verhalten des [Spread-Operators aus ES6](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Operators/Spread_operator)). 
+
+(Wie solch ein Aufruf über einen eigenen HTTP-Request gesendet werden kann wird [hier](#eigene-http-requests
+) beschrieben)
+
+# Eigene HTTP-Requests
+
 # Microservices mit GraphQL
