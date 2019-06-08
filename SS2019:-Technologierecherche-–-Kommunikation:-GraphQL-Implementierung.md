@@ -302,7 +302,7 @@ TransferAccount: {
 # GraphQL Query Language (GQL)
 Quelle: [GraphQL-Spezifikation GQL (Juni 2018)](https://graphql.github.io/graphql-spec/June2018/#sec-Language)
 
-## Query / Mutation nutzen:
+## Queries und Mutations nutzen
 Der Aufruf einer Query oder Mutation ähnelt dem Aufruf einer Funktion. Der Name der Operation wird angegeben, gefolgt von den Parametern in runden Klammern. Der einzige Unterschied liegt darin, dass bei dem Aufruf auch die Rückgabe spezifiziert werden muss (da ein Client auch nur ein Sub-Set der möglichen Attribute anfragen kann). Hierzu werden die gewünschten Attribute einer Entität in geschwungenen Klammern aufgeführt (es muss lediglich der Attributname angegeben werden). Syntaktisch unterscheiden sich Queries und Mutations nicht (abgesehen von dem vorangestellten Schlagwort 'query' bzw. 'mutation').
 
 Solche Aufrufe können anonym sein, aber auch intern benannt werden. Die Benennung ist dann notwendig, wenn mehr als eine Query / Mutation vom Client genutzt werden.
@@ -380,7 +380,7 @@ query alleProduzenten {
 (Wie solch ein Aufruf über einen eigenen HTTP-Request gesendet werden kann wird [hier](#eigene-http-requests
 ) beschrieben)
 
-## Variablen
+## Variables
 Im Produktiv-Code werden solche Aufrufe meist wiederverwendet, jedoch bei jeder Verwendung variierende Parameter benötigt. Hierzu können Variablen genutzt, welche als Platzhalter in dem Aufruf definiert und bei der Verwendung gefüllt werden. Hierzu ist die Benennung eines Aufrufs verpflichtend. Die Variablen werden dem benannten Aufruf als Parameter übergeben und können anschließend in diesem verwendet werden.
 
 ```javascript
@@ -396,7 +396,7 @@ query alleProduzenten($producerId: ID!, $productName: String!) {
 }
 ```
 
-Variablen werden mit einem $-Zeichen gekennzeichnet. Im Playground können anschließend entsprechende Variablen in dem Bereich "Query Variables" wie folgt befüllt werden:
+Variablen werden mit einem $-Zeichen gekennzeichnet und für sie muss immer ein Typ definiert werden. Im Playground können anschließend entsprechende Variablen in dem Bereich "Query Variables" wie folgt befüllt werden:
 
 ```javascript
 {
@@ -408,7 +408,7 @@ Variablen werden mit einem $-Zeichen gekennzeichnet. Im Playground können ansch
 (Wie solch ein Aufruf über einen eigenen HTTP-Request gesendet werden kann wird [hier](#eigene-http-requests
 ) beschrieben)
 
-# Fragmente
+# Fragments
 Meist werden Entitäten in unterschiedlichen Aufrufen angefragt. So können Produkte beispielsweise über den jeweiligen Produzenten, aber auch durch eine eigene Produkt-Query erreicht werden. Damit nicht in jeder Query wieder die selben Attribute für eine Entität geschrieben werden müssen, können diese in ein Fragment zusammengefasst und in den unterschiedlichen Queries nun lediglich dieses Fragment referenziert werden.
 
 Ohne Fragmente:
@@ -467,6 +467,77 @@ Fragmente werden (wie in dem Beispiel) stets für einen Typen definiert und bena
 (Wie solch ein Aufruf über einen eigenen HTTP-Request gesendet werden kann wird [hier](#eigene-http-requests
 ) beschrieben)
 
+# Inline-Fragments
+Das Typen-System einer GraphQL-Schnittstelle kann Interfaces und Union-Types beinhalten. Angenommen wir haben folgendes Interface:
+
+```javascript
+interface User {
+  id: ID!
+  name: String!
+}
+
+type Producer implements User{
+  id: ID!
+  name: String!
+  products: [Product]!
+}
+
+type Consumer implements User{
+  id: ID!
+  name: String!
+  transfer_accounts: [TransferAccount]!
+}
+```
+
+Gibt nun eine Query eine Entität vom Typ "User" zurück, so kann dies ein Producer oder Consumer sein, welche beide teils gleiche aber auch unterschiedliche Attribute aufweisen. Hier kann es als Client nützlich sein diese Typen zu unterscheiden und die entsprechenden Attribute anzufragen. Hierzu sind Inline-Fragments zuständig. Mit diesen kann gesagt werden: "Im Falle eines Produzenten will ich diese Attribute, im Falle eines Konsumenten jene".
+
+```javascript
+query alleUser {
+  getUsers {
+    id
+    name
+    ... on Producer {
+      products { // gewünschte Attribute eines Produktes }
+    }
+    ... on Consumer {
+      transfer_accounts {
+        ...on Paypal { email }
+        ...on Bank { account_number }
+      }
+    }
+  }
+}
+```
+
+Ähnlich den normalen Fragments findet sich hier auch der "..."-Operator, gefolgt von dem Stichwort "on" und dem Namen des Sub-Typen. Geteilte Attribute können außerhalb dieser Inline-Fragments definiert werden, da sie jeder User besitzt (hier id und name). "transfer_accounts" ist in diesem Beispiel ein Union-Type, bestehend aus den zwei Typen "Paypal" und "Bank". Auch für Union-Types sind Inline-Fragments nutzbar.
+
+(Wie solch ein Aufruf über einen eigenen HTTP-Request gesendet werden kann wird [hier](#eigene-http-requests
+) beschrieben)
+
 # Eigene HTTP-Requests
+Eigene HTTP-Requests an eine GraphQL-Schnittstelle werden als POST verschickt, da Queries / Mutations im Body der Anfrage übermittelt werden. Als Standard gilt die "/graphql"-Route als Endpoint eines Servers für solche Anfragen und der Content-Type muss application/json sein. Der Body unterliegen folgender Form:
+
+```javascript
+Body: {
+    “query”: ”query alleProducer($producerId: ID!){ getProducers(producerId: $producerId){ id name } }”,
+    “operationName”: ”alleProducer”,
+    “variables”: { producerId: "aosdha23" }
+}
+```
+
+In dem Key "query" werden die geschriebenen Aufrufe und Fragments (siehe [hier](#queries-und-mutations-nutzen)) übermittelt. Der Key "operationName" gibt Aufschluss darüber, welche dieser übermittelten Aufrufe vom Server ausgeführt werden soll. Variablen können im "variables"-Key übermittelt werden.
+Ein Response sieht anschließend folgendermaßen aus:
+
+```javascript
+Response Body: {
+    “data”: {
+        “getProducers”: [{
+            “id”: “aosdha23”,
+            “name”: “ProduzentenName”
+        }]
+    }
+}
+```
+
 
 # Microservices mit GraphQL
