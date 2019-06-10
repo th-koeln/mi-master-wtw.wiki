@@ -689,4 +689,6 @@ Möchte ein Client die Verbindung abbrechen, so schickt dieser die Nachricht ```
 }
 ```
 
+Allgemein wird hier jedoch ein Modul wie [apollo client](https://github.com/apollographql/apollo-client) genutzt, welches die Zugriffe abstrahiert / vereinfacht und weitere unterstützende Funktionen bietet, wie beispielsweise einen integrierten Cache.
+
 # Microservices mit GraphQL
