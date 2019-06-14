@@ -147,14 +147,14 @@ Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahl
 | **Big Players**  | Bookin.com, Deliveroo | X | Uber, Skyscanner |
 
 ### 2.3.3 Welches Payment Gateway sollten wir nutzen?
-Stripe X Braintree ? 
+Stripe X Braintree? 
 
 | Criteria | STRIPE| Braintree |
 |     :---:      |     :---:      |     :---:      |
-| Used By (websites) | 334.324 | 56.942 |
-| Payment Settlement | 2 business days | 2 business days |
-| Works With | Over 300 existing apps | Over 40 existing apps |
-| Documentation | Comprehensive | Standard |
+| **Used By (websites)** | **334.324** | 56.942 |
+| **Payment Settlement** | 2 business days | 2 business days |
+| **Works With** | **Over 300 existing apps** | Over 40 existing apps |
+| **Documentation** | **Comprehensive** | Standard |
 
 # Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
