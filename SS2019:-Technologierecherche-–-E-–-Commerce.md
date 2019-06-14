@@ -133,7 +133,7 @@ Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahl
 ### 2.3.2 Vergleich der Online-Zahlungsmethoden
 
 | x | STRIPE | PAYPAL | Braintree |
-| :---         |     :---:      |          ---: |         ---: |
+|     :---:      |     :---:      |     :---:      |     :---:      |
 | Type   | Payment platform (Merchant account, gateway, processor) | Payment platform (Merchant account, gateway, processor)|Payment platform (Merchant account, gateway, processor) |
 | Fees   | 1,4 % + 0,25 € für europäische Karten. 2,9 % + 0,25 € für außereuropäische Karten. |2,49% + 0,35 Euro pro Transaktion und noch weniger, wenn Sie mehr verkaufen.|1,9% + €0,30 per transaction*|
 | Payment Methods  |AliPay, Android Pay, Apple Pay, Bitcoin, ACH | Paypal |PayPal, Venmo, Android Pay, Apple Pay, Bitcoin|
