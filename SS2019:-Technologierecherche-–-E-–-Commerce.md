@@ -132,7 +132,7 @@ Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahl
 
 ### 2.3.2 Vergleich der Online-Zahlungsmethoden
 
-| x | STRIPE | PAYPAL | Braintree |
+| Criteria | STRIPE | PAYPAL | Braintree |
 |     :---:      |     :---:      |     :---:      |     :---:      |
 | **Type**   | Payment platform (Merchant account, gateway, processor) | Payment platform (Merchant account, gateway, processor)|Payment platform (Merchant account, gateway, processor) |
 | **Fees**   | **1,4 % + 0,25 € für europäische Karten**.|2,49% + 0,35 Euro pro Transaktion.|1,9% + €0,30 per transaction*|
@@ -147,8 +147,14 @@ Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahl
 | **Big Players**  | Bookin.com, Deliveroo | X | Uber, Skyscanner |
 
 ### 2.3.3 Welches Payment Gateway sollten wir nutzen?
-Folgt.
+Stripe X Braintree ? 
 
+| Criteria | STRIPE| Braintree |
+|     :---:      |     :---:      |     :---:      |
+| Used By (websites) | 334.324 | 56.942 |
+| Payment Settlement | 2 business days | 2 business days |
+| Works With | Over 300 existing apps | Over 40 existing apps |
+| Documentation | Comprehensive | Standard |
 
 # Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
