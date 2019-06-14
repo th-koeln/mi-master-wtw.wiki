@@ -136,7 +136,7 @@ Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahl
 |     :---:      |     :---:      |     :---:      |     :---:      |
 | **Type**   | Payment platform (Merchant account, gateway, processor) | Payment platform (Merchant account, gateway, processor)|Payment platform (Merchant account, gateway, processor) |
 | **Fees**   | **1,4 % + 0,25 € für europäische Karten**.|2,49% + 0,35 Euro pro Transaktion.|1,9% + €0,30 per transaction*|
-| **Payment Methods**  |AliPay (China), **Android Pay**, **Apple Pay**, Bitcoin, ACH | Paypal |**PayPal**, Venmo, **Android Pay**, **Apple Pay**, Bitcoin|
+| **Payment Methods**  |~~AliPay (China)~~, **Android Pay**, **Apple Pay**, ~~Bitcoin~~, ~~ACH~~ | Paypal |**PayPal**, Venmo, **Android Pay**, **Apple Pay**, ~~Bitcoin~~|
 | P**ayment Cards**  |**Visa, MasterCard, AMEX, and others**|**Visa, Mastercard, AMEX, and others**|**Visa, MasterCard, AMEX, and others**|
 | **Refund Policy**  | **Returns a transaction fee for issued refund** | Returns a partial transaction fee for issued refund| **Returns a transaction fee for issued refund**|
 | **PCI Compliant**  |**YES**|**YES**|**YES**|
