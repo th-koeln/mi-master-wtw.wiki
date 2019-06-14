@@ -1,4 +1,5 @@
-##  Intro
+# 1. E-Commerce
+## Intro
 E-Commerce wird als Electronic Commerce bezeichnet, was übersetzt nichts anderes als elektronischer Handel heisst. Der elektronische Handel findet im Internet `(www)` statt, wobei hier nicht zwischen dem klassischen oder mobilen Internet differenziert wird.\
 E-Commerce ist der elektronische Handel, der vom Rechner, Smartphone oder Tablet getätigt wird und darüber hinaus nicht nur den `Verkaufsprozess `als solches meint, sondern eben auch die Dinge, die dazu gehören – wie `Service`, `Zahlungsprozess`, etc.
 Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Customer)` und `B2B Business (Business-to-Business)`, da teilweise unterschiedliche Anforderungen an die unterschiedlichen Zielgruppen bestehen.
@@ -8,11 +9,11 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * Die Kosten für die Kundenbetreuung zu senken. (Einige Komponenten der digitalen Erfahrung - wie `Entdeckung`, `Bewertung `und `Unterstützung `- können kostengünstiger sein und bessere Ergebnisse liefern als herkömmliche Bereitstellungsmechanismen.)
 * Ein differenziertes `Customer Experience` zu schaffen, um `Marktanteile` zu gewinnen.
 
-### User Experience Hierarchy of Needs
+## User Experience Hierarchy of Needs
 ![1986880_orig](https://user-images.githubusercontent.com/15965492/56204854-ae518280-6048-11e9-9bce-5bf9e9ac005c.png)
 
 
-### User shopping behavior diagram
+## User shopping behavior diagram
 <img width="412" alt="3" src="https://user-images.githubusercontent.com/15965492/56204886-bdd0cb80-6048-11e9-82c5-e0768af49330.PNG">
 
 
@@ -27,116 +28,125 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * A Pleasant `User Experience` _after_ Purchasing Has Been Made
 * Clear, Beautiful `Images` with _Quick Loading_
 
-# Zahlungsdienstleistungen
-## Welches Payment Gateway sollten wir nutzen?
+# 2. Payment
+## 2.1 Die Auswahl der passenden Zahlungsmethoden
+* Eine robuste Auswahl von Zahlungsmethoden kann Unternehmen dabei helfen, ihre Reichweite zu vergrößern.
+* Sowohl bei der Steigerung der Konversionen in ihrem Heimatmarkt als auch bei einer internationalen Expansion kommt es für Online-Unternehmen darauf an, das Angebot verfügbarer Zahlungsmethoden direkt auf die Bedürfnisse der Kundinnen und Kunden im Zahlungsprozess anpassen zu können. 
+* Abhängig von der Art einer Zahlung können manche Zahlungsmethoden mehr oder weniger geeignet sein, diese abzuwickeln. 
+* Unternehmen sollten ihr Geschäftsmodell und operative Anforderungen in Betracht ziehen, um den Mehrwert einzelner Zahlungsarten für ihre spezifischen Anforderungen bewerten zu können.
 
-![stripe-vs-paypal](https://user-images.githubusercontent.com/15965492/57197413-57640c80-6f67-11e9-92a3-da56a9c50cc4.png)
+### 2.1.1 Beim Kunden anfangen
+* Wie schon angemerkt, hängt die Bedeutung einer Zahlungsmethode von der geographischen und demographischen Zielgruppe ab, die ein Unternehmen erreichen möchte.
+* Die Aufteilung verschiedener Zahlungsmethoden unterscheidet sich sehr nach Geographie. 
+* Während einige Zahlungsmethoden wie z.B. größere Kreditkartenmarken international verfügbar sind, sind andere auf nur einzelne Länder beschränkt oder sogar nur auf einen einzigen Teil der Bevölkerung dieses Landes. 
+* Daher ist es in einem ersten Schritt sehr wichtig für Unternehmen, Ihr Zielpublikum zu identifizieren, um zu entscheiden, welche Zahlungsmethoden fokussiert werden sollen. 
+* Die Verteilung von Zahlungsmethoden unterscheidet sich erheblich je nach Weltregion, aber auch innerhalb spezifischer Regionen.
+* In unserem Fall sind die Zielkunden in Deutschland.
 
-Sowohl Stripe (gegründet 2011) als auch PayPal (gegründet 1998) sind Payment Gateways und fungieren als Vermittler zwischen Händlern und den entsprechenden Kreditkartennetzwerken bzw. Finanzinstituten, um Zahlungen zu autorisieren und zu akzeptieren.
-** Ein Payment Gateway ist nicht die einzige Lösung für die Annahme von Online-Zahlungen, aber es ist eine der einfacheren Optionen
+<img width="513" alt="pay" src="https://user-images.githubusercontent.com/15965492/59517542-1cd58400-8ec4-11e9-8e21-3d29c2092c43.PNG">
+
+### 2.1.2 Die effektiven Kosten für die Unterstützung von Zahlungsmethoden verstehen
+Unternehmen sollten :
+* gesamtheitlich die Kosten aber auch Vorteile berücksichtigen, die das Hinzufügen von Zahlungsmethoden zu ihrem Bezahlvorgang mit sich bringt.
+* die Kosten der technischen Integration einer Zahlungsmethode kalkulieren. 
+* die laufenden Kosten für den Betrieb mehrerer Zahlungsmethoden in Betracht ziehen. 
+
+## 2.2 Klassifizierung von Zahlungsmethoden
+Die folgenden drei Fragen können Unternehmen helfen, die Kauferfahrung ihrer Kunden bei den einzelnen Zahlungsmethoden sowie deren Vor- und Nachteile besser zu verstehen.
+
+### 2.2.1 Wie wird die Zahlung abgeschlossen?
+Eine der Herausforderungen für Unternehmen, die Zahlungen online entgegen nehmen möchten, ist die Entwicklung eines eleganten Zahlungserlebnisses für ihre Kunden. Man unterscheidet hierbei zwischen drei verschiedenen Arten von Zahlungen, die den Ablauf des Bezahlvorgangs bestimmen.
+
+**A. VOM UNTERNEHMEN INITIIERT**
+* Der Kunde gibt hierbei seine Zahlungsdaten an das Unternehmen, welches Zahlungen dann selbstständig einleiten kann. 
+* Dies trifft zum Beispiel zu auf Zahlungen mit Kreditkarten, bei denen lediglich die Kreditkartendaten benötigt werden, oder auch auf Lastschriften. 
+* Hierbei gilt es zu beachten, dass es Unternehmen nicht möglich ist sicherzustellen, dass der Kunde die jeweilige Zahlung autorisiert hat oder die Daten vom tatsächlichen Karten- oder Kontoinhaber stammen. 
+* Daraus ergibt sich ein erhöhtes Risiko für betrügerische oder im nachhinein angefochtene Zahlungen beim Einsatz dieser Zahlungsmethoden.
+
+**B. VOM KUNDEN AUTORISIERT**
+* Der Kunde liefert hierbei nicht nur die eigentlichen Zahlungsdaten, sondern bestätigt außerdem, dass er der Besitzer dieser Daten ist. 
+* Dies gilt zum Beispiel für Zahlungsarten, die die Eingabe eines Einmal-Passwortes oder die Anmeldung auf einer externen App oder Webseite durch den Kunden erfordern. 
+* Diese Zahlungen erfordern zumeist komplexere Bezahlvorgänge, um die explizite Zustimmung des Kunden für jede einzelne Transaktion einzuholen.
+* Daraus ergibt sich allerdings auch eine zusätzliche Sicherheit, da das Risiko und die Haftung bei Zahlungsanfechtungen hiermit nicht mehr beim Unternehmen liegt.
+
+**C. VOM KUNDEN INITIIERT**
+* Der Kunde muss selbst alle nötigen Schritte einleiten, um Gelder an das vom Unternehmen definierte „Ziel” zu senden. 
+* Überweisungen sind hier ein klassisches Beispiel, wobei das „Ziel” hier schlicht ein Bankkonto ist. 
+* Bei diesen Zahlungsarten kann es zu zusätzlichen Verzögerungen bis zum Zahlungsempfang kommen, da man als Unternehmen auf die Initiierung durch den Kunden angewiesen ist. 
+* Ein großer Vorteil liegt wiederum darin, dass diese Zahlungen, nachdem sie vom Kunden eingeleitet wurden, praktisch unumkehrbar sind und es nicht mehr zu Rückbuchungen kommen kann.
+
+### 2.2.2 Wie werden Empfänger über den Zahlungseingang informiert?
+Ein wichtiger Teil der Online-Kauferfahrung ist die eigentliche Auftragsabwicklung. Dies geschieht üblicherweise, nachdem das Unternehmen eine Bestätigung erhalten hat, dass die Zahlung eingeleitet wurde und letztendlich ausgezahlt wird. Hier kann man zwischen zwei Fällen unterscheiden:
+
+**A. DIREKTE BESTÄTIGUNG**
+* Die erfolgreiche Ausführung der Zahlung wird unmittelbar nach dem Bezahlvorgang bestätigt. Dies ist zum Beispiel bei Kreditkarten der Fall: Das Unternehmen wird vom jeweiligen Kreditkartennetzwerk über die erfolgreiche Zahlung informiert und kann mit der Auftragsabwicklung beginnen. 
+* Das heißt nicht, dass die Gelder bereits beim Unternehmen eingegangen sind (dies kann mehrere Tage in Anspruch nehmen), sondern stellt eine Zusicherung des Kartenbetreibers dar, dass die Zahlung letztendlich ausgeführt wird.
+
+**B. ZEITVERSETZTE BESTÄTIGUNG**
+* Die Zahlungsbestätigung kann Stunden, Tage oder gar Wochen später eingehen. In diesen Fällen muss das Unternehmen entscheiden, ob es eine Bestellung „im guten Glauben” direkt beim Auftragseingang oder, da die Zahlung weiterhin fehlschlagen könnte, erst nach Erhalt der Zahlungsbestätigung ausführen möchte. 
+
+* Lastschriften, bei denen das Unternehmen die Gelder direkt vom Bankkonto des Kunden einzieht, sind hier ein gutes Beispiel, da es nach der Einleitung der Zahlung mehrere Tage in Anspruch nimmt, bis die Bank des Kunden die Zahlung bestätigt oder abweist. 
+
+* Auch Überweisungen, bei denen der Kunde die Zahlung an ein anderes Bankkonto anweist, sind zeitversetzt und können am Ende des gleichen oder auch am nächsten Tag eintreffen.
+
+* Unternehmen müssen also den Bezahlvorgang so aufsetzen, dass Kunden einmal über die erfolgreiche Bestellung und dann später auch über den Zahlungseingang informiert werden.
+
+### 2.2.3 Können die Zahlungsinformationen gespeichert und erneut benutzt werden?
+Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahlungen optimieren möchten, sollten berücksichtigen, ob die Zahlungsinformationen gespeichert und erneut benutzt werden können. Es gibt hier die zwei folgenden Möglichkeiten:
+**A. JA, DIE ZAHLUNGSINFORMATIONEN KÖNNEN MEHRMALS GENUTZT WERDEN**
+
+* Die Option, die Zahlungsinformationen des Kunden zu speichern, ermöglicht es Unternehmen die oben beschriebenen, vom Unternehmen initiierten, Zahlungsmethoden zu nutzen, ohne dass hierfür zusätzliche Schritte vom Kunden nötig sind. 
+* Kreditkartendaten (ohne 3D-Secure oder CVC-Code) können mehrmals genutzt werden, da der Kunde diese nicht bei jeder einzelnen Zahlung erneut übermitteln muss. 
+* Lastschriften, bei denen der Kunde einmalig Kontodaten und Mandat einreicht, können ebenfalls mehrfach genutzt werden.
+
+**B. NEIN, ZAHLUNGSINFORMATIONEN SIND NUR EINMALIG NUTZBAR**
+
+* In diesen Fällen muss der Kunde jede einzelne Zahlung selbst auslösen. Das beste Beispiel hierfür ist Bargeld: Das Unternehmen erhält jede einzelne Zahlung erst, wenn der Kunde das Geld in Person übergibt.
+* Überweisungen gehören hierzu, bei denen der Kunde seine Bank jeweils einzeln anweist, Geld an ein Empfängerkonto zu senden. Sowohl vom Kunden autorisierte, als auch die vom Kunden initiierten Zahlungsarten sind nur einmalig nutzbar: Der Kunde muss jede Zahlung einzeln anweisen indem er selbst die Überweisung erstellt, sich auf einer App autorisiert oder ein Einmal-Passwort eingibt.
+* Unternehmen können diese Zahlungsinformationen nicht erneut benutzen und sind darauf angewiesen, dass der Kunde zukünftige Zahlungen jeweils selber auslöst.
+
+## 2.3 Payment Gateways
+### 2.3.1 Was ist ein Zahlungs-Gateway?
+
+* Ein Zahlungs-Gateway ist ein Transaktionsdienst, der Kredit- und Debitkartenzahlungen für Unternehmen, Online-Händler und Dienstleister usw. autorisiert. 
+* Es stellt die Verbindung zwischen Ihrer Website oder Ihrem Zahlungsterminal und einem Erwerber her, um die Transaktion abzuschließen. 
+* Zahlungs-Gateways sind für den Zahlungsverkehr aller Art notwendig.
+* Zahlungs-Gateways schützen Kartendaten durch die Verschlüsselung sensibler Zahlungsinformationen, wie z.B. der Kartennummer, um sicherzustellen, dass die zwischen Kunde, Händler und Erwerber übermittelten Informationen sicher bleiben.
+
+### 2.3.2 Wie funktionieren Zahlungs-Gateways?
+* Ein Payment Gateway stellt eine sichere Verbindung zwischen einem Kunden, einer Online-Plattform und einem Bankkonto her. Ein Gateway hat die Möglichkeit, elektronische Zahlungen in Echtzeit zu autorisieren.
+* Wenn ein Kunde etwas online kaufen möchte, muss ein Payment Gateway einige Kernaufgaben erledigen, um diese Transaktion abzuschließen.
+
+![0_AfCVg8qqjJBVWp7I](https://user-images.githubusercontent.com/15965492/59518401-da14ab80-8ec5-11e9-97f3-d44e453bf07d.jpg)
 
 
-![main-qimg-6943acbe0d603f0b78429fa341943922](https://user-images.githubusercontent.com/15965492/58828105-f3576580-8644-11e9-9d27-fd2e9d38a5ad.png)
+* Ein Kunde erteilt eine Bestellung, indem er einfach auf die Schaltfläche Senden drückt, um zum Zahlungsportal zu gelangen, und gibt die Kartendaten in die dafür vorgesehenen Felder ein.
 
+* Der Web Browser des Kunden verschlüsselt das Detail, das zwischen dem Browser und dem Webserver gesendet werden soll. 
+* Dies geschieht über die SSL-Verschlüsselungstechnik (Secure Socket Layer). Die Transaktionsdaten werden dann vom Händler an sein Zahlungsportal weitergeleitet.
 
-**Paypal Mikro-Payment Gebühren** 🥇 
-* $1.00: 5% von 1$ = 5¢ und 5¢ + 5¢ = **10¢**
-* $5.00: 5% von 5$ = 25¢ und 25¢ +5¢ = **30¢**
+* Die Transaktionsinformationen werden dann vom Zahlungs-Gateway an den Zahlungs-Prozessor der übernehmenden Händlerbank weitergeleitet. 
+* Auch hier leitet der Prozessor die Transaktionsdetails an die Kartenzuordnung (wie Mastercard, Visa) weiter.  Die Autorisierungsanfrage wird von der kartenausgebenden Bank empfangen und mit einem Antwortcode an den Prozessor weitergeleitet.
+* Die Antwort wird vom Zahlungs-Gateway empfangen und sendet die Antwort an die Website, wo sie als dauerhafte Antwort eingeleitet wird, die dann an den Karteninhaber und den Händler weitergeleitet wird. 
+* Der gesamte Prozess dauert 2-3 Sekunden. 
 
-**Stripe Mikro-Payment Gebühren**
-* $1.00: 2.9% von $1 = 2.9¢ und 2.9¢ + 30¢ = **32.9¢**
-* $5.00: 2.9% von $5 = 14.5¢ und 14.5¢ +30¢ = **44.5¢**
+### 2.3.2 Vergleich der Online-Zahlungsmethoden
 
-- **Standardgebühren**
-* `PayPal`’s aktuelle Gebühr  beträgt 2.9% + 0.30 pro Transaktion.
-* `Stripe`’s Gebührenordnung sieht ebenfalls 2,9% + 0.30 vor.
+| x | STRIPE | PAYPAL | Braintree |
+| :---         |     :---:      |          ---: |         ---: |
+| Type   | git status     | git status    | git status    |
+| Fees   | git status     | git status    | git status    |
+| Payment Methods  | git diff       | git diff      | git diff      |
+| Payment Cards  | git diff       | git diff      | git diff      |
+| Refund Policy  | git diff       | git diff      | git diff      |
+| PCI Compliant  | git diff       | git diff      | git diff      |
+| Other features | git diff       | git diff      | git diff      |
+| Supported Platforms  | git diff       | git diff      | git diff      |
+| Big Players  | git diff       | git diff      | git diff      |
 
-* **PayPal** berechnet 4,4% für Transaktionen, bei denen die Gelder von **außerhalb der USA** stammen
+### 2.3.3 Welches Payment Gateway sollten wir nutzen?
 
-![paypal-gebuhren](https://user-images.githubusercontent.com/15965492/57197594-a317b580-6f69-11e9-8e85-0e5bcdca8d3b.png)
-
-* **Stripe** ist bei den Gebühren etwas entgegenkommender und erhebt zusätzlich zu seiner festen Gebühr von ,30 nur insgesamt 3,9%. 🥇 
-
-![stripe-gebuhren](https://user-images.githubusercontent.com/15965492/57197604-b4f95880-6f69-11e9-92d4-ed3c9cbc1b25.png)
-
-## Installation
-
-### Paypal : 
-
- ![vsf-payment-paypal](https://user-images.githubusercontent.com/15965492/56946766-5e37ed00-6b2b-11e9-88a7-1bf71bbf5c41.jpg)
-
-* PayPal Docs : https://developer.paypal.com/docs/
-* Vue JS Storefront PayPal Payment Extension :  https://github.com/develodesign/vsf-payment-paypal
-
---
-### Stripe : 
-* React JS : https://github.com/stripe/react-stripe-elements
-
-### First, install `react-stripe-elements`.
-
-Install with `yarn`:
-
-```
-yarn add react-stripe-elements
-```
-
-OR with `npm`:
-
-```
-npm install --save react-stripe-elements
-```
-
-OR using UMD build (exports a global `ReactStripeElements` object);
-
-```html
-<script src="https://unpkg.com/react-stripe-elements@latest/dist/react-stripe-elements.min.js"></script>
-```
-
-### Then, load Stripe.js in your application:
-
-```html
-<script src="https://js.stripe.com/v3/"></script>
-```
-
-[Preview-Checkout](https://checkout.stripe.com/pay/ppage_1EhZToFKnpzPB0MXrQ6AR0AW#fidkdWxOYHwnPyd1blpxYHZxWm9CPHY2XUhhVm9fQzxOYWgwYjA8f2lcYScpJ2hsYXYnP34nYnBsYSc%2FJ2AyMjYwM2Q0KDdjNj0oMWMzNShkMjxmKGA9NzNgZzIzZGRhMScpJ2hwbGEnPyc9ZmZkNTw2NyhkNzc8KDFhNDUoZzYxYSg2Mj03MTMyNzZjMmAnKSd2bGEnPycwNGMyZDE2YSg1ZDA2KDFnMTMoPTwxNyg8YzE3M2EwNTwxZjQneHgl)
-
-* Doc : https://stripe.com/docs/payments/checkout
-* Stripe MS : https://github.com/seanrobenalt/stripe-microservice
-**Microservice verwenden , um Stripe einfach in die App zu integrieren, ohne Stripe Checkout oder Elemente verwenden zu müssen.**
-
-### Adyen  : 
-* Vue JS : https://github.com/sdurighello/team5-adyen-vue
-* Doc : https://docs.adyen.com/developers
-
-## Sollte dieser Prozess ein Microservice sein?
-
-* Multiple Rates of Change
-* Independent Life Cycles
-* Independent Scalability
-* Isolated Failure
-* The Freedom to Choose the Right Tech
-
-## GraphQL - Braintree Payments \\
-https://graphql.braintreepayments.com/guides/
-```
-{"payments": [{
-        "id": "5c116dced8c10900155a4a1c",
-        "amount": "1.20",
-        "status": "approved",
-        "customer": {
-          "id": "5c116dced8c10900155a4a19",
-          "email": "name@email.com"
-        },
-        "card": {
-          "id": "5c116dced8c10900155a4a1b",
-          "brand": "visa",
-          "last4": "1111"
-        }
-      }
-    ]}
-```
-
-## Fragen
+# Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
 Wie und welche können wir Payment Gateway in die Website integrieren? \
 Was ist besser für eine E-Commerce-Website: Cloud Hosting oder Web-hosting?
