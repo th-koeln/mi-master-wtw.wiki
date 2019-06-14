@@ -147,6 +147,8 @@ Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahl
 | **Big Players**  | Bookin.com, Deliveroo | X | Uber, Skyscanner |
 
 ### 2.3.3 Welches Payment Gateway sollten wir nutzen?
+Folgt.
+
 
 # Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
