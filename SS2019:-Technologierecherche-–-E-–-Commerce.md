@@ -134,15 +134,17 @@ Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahl
 
 | x | STRIPE | PAYPAL | Braintree |
 | :---         |     :---:      |          ---: |         ---: |
-| Type   | git status     | git status    | git status    |
-| Fees   | git status     | git status    | git status    |
-| Payment Methods  | git diff       | git diff      | git diff      |
-| Payment Cards  | git diff       | git diff      | git diff      |
-| Refund Policy  | git diff       | git diff      | git diff      |
-| PCI Compliant  | git diff       | git diff      | git diff      |
-| Other features | git diff       | git diff      | git diff      |
-| Supported Platforms  | git diff       | git diff      | git diff      |
-| Big Players  | git diff       | git diff      | git diff      |
+| Type   | Payment platform (Merchant account, gateway, processor) | Payment platform (Merchant account, gateway, processor)|Payment platform (Merchant account, gateway, processor) |
+| Fees   | 1,4 % + 0,25 € für europäische Karten. 2,9 % + 0,25 € für außereuropäische Karten. |2,49% + 0,35 Euro pro Transaktion und noch weniger, wenn Sie mehr verkaufen.|1,9% + €0,30 per transaction*|
+| Payment Methods  |AliPay, Android Pay, Apple Pay, Bitcoin, ACH | Paypal |PayPal, Venmo, Android Pay, Apple Pay, Bitcoin|
+| Payment Cards  |Visa, MasterCard, AMEX, and others|Visa, Mastercard, AMEX, and others|Visa, MasterCard, AMEX, and others|
+| Refund Policy  | Returns a transaction fee for issued refund | Returns a partial transaction fee for issued refund| Returns a transaction fee for issued refund|
+| PCI Compliant  |YES|YES|YES|
+| Monthly fees | - | + | - |
+| Fraud protection | + | + | + |
+| Support for recurring billing | + | + | + |
+| Supported Platforms  | Ruby, Python, PHP, Java, Node.js, Go, Android, iOS | Ruby, Python, PHP, Node.js, Java, iOS, Android | Ruby, Python, PHP, Node.js, Java, Android, iOS|
+| Big Players  | X | X | X |
 
 ### 2.3.3 Welches Payment Gateway sollten wir nutzen?
 
