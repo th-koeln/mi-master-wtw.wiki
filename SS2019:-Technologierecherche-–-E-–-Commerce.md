@@ -92,7 +92,7 @@ Ein wichtiger Teil der Online-Kauferfahrung ist die eigentliche Auftragsabwicklu
 * Unternehmen müssen also den Bezahlvorgang so aufsetzen, dass Kunden einmal über die erfolgreiche Bestellung und dann später auch über den Zahlungseingang informiert werden.
 
 ### 2.2.3 Können die Zahlungsinformationen gespeichert und erneut benutzt werden?
-Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahlungen optimieren möchten, sollten berücksichtigen, ob die Zahlungsinformationen gespeichert und erneut benutzt werden können. Es gibt hier die zwei folgenden Möglichkeiten:
+Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahlungen optimieren möchten, sollten berücksichtigen, ob die Zahlungsinformationen gespeichert und erneut benutzt werden können. Es gibt hier die zwei folgenden Möglichkeiten:  
 **A. JA, DIE ZAHLUNGSINFORMATIONEN KÖNNEN MEHRMALS GENUTZT WERDEN**
 
 * Die Option, die Zahlungsinformationen des Kunden zu speichern, ermöglicht es Unternehmen die oben beschriebenen, vom Unternehmen initiierten, Zahlungsmethoden zu nutzen, ohne dass hierfür zusätzliche Schritte vom Kunden nötig sind. 
