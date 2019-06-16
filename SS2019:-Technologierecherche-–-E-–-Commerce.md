@@ -156,6 +156,14 @@ Stripe X Braintree?
 | **Works With** | **Over 300 existing apps** | Over 40 existing apps |
 | **Documentation** | **Comprehensive** | Standard |
 
+### Sollte Payment einen eigenen Microservice sein?
+* Die gesamte Payment Gateway Logik an einem Ort halten.
+* Ermöglicht den Wechsel der Zahlungsmethode zu jeder Zeit und unabhängig von den anderen Funktionen der Website.
+* Nach jeder Bestellung(order), funktioniert der Zahlungsprozess.
+* Wir haben zwei Arten von Zahlungen, entweder online oder bar.
+* Um den Zahlungsprozess sicher zu halten.
+
+
 # Fragen
 Welche Elemente der Kaufreise werden digital ermöglicht? \
 Wie und welche können wir Payment Gateway in die Website integrieren? \
