@@ -156,7 +156,7 @@ Stripe X Braintree?
 | **Works With** | **Over 300 existing apps** | Over 40 existing apps |
 | **Documentation** | **Comprehensive** | Standard |
 
-### Sollte Payment einen eigenen Microservice sein?
+### Die Gründe, warum der Zahlungsprozess ein eigener Microserv sein sollte.
 * Die gesamte Payment Gateway Logik an einem Ort halten.
 * Ermöglicht den Wechsel der Zahlungsmethode zu jeder Zeit und unabhängig von den anderen Funktionen der Website.
 * Nach jeder Bestellung(order), funktioniert der Zahlungsprozess.
