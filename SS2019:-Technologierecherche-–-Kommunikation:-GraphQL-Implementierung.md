@@ -692,3 +692,8 @@ Möchte ein Client die Verbindung abbrechen, so schickt dieser die Nachricht ```
 Allgemein wird hier jedoch ein Modul wie [apollo client](https://github.com/apollographql/apollo-client) genutzt, welches die Zugriffe abstrahiert / vereinfacht und weitere unterstützende Funktionen bietet, wie beispielsweise einen integrierten Cache.
 
 # Microservices mit GraphQL
+Hier werden unterschiedliche Herangehensweisen der Erstellung von Microservices und einem API-Gateway mit GraphQL erläutert. Zunächst wird auf die "altmodische" Art des manuellen Schema-Stitchings in einem API-Gateway eingegangen und anschließend die Herangehensweise mit Apollo-Federation erläutert, welche am 30.05.2019 in seiner ersten Form veröffentlicht wurde. Da Federation noch nicht vollständig Implementiert ist (noch nicht alle Anforderungen umgesetzt), ist diese Technologie noch nicht produktiv einsetzbar, wird hier jedoch aufgrund der sehr innovativen und hilfreichen Grundidee erläutert.
+
+## Manuelles Schema-Stitching
+
+## Apollo Federation
