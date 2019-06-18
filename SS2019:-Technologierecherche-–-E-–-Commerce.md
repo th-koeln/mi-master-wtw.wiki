@@ -144,7 +144,7 @@ Unternehmen, die Abonnements anbieten oder den Bezahlvorgang für mehrfache Zahl
 | **Fraud protection** | **+** | **+** | **+** |
 | **Support for recurring billing** | **+** | **+** | **+** |
 | **Supported Platforms**  | Ruby, Python, PHP, Java, Node.js, Go, Android, iOS | Ruby, Python, PHP, Node.js, Java, iOS, Android | Ruby, Python, PHP, Node.js, Java, Android, iOS|
-| **Big Players**  | Bookin.com, Deliveroo | X | Uber, Skyscanner |
+| **Big Players**  | Bookin.com, Deliveroo | E-bay | Uber, Skyscanner |
 
 ### 2.3.3 Welches Payment Gateway sollten wir nutzen?
 Stripe X Braintree? 
