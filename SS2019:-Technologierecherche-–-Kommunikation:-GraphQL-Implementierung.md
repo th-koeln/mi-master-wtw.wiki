@@ -692,8 +692,249 @@ Möchte ein Client die Verbindung abbrechen, so schickt dieser die Nachricht ```
 Allgemein wird hier jedoch ein Modul wie [apollo client](https://github.com/apollographql/apollo-client) genutzt, welches die Zugriffe abstrahiert / vereinfacht und weitere unterstützende Funktionen bietet, wie beispielsweise einen integrierten Cache.
 
 # Microservices mit GraphQL
-Hier werden unterschiedliche Herangehensweisen der Erstellung von Microservices und einem API-Gateway mit GraphQL erläutert. Zunächst wird auf die "altmodische" Art des manuellen Schema-Stitchings in einem API-Gateway eingegangen und anschließend die Herangehensweise mit Apollo-Federation erläutert, welche am 30.05.2019 in seiner ersten Form veröffentlicht wurde. Da Federation noch nicht vollständig Implementiert ist (noch nicht alle Anforderungen umgesetzt), ist diese Technologie noch nicht produktiv einsetzbar, wird hier jedoch aufgrund der sehr innovativen und hilfreichen Grundidee erläutert.
+Hier werden unterschiedliche Herangehensweisen der Erstellung von Microservices und einem API-Gateway mit GraphQL erläutert. Zunächst wird auf die "altmodische" Art des manuellen Schema-Stitchings in einem API-Gateway eingegangen und anschließend die Herangehensweise mit Apollo-Federation erläutert, welche am 30.05.2019 in seiner ersten Form veröffentlicht wurde. Da Federation noch nicht vollständig Implementiert ist (noch nicht alle Anforderungen umgesetzt), ist diese Technologie noch nicht produktiv einsetzbar, wird hier jedoch aufgrund der sehr innovativen und hilfreichen Grundidee erläutert. Zur Erläuterung wird jeweils das selbe Beispiel umgesetzt, welches wie folgt aussieht:
+
+* Es werden zwei Mikroservices und ein Gateway erstellt.
+* Der erste Mikroservices verwaltet Nutzer und der zweite Mikroservice Produkte.
+* Das vollständige Typensystem des Gateways soll zum Schluss folgende Typen beinhalten:
+```javascript
+type Query {
+  getUsers: [User!]
+  getUser(name: String!): User
+  getProductsOfProducer(producerId: ID!): [Product!]
+  getProductsBoughtBy(userId: ID!): [Product!]
+  getProduct(productId: ID!): Product
+}
+
+type Mutation {
+  createUser(userInput: UserCreateInput!): User!
+  createProduct(producerId: ID!, productInput: ProductCreateInput!): Product!
+}
+
+type Subscription {
+  userAdded: User!
+  productAdded(producerId: ID!): Product!
+}
+
+interface User {
+  id: ID!
+  username: String!
+  email: String!
+  type: UserType!
+}
+
+type Consumer implements User {
+  id: ID!
+  username: String!
+  email: String!
+  type: UserType!
+  purchases: [Product!]
+}
+
+type Producer implements User {
+  id: ID!
+  username: String!
+  email: String!
+  type: UserType!
+  products: [Product!]
+}
+
+input UserCreateInput {
+  username: String!
+  email: String!
+  type: UserType!
+}
+
+enum UserType {
+  PRODUCER
+  CONSUMER
+}
+
+type Product {
+  id: ID!
+  name: String!
+  unit: Unit!
+  price_per_unit: Float!
+  description: String
+}
+
+input ProductCreateInput {
+  name: String!
+  unit: Unit!
+  price_per_unit: Float!
+  description: String
+}
+
+input ProductQueryInput {
+  name: String
+  productId: ID
+  producerId: ID
+}
+
+enum Unit {
+  QUANTITY
+  LITER
+  KILOGRAM
+}
+```
 
 ## Manuelles Schema-Stitching
+### Aufbau der Services
+In jedem Service werden lediglich die Typen definiert, welche im direkten Zusammenhang mit der Thematik des Services stehen. Im User-Service werden dementsprechend alle User spezifischen Typen definiert, jedoch noch keine Produkte referenziert (da dieser Service nicht für Produkte zuständig ist). Das Typensystem dieses Services sieht somit wie folgt aus:
+
+```javascript
+type Query {
+  getUsers: [User!]
+  getUser(name: String!): User
+}
+
+type Mutation {
+  createUser(userInput: UserCreateInput!): User!
+}
+
+type Subscription {
+  userAdded: User!
+}
+
+interface User {
+  id: ID!
+  username: String!
+  email: String!
+  type: UserType!
+}
+
+type Consumer implements User {
+  id: ID!
+  username: String!
+  email: String!
+  type: UserType!
+}
+
+type Producer implements User {
+  id: ID!
+  username: String!
+  email: String!
+  type: UserType!
+}
+
+input UserCreateInput {
+  username: String!
+  email: String!
+  type: UserType!
+}
+
+enum UserType {
+  PRODUCER
+  CONSUMER
+}
+```
+
+Auch wenn ein Produzent natürlich Produkte anbieten wird, so werden diese im Produkt-Service definiert und der Zusammenhang zwischen Usern und Produkten erst im Gateway ergänzt. Das Typensystem des Produkt-Services ist nun wie folgt aufgebaut:
+
+```javascript
+type Query {
+  getProductsOfProducer(producerId: ID!): [Product!]
+  getProductsBoughtBy(userId: ID!): [Product!]
+  getProduct(productId: ID!): Product
+}
+
+type Mutation {
+  createProduct(producerId: ID!, productInput: ProductCreateInput!): Product!
+}
+
+type Subscription {
+  productAdded(producerId: ID!): Product!
+}
+
+type Product {
+  id: ID!
+  name: String!
+  unit: Unit!
+  price_per_unit: Float!
+  description: String
+}
+
+input ProductCreateInput {
+  name: String!
+  unit: Unit!
+  price_per_unit: Float!
+  description: String
+}
+
+input ProductQueryInput {
+  name: String
+  productId: ID
+  producerId: ID
+}
+
+enum Unit {
+  QUANTITY
+  LITER
+  KILOGRAM
+}
+```
+
+Die Implementierung der Resolver, sowie das Starten der Services wird in diesem Abschnitt nicht besprochen, da es sich von der herkömmlichen Herangehensweise nicht unterscheidet. Der Quellcode des hier genannten Beispiels findet sich jedoch [hier Link einfügen](), sodass diese Aspekte stets einsehbar sind.
+
+Beim manuellen Schema-Stitching ist das wichtigste darauf zu achten, dass in den Services keine Typ-Dopplungen auftreten (Typen, welche in unterschiedlichen Services definiert werden), da dann bei dem späteren Stitching ein Fehler geworfen wird. Dennoch kann es teilweise von Vorteil sein, Referenzen zu Objekten von anderen Services zu speichern, da jeder Service auch gesondert vom Gateway verwendet werden könnte. In diesem Beispiel könnte beispielsweise eine Referenz vom Producer auf dessen Produkte hilfreich sein. In diesem Falle kann dem Producer ein Attribut "productIds: [ID!]" hinzugefügt werden, welches lediglich die IDs der Produkte beinhaltet und nicht Objekte vom Typ Produkt selbst.
+
+### Gateway: Remote-Schemas
+Die erste Aufgabe des Gateways ist die Sammlung und Verschmelzung aller Service-Schemas. Weiterhin muss es sicherstellen, dass ein Aufruf an den jeweiligen Service weitergeleitet wird (welche dann als Remote-Schema bezeichnet werden). Hierzu können die Funktion "introspectSchema", "makeRemoteExecutableSchema" sowie "mergeSchemas" des [graphql-tools](https://github.com/apollographql/graphql-tools)-Moduls von Apollo genutzt werden. Weiterhin wird ein fetch-Modul (hier [node-fetch](https://www.npmjs.com/package/node-fetch)) und ein Link-Modul für die Weiterleitungen der Anfragen benötigt (Apollo bieten auch hierfür eigene Implementierungen mit [apollo-link](https://github.com/apollographql/apollo-link)).
+
+Zunächst müssen HttpLinks angelegt werden, welche als Verknüpfung zu den Endpunkten der Services dienen. Diese benötigten die URI des Endpunktes und einen Fetcher.
+
+```javascript
+const { HttpLink } = require('apollo-link-http')
+const fetch = require('node-fetch')
+
+function createHttpLink(urlToEndpoint) {
+  return new HttpLink({ uri: urlToEndpoint, fetch })
+}
+
+const endpoints = [
+  'http://localhost:3001/graphql', // user service
+  'http://localhost:3002/graphql', // product service
+]
+```
+
+Anschließend können mithilfe dieser Links zunächst die Schemas der Services angefragt (introspectSchema) und anschließend ein Remote-Schema erstellt werden (makeRemoteExecutableSchema), welche nun einen Aufruf direkt an den jeweiligen Service weiterleiten.
+
+```javascript
+const {
+  makeRemoteExecutableSchema,
+  introspectSchema,
+  mergeSchemas,
+} = require('graphql-tools')
+
+(async () => {
+
+  const remoteSchemas = await Promise.all(endpoints.map(async (url) => {
+    const link = createHttpLink(url)
+
+    return makeRemoteExecutableSchema({
+      link,
+      schema: await introspectSchema(link),
+    })
+  }))
+
+})()
+```
+
+```javascript
+const {
+  makeRemoteExecutableSchema,
+  introspectSchema,
+  mergeSchemas,
+} = require('graphql-tools')
+
+(async () => {
+
+  const remoteSchemas = ... // siehe oben
+
+  
+
+})()
+```
+ 
 
 ## Apollo Federation
