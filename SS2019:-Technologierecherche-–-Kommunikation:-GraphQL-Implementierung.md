@@ -876,7 +876,7 @@ enum Unit {
 
 Die Implementierung der Resolver, sowie das Starten der Services wird in diesem Abschnitt nicht besprochen, da es sich von der herkömmlichen Herangehensweise nicht unterscheidet. Der Quellcode des hier genannten Beispiels findet sich jedoch [hier Link einfügen](), sodass diese Aspekte stets einsehbar sind.
 
-Beim manuellen Schema-Stitching ist das wichtigste darauf zu achten, dass in den Services keine Typ-Dopplungen auftreten (Typen, welche in unterschiedlichen Services definiert werden), da dann bei dem späteren Stitching ein Fehler geworfen wird. Dennoch kann es teilweise von Vorteil sein, Referenzen zu Objekten von anderen Services zu speichern, da jeder Service auch gesondert vom Gateway verwendet werden könnte. In diesem Beispiel könnte beispielsweise eine Referenz vom Producer auf dessen Produkte hilfreich sein. In diesem Falle kann dem Producer ein Attribut "productIds: [ID!]" hinzugefügt werden, welches lediglich die IDs der Produkte beinhaltet und nicht Objekte vom Typ Produkt selbst.
+Beim manuellen Schema-Stitching ist das wichtigste darauf zu achten, dass in den Services keine Typ-Dopplungen auftreten (Typen, welche in unterschiedlichen Services definiert werden), da dann bei dem späteren Stitching ein Fehler geworfen wird. Dennoch kann es teilweise von Vorteil sein, Referenzen zu Objekten von anderen Services zu speichern, da jeder Service auch gesondert vom Gateway verwendet werden könnte. In diesem Beispiel könnte beispielsweise eine Referenz vom Producer auf dessen Produkte hilfreich sein. In diesem Falle kann dem Producer ein Attribut "productIds: [ID!]" hinzugefügt werden, welches lediglich die IDs der Produkte beinhaltet und nicht Objekte vom Typ Produkt selbst. Optional können diese zudem noch mit dem @deprecated-Directive oder einem eigen definierten Directive versehen werden, um anzuzeigen, dass im Gateway eine bessere Alternative geboten wird.
 
 ### Gateway: Remote-Schemas
 Die erste Aufgabe des Gateways ist die Sammlung und Verschmelzung aller Service-Schemas. Weiterhin muss es sicherstellen, dass ein Aufruf an den jeweiligen Service weitergeleitet wird (welche dann als Remote-Schema bezeichnet werden). Hierzu können die Funktion "introspectSchema", "makeRemoteExecutableSchema" sowie "mergeSchemas" des [graphql-tools](https://github.com/apollographql/graphql-tools)-Moduls von Apollo genutzt werden. Weiterhin wird ein fetch-Modul (hier [node-fetch](https://www.npmjs.com/package/node-fetch)) und ein Link-Modul für die Weiterleitungen der Anfragen benötigt (Apollo bieten auch hierfür eigene Implementierungen mit [apollo-link](https://github.com/apollographql/apollo-link)).
@@ -964,5 +964,88 @@ extend type Producer {
 }
 ```
 
-Hier wurden nun dem Consumer ein Array von Produkten die er bereits gekauft hat und dem Producer ein Array von Produkten die er anbietet hinzugefügt. Diese neuen Attribute benötigen jetzt jedoch wiederum Resolver, da das Gateway noch nicht weiß, wie es an die benötigten Daten gelangen kann. In diesen Resolvern wird nun auf den Produkt-Service zugegriffen um die jeweiligen Produkte zu erhalten. Im Falle des Consumer-Feldes "purchases" wird die getProductsBoughtBy(userId: ID!)-Query verwendet und im Falle des Producer-Feldes "products" die getProductsOfProducer(producerId: ID!)-Query. Beide Queries sind bereits in unserem Remote-Schema für den Produkt-Service enthalten, sodass wir diese Aufrufe einfach an dieses Schema delegieren können.
+Hier wurden nun dem Consumer ein Array von Produkten die er bereits gekauft hat und dem Producer ein Array von Produkten die er anbietet hinzugefügt. Diese neuen Attribute benötigen jetzt jedoch wiederum Resolver, da das Gateway noch nicht weiß, wie es an die benötigten Daten gelangen kann. In diesen Resolvern wird nun auf den Produkt-Service zugegriffen um die jeweiligen Produkte zu erhalten. Im Falle des Consumer-Feldes "purchases" wird die getProductsBoughtBy(userId: ID!)-Query verwendet und im Falle des Producer-Feldes "products" die getProductsOfProducer(producerId: ID!)-Query. Beide Queries sind bereits in unserem Remote-Schema für den Produkt-Service enthalten, sodass wir diese Aufrufe einfach an dieses Schema delegieren können (über das infor-Objekt -> info.mergeInfo.delegateToSchema()). Hier muss das Remote-Schema, sowie die auszuführende Query angegeben werden.
+
+```javascript
+// app.js
+const server = new GraphQLServer({
+    schema: fullSchema,
+    context: () => ({
+      remoteSchemas: {
+        userSchema: remoteSchemas[0],
+        productSchema: remoteSchemas[1],
+      },
+    }),
+  })
+
+// Resolver
+module.exports = {
+  Producer: {
+    products: {
+      fragment: '... on Producer { id }',
+      resolve(producer, _args, context, info) {
+        const { remoteSchemas } = context
+
+        return info.mergeInfo.delegateToSchema({
+          schema: remoteSchemas.productSchema,
+          operation: 'query',
+          fieldName: 'getProducts',
+          args: {
+            producerId: producer.id,
+          },
+          context,
+          info,
+        })
+      },
+    },
+  },
+  Consumer: {
+    purchases: {
+      fragment: '... on Consumer { id }',
+      resolve(consumer, _args, context, info) {
+        const { remoteSchemas } = context
+
+        return info.mergeInfo.delegateToSchema({
+          schema: remoteSchemas.productSchema,
+          operation: 'query',
+          fieldName: 'getProductsBoughtBy',
+          args: {
+            userId: consumer.id,
+          },
+          context,
+          info,
+        })
+      },
+    },
+  },
+}
+```
+
+Damit die Resolver Zugriff auf die Remote-Schemas haben, wurden diese beim Serverstart an das context-Objekt gebunden. Weiterhin benötigen diese Queries immer spezielle Attribute von dem jeweiligen User, um die passenden Produkte herauszufinden. Damit diese zuvor stets vom User-Service angefragt werden, selbst wenn ein Client diese nicht selbst angefragt hat, kann ein Fragment definiert werden. In diesem Fragment wird die Attribute angegeben, welche für die Ausführung dieses Resolvers benötigt werden (hier jeweils das id-Feld vom Consumer bzw. Producer).
+
+Nun müssen bei der Verschmelzung der Schemas zusätzlich die erweiterten Typen und Resolver angegeben werden.
+```javascript
+// app.js
+(async () => {
+  ...
+
+  const remoteSchemas = // create Remote Schemas
+  const extendedSchema = // get new (extend) Schema
+  const extendedResolver = // get new Resolvers
+
+  const fullSchema = mergeSchemas({
+    schemas: [
+      ...remoteSchemas,
+      extendedSchema,
+    ],
+    resolvers: extendedResolver,
+  })
+
+  ...
+})()
+```
+
+Nun wurden die bestehenden Typen in der Gateway-Schnittstelle mit den neuen Attributen erweitert. (Das Gateway ist nichts Anderes als ein normaler GraphQL-Server, also könnten hier auch neue Typen erstellt werden, falls nötig)
+
+### Gateway: Subscriptions
 ## Apollo Federation
