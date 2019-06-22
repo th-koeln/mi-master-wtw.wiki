@@ -903,7 +903,6 @@ Anschließend können mithilfe dieser Links zunächst die Schemas der Services a
 const {
   makeRemoteExecutableSchema,
   introspectSchema,
-  mergeSchemas,
 } = require('graphql-tools')
 
 (async () => {
@@ -920,21 +919,50 @@ const {
 })()
 ```
 
+Abschließend müssen nun lediglich die Remote-Schemas zu einem einzigen Schema vereint werden (mergeSchemas). Anschließend kann das Gateway gestartet und genutzt werden.
+
 ```javascript
-const {
-  makeRemoteExecutableSchema,
-  introspectSchema,
-  mergeSchemas,
-} = require('graphql-tools')
+const { GraphQLServer } = require('graphql-yoga')
+
+const { mergeSchemas } = require('graphql-tools')
 
 (async () => {
 
   const remoteSchemas = ... // siehe oben
 
-  
+  const fullSchema = mergeSchemas({
+    schemas: remoteSchemas,
+  })
+
+  const server = new GraphQLServer({
+    schema: fullSchema,
+  })
+
+  const options = {
+    port: 3000,
+  }
+
+  server.start(options, () => console.log('Server is running on http://localhost:3000'))
 
 })()
 ```
- 
 
+Auf diese Weise werden nun die Schnittstellen der Services vollständig über das Gateway angeboten.
+
+### Gateway: Extensions
+Im Gateway können die Typen der unterschiedlichen Services nun auch mit dem "extend"-Schlagwort erweitert werden. Auf diese Weise sind nun die benötigten Verbindungen zwischen Typen unterschiedlicher Services einzubinden. Hierzu muss nun zuerst eine weitere Typ-Definition im Gateway erstellt werden.
+
+```javascript
+// extendTypes.graphql
+
+extend type Consumer {
+    purchases: [Product!]
+}
+
+extend type Producer {
+    products: [Product!]
+}
+```
+
+Hier wurden nun dem Consumer ein Array von Produkten die er bereits gekauft hat und dem Producer ein Array von Produkten die er anbietet hinzugefügt. Diese neuen Attribute benötigen jetzt jedoch wiederum Resolver, da das Gateway noch nicht weiß, wie es an die benötigten Daten gelangen kann. In diesen Resolvern wird nun auf den Produkt-Service zugegriffen um die jeweiligen Produkte zu erhalten. Im Falle des Consumer-Feldes "purchases" wird die getProductsBoughtBy(userId: ID!)-Query verwendet und im Falle des Producer-Feldes "products" die getProductsOfProducer(producerId: ID!)-Query. Beide Queries sind bereits in unserem Remote-Schema für den Produkt-Service enthalten, sodass wir diese Aufrufe einfach an dieses Schema delegieren können.
 ## Apollo Federation
