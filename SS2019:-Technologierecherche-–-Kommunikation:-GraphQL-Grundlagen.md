@@ -164,6 +164,8 @@ Spezielle HTTP basierten Features und Authentifikation trotzdem auf REST-Endpoin
 # Frameworks
 Ausführliche Auflistung verschiedener Frameworks und Bibliotheken [hier](https://github.com/chentsulin/awesome-graphql#spec)
 
+Für aktuelle Informationen bezüglich GraphQL-Apollo lohnt sich stets ein Blick auf [diese Seite](https://spectrum.chat/apollo?tab=posts)
+
 # Microservices
 ## Schema-Stitching mit graphql-tools:
 Für Mikroservices kann das Prinzip des Schema-Stitchings hilfreich sein (mithilfe von [graphql-tools](https://www.apollographql.com/docs/apollo-server/api/graphql-tools/)). Hierbei greift ein Gateway beim Startup auf die Schnittstellen aller zugehörigen Services zu und vereint diese (genauere Beschreibung siehe [hier](https://itnext.io/graphql-in-a-microservices-architecture-d17922b886eb) oder [hier](https://medium.com/@brammus/how-to-setup-simple-typescript-graphql-microservices-using-an-api-gateway-5587f3de0232)). Das Gateway ist weiterhin zuständig für die Erweiterung / Überarbeitung dieser Schemata. Innerhalb der einzelnen Services werden lediglich interne Typen verwendet und auf keine Typen anderer Services verwiesen (maximal durch Ids). Das Gateway übernimmt nun die Ergänzung / Komposition dieser Typen.
