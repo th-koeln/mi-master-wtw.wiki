@@ -1094,7 +1094,7 @@ function createLink(url) {
 
 Dieser Link kann nun an das jeweilige Remote-Schema übergeben und anschließend auch dessen Subscriptions genutzt werden.
 
-### Gateway: Transformations
+### Gateway: Transforms
 Extensions ermöglichen die Erweiterung von Typen eines Schemas, mit [Transformationen](https://www.apollographql.com/docs/graphql-tools/schema-transforms/) kann ein Schema jedoch auch vollständig verändert werden. Hierfür werden die Schemata direkt angepasst und nicht erst durch die Verschmelzung mit einem weiteren Schema ergänzt. Vom [graphql-tools](https://www.apollographql.com/docs/graphql-tools/)-Modul werden bereits einige vorgefertigte Transformationen angeboten, welche z.B. das Umbenennen und Entfernen von Typen beinhalten (siehe [hier](https://www.apollographql.com/docs/graphql-tools/schema-transforms/)). Es können jedoch auch eigene Transformationen definiert werden.
 
 ## Apollo Federation
