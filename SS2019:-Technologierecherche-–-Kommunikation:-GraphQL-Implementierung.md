@@ -1048,4 +1048,49 @@ Nun müssen bei der Verschmelzung der Schemas zusätzlich die erweiterten Typen 
 Nun wurden die bestehenden Typen in der Gateway-Schnittstelle mit den neuen Attributen erweitert. (Das Gateway ist nichts Anderes als ein normaler GraphQL-Server, also könnten hier auch neue Typen erstellt werden, falls nötig)
 
 ### Gateway: Subscriptions
+Die bestehende Lösung funktioniert für jegliche Art von Queries und Mutations, also für alle einfachen HTTP-Requests, jedoch nicht für Subscriptions, welche auf WebSockets basieren. Damit diese funktionieren, muss neben dem HttpLink zudem ein [WebSocketLink](https://www.apollographql.com/docs/link/links/ws/) verwendet werden. Dieser benötigt einen WebSocket-Client, welcher hier mithilfe von [subscriptions-transport-ws](https://github.com/apollographql/subscriptions-transport-ws) von Apollo erstellt wird.
+
+```javascript
+const WebSocket = require('ws')
+const { SubscriptionClient } = require('subscriptions-transport-ws')
+const { WebSocketLink } = require('apollo-link-ws')
+
+function createWsLink(urlToWsEndpoint) {
+  const wsClient = new SubscriptionClient(
+    urlToWsEndpoint,
+    {
+      reconnect: true,
+    },
+    WebSocket,
+  )
+
+  return new WebSocketLink(wsClient)
+}
+```
+
+Da ein Remote-Schema lediglich einen Link entgegen nimmt, wird folglich ein dritter (Retry-) Link erstellt, welcher den HttpLink und den WebSocketLink nutzt und je nach Anfrage entscheidet, welcher zu nutzen ist (ist die Operation eines Query-Objektes 'subscription' der WebSocketLink, ansonsten der HttpLink).
+
+```javascript
+const { RetryLink } = require('apollo-link-retry')
+const { getMainDefinition } = require('apollo-utilities')
+
+function createLink(url) {
+  const httpLink = createHttpLink(url)
+  const wsLink = createWsLink(url)
+
+  const link = new RetryLink()
+    .split(
+      ({ query }) => {
+        const { kind, operation } = getMainDefinition(query)
+        return kind === 'OperationDefinition' && operation === 'subscription'
+      },
+      wsLink,
+      httpLink,
+    )
+
+  return link
+}
+```
+
+Dieser Link kann nun an das jeweilige Remote-Schema übergeben und anschließend auch dessen Subscriptions genutzt werden.
 ## Apollo Federation
