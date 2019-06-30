@@ -1305,7 +1305,7 @@ Product: {
 Wichtig ist nun, dass in dem Resolver neben dem Key-Feld (hier id) auch der username des Produzenten zurückgegeben wird. Wird nun ein Produkt angefragt und von dessen Produzenten lediglich der username, so wird keine weitere Anfrage an den User-Service benötigt.
 
 ### Service: Server starten
-Beim starten eines Services, welcher mit Apollo-Federation erstellt wurde, muss das Schema mithilfe der [buildFederatedSchema-Funktion](https://www.apollographql.com/docs/apollo-server/api/apollo-federation/#buildfederatedschema) des [Federation Moduls](https://www.npmjs.com/package/@apollo/federation) erstellt werden, da diese die zuvor genannten Directives integriert. 
+Beim starten eines Services, welcher mit Apollo-Federation erstellt wurde, muss das Schema mithilfe der [buildFederatedSchema-Funktion](https://www.apollographql.com/docs/apollo-server/api/apollo-federation/#buildfederatedschema) des Moduls [@apollo/federation](https://www.npmjs.com/package/@apollo/federation) erstellt werden, da diese die zuvor genannten Directives integriert. 
 
 ```javascript
 const { ApolloServer } = require('apollo-server')
@@ -1323,3 +1323,52 @@ server
     console.log(`Server is running on ${url}`)
   })
 ```
+
+Mithilfe dieser Funktion können auch mehrere Schema-Module zu einem Schema zusammengefügt werden, welches dem Federation-Prinzip folgt.
+
+### Gateway
+Das Gateway übernimmt nun lediglich die Rolle diese Federation-Services zu einer Schnittstelle zusammen zu fassen. Weitere Vernetzungen müssen entgegengesetzt zum Schema-Stitching Ansatz im Gateway nicht mehr vollzogen werden. Hierfür bietet das Modul [@apollo/gateway](https://www.npmjs.com/package/@apollo/gateway) mit ApolloGateway die Möglichkeit, solch ein Gateway anhand von verschiedenen Service-Links aufzubauen.
+
+```javascript
+const { ApolloGateway } = require('@apollo/gateway')
+
+const gateway = new ApolloGateway({
+  serviceList: [
+    { name: 'users', url: 'http://localhost:3001' },
+    { name: 'products', url: 'http://localhost:3002' },
+  ],
+})
+```
+
+Zu jedem Service wird eine Url und ein Name angegeben, wobei Letzterer vorwiegend für debug-Zwecke vorhanden ist. Anpassungsmöglichkeiten beim Erstellen eines Gateways können [hier](https://www.apollographql.com/docs/apollo-server/api/apollo-gateway/) eingesehen werden.
+
+Nachdem das Gateway erstellt wurde kann es einem mithilfe der load-Methode die Typdefinitionen und Executors (Resolvers) erstellen, welche anschließend zum starten eines GraphQL-Servers genutzt werden können.
+
+```javascript
+// Vollständiger Gateway-Code
+
+const { ApolloServer } = require('apollo-server')
+const { ApolloGateway } = require('@apollo/gateway')
+
+const gateway = new ApolloGateway({
+  serviceList: [
+    { name: 'users', url: 'http://localhost:3001' },
+    { name: 'products', url: 'http://localhost:3002' },
+  ],
+});
+
+(async () => {
+  const { schema, executor } = await gateway.load()
+
+  const server = new ApolloServer({
+    schema,
+    executor
+  })
+
+  server.listen().then(({ url }) => {
+    console.log(`🚀 Server ready at ${url}`)
+  })
+})()
+```
+
+Nun ist das Gateway vollständig einsatzbereit.
