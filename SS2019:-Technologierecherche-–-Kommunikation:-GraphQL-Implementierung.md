@@ -1130,6 +1130,129 @@ const fullSchema = mergeSchemas({
 ```
 
 ## Apollo Federation
-Apollo Federation ermöglicht es Services die Typen anderer Services zu referenzieren und mit Feldern anzureichern. Durch diese Art der Vernetzung kann jeder Service vollständig entkoppelt aufgebaut werden und es entfällt der Aufwand für die manuelle Zusammenführung im Gateway.
+Apollo Federation ermöglicht es Services die Typen anderer Services zu referenzieren und mit Feldern anzureichern. Durch diese Art der Vernetzung kann jeder Service vollständig entkoppelt aufgebaut werden und es entfällt der Aufwand für die manuelle Zusammenführung im Gateway. (siehe [Apollo-Docs: Federation](https://www.apollographql.com/docs/apollo-server/federation/introduction/))
+
+### Service: Keys
+Mit Federation wurde das Key-Directive hinzugefügt, welches eine Entität / einen Typen für andere Services erreichbar macht.
+
+```javascript
+interface User @key(fields: "id") {
+    id: ID!
+    member_since: DateTime!
+    username: String!
+    email: String!
+    address: Address!
+    type: UserType!
+}
+```
+
+In diesem Beispiel wurde das Interface User des User-Services auch für andere Services sichtbar gemacht. Um diesen zu erreichen muss der andere Service lediglich dessen id-Attribut kennen. Solche Keys müssen immer Einzigartig sein. Es können pro Entität auch mehrere Keys angegeben werden. Im folgenden Beispiel ist ein User auch über dessen einzigartiges username-Feld suchbar:
+
+```javascript
+interface User @key(fields: "id") @key(fields: "username"){
+    id: ID!
+    member_since: DateTime!
+    username: String!
+    email: String!
+    address: Address!
+    type: UserType!
+}
+```
+
+Keys können auch komponiert werden und auf verschachtelte Attribute zugreifen. In dem folgenden Beispiel (entnommen aus den [Apollo-Docs](https://www.apollographql.com/docs/apollo-server/federation/advanced-features/)), ist ein User nur innerhalb seiner Organisation einzigartig, sodass dessen id, zusammen mit der id der Organisation den Key ergeben:
+
+```javascript
+type User @key(fields: "id organization { id }") {
+  id: ID!
+  organization: Organization!
+}
+
+type Organization {
+  id: ID!
+}
+```
+Zu jeder @key-Directive muss ein entsprechender Resolver geschaffen werden, welcher die Entität anhand des Keys ermittelt und zurückgibt. Für das User-Interface ist dieser wie folgt aufgebaut:
+
+```javascript
+User: {
+  __resolveReference(reference) {
+    return userDB.getUserById(reference.id)
+  },
+},
+```
+
+Der Resolver erhält ein Referenz-Objekt, in welchem sich das als Key ausgewählte Feld befindet. Mit diesem Key kann er nun auf die User-Datenbank zugreifen und die gewünschte Entität zurückgeben.
 
 ### Service: Typen referenzieren
+Um externe Typen anderer Services referenzieren zu können, muss ein Service zunächst eine eigene Repräsentation dieses Typen erstellen, auch Stub-Type genannt. Hierbei muss jedoch nur das als Key ausgewählte Attribut angegeben werden. Wichtig ist zudem, dass die Signatur des Typen mit dem extends-Symbol und einem Key-Directive versehen wird. In diesem Key-Directive muss der Key des Typen angegeben werden, welcher durch den Service angeboten wird (nicht alle möglichen Keys).
+
+```javascript
+// Product-Service
+type Product @key(fields: "id") @key(fields: "name"){
+    id: ID!
+    name: String!
+    unit: Unit!
+    price_per_unit: Float!
+    description: String
+}
+
+// User-Service
+extend type Product @key(fields: "id") {
+  id: ID! @external
+}
+
+type Consumer implements User @key(fields: "id") {
+    id: ID!
+    purchases: [Product!]
+}
+```
+
+In diesem Code-Beispiel gibt ein Produkt-Service seinen Produkt-Typen nach außen frei. Der User-Service referenziert diesen Typen, nutzt hierbei jedoch lediglich das Key-Feld id. Dieses Feld ist zusätzlich mit dem @external-Directive versehen worden, was aussagt, dass das Feld bzw. der Typ des Feldes extern definiert wurde (in diesem Falle ist der Typ ID! und wurde im Produkt-Service definiert). Anschließend kann der User-Service den Product-Typen nutzen, als hätte er diesen selber erstellt. 
+
+Damit diese Referenz jetzt jedoch aufgelöst werden kann, muss zum einen der Produkt-Service angeben, wie eine Entität anhand ihres Keys gefunden werden kann (siehe __resolveReference-Resolver in dem vorherigen Unterkapitel). Weiterhin muss jedoch auch der User-Service angeben, wie er bei einer Anfrage an das Key-Feld bzw. dessen Wert gelangt, welches benötigt wird um die Entität anzufragen. Dies geschieht mithilfe eines einfachen Feld-Resolvers, welcher eine abstrakte Repräsentation der Entität zurück gibt. Diese Repräsentation muss stets den Namen des Feld-Typen und den Key beinhalten: ```{ __typename: "TypName", key: Value }```. Für das obere Beispiel würde er etwas anders aussehen. Hier wird ein Array von Produkten referenziert also muss auch ein Array dieser abstrakten Form zurückgegeben werden:
+
+```javascript
+Consumer: {
+  purchases: consumer => consumer.purchasedProductIds.map(id => ({ __typename: 'Product', id }))
+}
+```
+(In der Datenbank hält der Service zu jedem Konsumenten die von ihm gekauften Produkte als Id-Array unter dem purchasedProductIds-Attribut)
+
+### Service: Typen erweitern
+Mithilfe der Stub-Types können externe Typen auch erweitert werden. Hierzu muss ein Service diesen Stub-Typen um weitere Felder ergänzen, ohne diese mit dem @external-Directive zu versehen. So ist bekannt, dass diese Felder nicht zu dem Originaltypen gehören und lediglich von dem Service, in welchem sie definiert wurden, angeboten werden. Im folgenden Beispiel ergänzt der Produkt-Service den Prouzenten, welcher vom User-Service definiert wurde, um das Feld products, welches die angebotenen Produkte dieses Produzenten darstellen soll.
+
+```javascript
+// User-Service types
+type Producer implements User @key(fields: "id") {
+    id: ID!
+    member_since: DateTime!
+    username: String!
+    email: String!
+    address: Address!
+    type: UserType!
+}
+
+// Product-Service types
+extend type Producer @key(fields: "id") {
+  id: ID! @external
+  products: [Product!]
+}
+```
+
+Nun muss der Produkt-Service zusätzlich einen Resolver implementieren, welcher für den Produzenten die Produkte ermittelt. Dieser erhält den referenzierten Produzenten, jedoch lediglich dessen Felder, welche als Key angegeben wurden.
+
+```javascript
+Producer: {
+  products: (producer) => {
+    const { id } = producer
+    return productDB.getProductsMatchingQuery({ producerId: id })
+  }
+}
+```
+
+### Services: Queries, Mutations, Scalars, Enums
+Da Queries und Mutations Root-Types sind, welche in jedem Service geschrieben werden müssen, sind diese in den Services stets mit dem extends-Symbol zu kennzeichnen. Im Gateway werden diese Typen einmal definiert und mit den Extensions angereichert.
+
+Scalar-Typen und Enums können zwischen Services geteilt und trotzdem normal ohne extends deklariert werden. Wichtig bei Enums ist jedoch, dass die Deklarationen stets identisch sind (auch wenn ein Service eine gewisse Ausprägung nicht benötigt muss er diese trotzdem angeben). Scalar-Typen sollten ebenfalls in jedem Service identisch umgesetzt sein, um einen gleichmäßigen Umgang mit diesen zu ermöglichen.
+
+### Weitere Directives
