@@ -1097,6 +1097,39 @@ function createLink(url) {
 Dieser Link kann nun an das jeweilige Remote-Schema übergeben und anschließend auch dessen Subscriptions genutzt werden.
 
 ### Gateway: Transforms
-Extensions ermöglichen die Erweiterung von Typen eines Schemas, mit [Transformationen](https://www.apollographql.com/docs/graphql-tools/schema-transforms/) kann ein Schema jedoch auch vollständig verändert werden. Hierfür werden die Schemata direkt angepasst und nicht erst durch die Verschmelzung mit einem weiteren Schema ergänzt. Vom [graphql-tools](https://www.apollographql.com/docs/graphql-tools/)-Modul werden bereits einige vorgefertigte Transformationen angeboten, welche z.B. das Umbenennen und Entfernen von Typen beinhalten (siehe [hier](https://www.apollographql.com/docs/graphql-tools/schema-transforms/)). Es können jedoch auch eigene Transformationen definiert werden (ebenfalls [hier](https://www.apollographql.com/docs/graphql-tools/schema-transforms/) einzusehen).
+Extensions ermöglichen die Erweiterung von Typen eines Schemas, mit [Transformationen](https://www.apollographql.com/docs/graphql-tools/schema-transforms/) kann ein Schema jedoch auch vollständig verändert werden. Hierfür werden die Schemata direkt angepasst und nicht erst durch die Verschmelzung mit einem weiteren Schema ergänzt. Vom [graphql-tools](https://www.apollographql.com/docs/graphql-tools/)-Modul werden bereits einige vorgefertigte Transformationen angeboten, welche z.B. das Umbenennen und Entfernen von Typen beinhalten (siehe [hier](https://www.apollographql.com/docs/graphql-tools/schema-transforms/)). Es können jedoch auch eigene Transformationen definiert werden (ebenfalls [hier](https://www.apollographql.com/docs/graphql-tools/schema-transforms/) einzusehen). Im folgenden Beispiel werden mithilfe der RenameType-Transormation die Typen der Services mit einem Prefix versehen um Namenskonflikte zu vermeiden (dies ist kein Best-Practice und soll lediglich die Anwendung solcher Transformationen präsentieren):
+
+```javascript
+const {
+  mergeSchemas,
+  transformSchema,
+  RenameTypes,
+} = require('graphql-tools')
+
+...
+
+const userSchema = // get user schema
+const productSchema = // get product schema
+
+const prefixedUserSchema = transformSchema(userSchema, [
+  new RenameTypes(typeName => `UserService_${typeName}`),
+])
+
+const prefixedProductSchema = transformSchema(productSchema, [
+  new RenameTypes(typeName => `ProductService_${typeName}`),
+])
+
+const fullSchema = mergeSchemas({
+  schemas: [
+    prefixedUserSchema,
+    prefixedProductSchema,
+  ]
+})
+
+...
+```
 
 ## Apollo Federation
+Apollo Federation ermöglicht es Services die Typen anderer Services zu referenzieren und mit Feldern anzureichern. Durch diese Art der Vernetzung kann jeder Service vollständig entkoppelt aufgebaut werden und es entfällt der Aufwand für die manuelle Zusammenführung im Gateway.
+
+### Service: Typen referenzieren
