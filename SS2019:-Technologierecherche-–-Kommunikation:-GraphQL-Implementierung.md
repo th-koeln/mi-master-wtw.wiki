@@ -778,9 +778,8 @@ enum Unit {
 }
 ```
 
-Die vollständigen Code-Beispiele können in [diesem GitHub-Repo](https://github.com/ddubbert/GraphQL_Microservice_Research) eingesehen und zum ausprobieren heruntergeladen werden.
-
 ## Manuelles Schema-Stitching
+Die vollständigen Code-Beispiele können in [diesem GitHub-Repo](https://github.com/ddubbert/GraphQL_Microservice_Research) eingesehen und zum ausprobieren heruntergeladen werden.
 ### Aufbau der Services
 In jedem Service werden lediglich die Typen definiert, welche im direkten Zusammenhang mit der Thematik des Services stehen. Im User-Service werden dementsprechend alle User spezifischen Typen definiert, jedoch noch keine Produkte referenziert (da dieser Service nicht für Produkte zuständig ist). Das Typensystem dieses Services sieht somit wie folgt aus:
 
@@ -1131,6 +1130,8 @@ const fullSchema = mergeSchemas({
 
 ## Apollo Federation
 Apollo Federation ermöglicht es Services die Typen anderer Services zu referenzieren und mit Feldern anzureichern. Durch diese Art der Vernetzung kann jeder Service vollständig entkoppelt aufgebaut werden und es entfällt der Aufwand für die manuelle Zusammenführung im Gateway. (siehe [Apollo-Docs: Federation](https://www.apollographql.com/docs/apollo-server/federation/introduction/))
+
+Die vollständigen Code-Beispiele können in [diesem GitHub-Repo](https://github.com/ddubbert/GraphQL_Microservice_Research) eingesehen und zum ausprobieren heruntergeladen werden.
 
 ### Service: Keys
 Mit Federation wurde das Key-Directive hinzugefügt, welches eine Entität / einen Typen für andere Services erreichbar macht.
