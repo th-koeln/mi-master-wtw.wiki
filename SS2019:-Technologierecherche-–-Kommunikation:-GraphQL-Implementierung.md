@@ -1303,3 +1303,23 @@ Product: {
 ```
 
 Wichtig ist nun, dass in dem Resolver neben dem Key-Feld (hier id) auch der username des Produzenten zurückgegeben wird. Wird nun ein Produkt angefragt und von dessen Produzenten lediglich der username, so wird keine weitere Anfrage an den User-Service benötigt.
+
+### Service: Server starten
+Beim starten eines Services, welcher mit Apollo-Federation erstellt wurde, muss das Schema mithilfe der buildFederatedSchema-Funktion des [Federation Moduls](https://www.npmjs.com/package/@apollo/federation) erstellt werden, da diese die zuvor genannten Directives integriert. 
+
+```javascript
+const { ApolloServer } = require('apollo-server')
+const { buildFederatedSchema } = require('@apollo/federation')
+
+const typeDefs = // get types
+const resolvers = // get resolvers
+const schema = buildFederatedSchema([{ typeDefs, resolvers }])
+
+const server = new ApolloServer({ schema })
+
+server
+  .listen({ port: config.app.port, endpoint: config.app.endpoint })
+  .then(({ url }) => {
+    console.log(`Server is running on ${url}`)
+  })
+```
