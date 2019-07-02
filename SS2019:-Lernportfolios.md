@@ -18,8 +18,8 @@ Technologierecherche für Projekt Q zum Thema [Design System](https://github.com
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 10
-Workshop zum Thema GraphQL(bitte Link setzen) | 30 
-Follow Up Workshop zum Thema GraphQL(bitte Link setzen) | 30 
+Workshop zum Thema GraphQL(bitte Link setzen) | 30 | 50
+Follow Up Workshop zum Thema GraphQL(bitte Link setzen) | 30 | 30
 
 ## Mario Faske
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
