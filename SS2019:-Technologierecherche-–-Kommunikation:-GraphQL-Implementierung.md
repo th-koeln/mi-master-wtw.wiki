@@ -301,7 +301,7 @@ TransferAccount: {
 
 ## Directives
 ### Beschreibung:
-Directives sind Erweiterungen für GraphQL-Komponenten, welche diese nun um eine weitere Funktionalität ergänzt. Somit könnten sie auch als "Decorator" gesehen werden, welche in zahlreichen anderen Sprachen zum tragen kommen. Solche Directives werden einmal definiert (mehr dazu in dem folgenden Abschnitt) und sind dann für jedes dekorierte Feld / jeden dekorierten Typen gültig. Sie besitzen stets einen Namen, werden durch ein vorangestelltes "@" gekennzeichnet und können optional Argumente entgegen nehmen. 
+Directives sind Erweiterungen für GraphQL-Komponenten, welche diese nun um eine weitere Funktionalität ergänzt. Somit könnten sie auch als "Decorator" gesehen werden, welche in zahlreichen anderen Sprachen zum tragen kommen. Solche Directives werden einmal definiert (mehr dazu in dem folgenden Abschnitt) und sind dann für jedes dekorierte Feld / jeden dekorierten Typen gültig. Sie besitzen stets einen Namen, werden durch ein vorangestelltes "@" gekennzeichnet, können optional Argumente entgegen nehmen und sind nur an bestimmten Locations (GraphQL-Komponenten wie Felder oder Typen) positionierbar. 
 
 Directives finden breit gefächerte Anwendungsgebiete. Einige der häufigsten sind:
 * Erzwingen von Zugriffsrechten für einzelne Felder
@@ -312,17 +312,17 @@ Directives finden breit gefächerte Anwendungsgebiete. Einige der häufigsten si
 * Felder überspringen oder speziell einbeziehen
 * vieles mehr ...
 
-Allgemein finden sich zwei Arten von Directives: Schema Directives, welche serverseitig bei der Schema-Erstellung definiert werden und Query Directives, welche ein Client selbst implementieren muss. Letztere greifen clientseitig auf die, durch Queries und Mutations erhaltenen, Daten zu um diese weiter zu verarbeiten. Da letztere jedoch für jeden Client zusätzlichen Aufwand bedeutet, werden sie von vielen GraphQL-Client-Frameworks (noch) nicht unterstützt. Apollos Statement:
-> We believe confining this logic to your schema is more sustainable than burdening your clients with it, though you can probably imagine a similar sort of abstraction for implementing query directives. If that possibility becomes a desire that becomes a need for you, let us know, and we may consider supporting query directives in a future version of these tools.
+Allgemein finden sich zwei Arten von Directives: Schema Directives, welche statisch serverseitig bei der Schema-Erstellung definiert werden und Query Directives, welche ein Client selbst aufrufen und mit Argumenten versehen muss. Da letztere jedoch für jeden Client zusätzlichen Aufwand bedeuten und Live-Transformationen der Queries und Mutations benötigen, werden sie z.B. von Apollos Frameworks (noch) nicht unterstützt. Apollos Statement:
+> While directive syntax can also appear in GraphQL queries sent from the client, implementing query directives would require runtime transformation of query documents. We have deliberately restricted this implementation to transformations that take place when you call the makeExecutableSchema function—that is, at schema construction time. We believe confining this logic to your schema is more sustainable than burdening your clients with it, though you can probably imagine a similar sort of abstraction for implementing query directives. If that possibility becomes a desire that becomes a need for you, let us know, and we may consider supporting query directives in a future version of these tools.
 (siehe [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/#what-about-query-directives))
 
-entweder statisch serverseitig ([TypeSystemDirectiveLocation](https://graphql.github.io/graphql-spec/draft/#TypeSystemDirectiveLocation)) oder von einem Client bei einer Anfrage ausgefüllt werden ([ExecutableDirectiveLocation](https://graphql.github.io/graphql-spec/draft/#ExecutableDirectiveLocation)).
+Aus diesem Grund wird in diesem Dokument auch lediglich auf die Schema Directives eingegangen.
 
-Im working draft der GraphQL-Spezifikation werden bereits drei vor implementierte Directives genannt: [@skip](https://graphql.github.io/graphql-spec/draft/#sec--skip), [@include](https://graphql.github.io/graphql-spec/draft/#sec--include) und [@deprecated](https://graphql.github.io/graphql-spec/draft/#sec--deprecated).
+Im working draft der GraphQL-Spezifikation werden bereits drei Directives genannt, welche von jedem GraphQL-Framework vor implementiert werden sollten: [@skip](https://graphql.github.io/graphql-spec/draft/#sec--skip), [@include](https://graphql.github.io/graphql-spec/draft/#sec--include) und [@deprecated](https://graphql.github.io/graphql-spec/draft/#sec--deprecated).
 
-@skip und @include beziehen sich beide ausschließlich auf ExecutableDirectiveLocations, in diesem Falle FIELD, FRAGMENT_SPREAD und INLINE_FRAGMENT, sodass deren Argumente ausschließlich von einem Client angegeben werden. Sie dienen der Spezifikation einer Bedingung, anhand derer die Werte eines Feldes gefiltert werden. So könnten beispielsweise alle Objekte einer Entität, deren Name mit einem bestimmten Buchstaben beginnen, einbezogen oder aussortiert werden.
+@skip und @include beziehen sich beide ausschließlich auf [ExecutableDirectiveLocations](https://graphql.github.io/graphql-spec/draft/#ExecutableDirectiveLocation) (Locations die für Query Directives benötigt werden), in diesem Falle FIELD, FRAGMENT_SPREAD und INLINE_FRAGMENT, sodass die Angabe der Argumente dynamisch von dem jeweiligen Client verlangt wird. Sie dienen der Spezifikation einer Bedingung, anhand dessen ein Feld in- oder exkludiert wird.
 
-@deprecated bezieht sich ausschließlich auf TypeSystemDirectiveLocations, dessen Argumente werden also statisch vom Server vorgegeben. Es dient der Markierung einzelner Felder oder Enum-Werte als veraltet. Zusätzlich kann hier ein Grund angegeben werden, in welchem beispielsweise auch das Feld genannt werden kann, welches als neue Alternative zu nutzen ist.
+@deprecated bezieht sich ausschließlich auf [TypeSystemDirectiveLocations](https://graphql.github.io/graphql-spec/draft/#TypeSystemDirectiveLocation) (Locations die für Schema Directives benötigt werden), dessen Argumente werden also statisch vom Server vorgegeben. Es dient der Markierung einzelner Felder oder Enum-Werte als veraltet. Zusätzlich kann hier ein Grund angegeben werden, in welchem beispielsweise auch das Feld genannt werden kann, welches als neue Alternative zu nutzen ist.
 
 
 ### Typdefinition:
@@ -338,64 +338,116 @@ Zu jedem Directive muss ein eigener Name, sowie zulässige Locations angegeben w
 
 Das zuvor genannte @deprecated-Directive ist beispielsweise wie folgt definiert:
 ```javascript
-  directive @deprecated(
-    reason: String = "No longer supported"
-  ) on FIELD_DEFINITION | ENUM_VALUE
+directive @date(
+  format: String
+) on FIELD_DEFINITION
 ```
 
-Anschließend kann dieses Directive für Typen und Felder verwendet werden. Im Falle einer Feld-Ergänzung ist es bei der Objekt-Definition hinter dem Typen des Feldes anzuordnen.
+Anschließend kann dieses Directive für Feld-Definitionen verwendet werden. In diesem Fall ist es bei der Objekt-Definition hinter dem Typen des Feldes anzuordnen.
 
 ```javascript
-type ExampleType {
-  newField: String
-  oldField: String @deprecated(reason: "Use `newField`.")
-}
+scalar Date
+
+type Query {
+  today: Date @date(format: "mmmm d, yyyy")
+}`
 ```
-(Beispiele entnommen aus den [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/))
+(Beispiele entnommen aus den [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/#formatting-date-strings))
 
-
+Viele weitere Beispiele für Schema Directives sind in den [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/#examples) einsehbar.
 
 ### Resolver:
-Ein Resolver für Scalar-Types muss mindestens 4 Eigenschaften angeben:
+Die GraphQL-Spezifikation definiert keine einheitliche Form der Umsetzung / Integration von Directives, sodass diese Definition jedem GraphQL-Server-Framework überlassen bleibt. Da Apollo-Server das meist genutzte dieser Frameworks darstellt, wird im folgenden lediglich auf deren Implementierung eingegangen.
 
-* name: Name des Typen.
-* serialize: Wie wird der Wert vom Server serialisiert, bevor er an den den Client geschickt wird.
-* parseValue: Wie wird ein Wert interpretiert, der als Variable übergeben wurde.
-* parseLiteral: Wie wird ein Wert interpretiert, der inline direkt in einer Query als String angegeben wurde.
-* (Optional) description: Beschreibung des Typen.
+Apollo (graphql-tools) hatte zuvor sogenannte directiveResolver, welche als Wrapper für die eigentlichen Entitäts- und Feld-Resolver genutzt wurden. Diese wurden jedoch von der SchemaDirectiveVisitor-Klasse abgelöst, welche mehr Flexibilität bieten soll. Um nun ein Directive zu implementieren, muss eine korrespondierende Klasse geschaffen werden, welche von dem SchemaDirectiveVisitor erbt. Je nach angegebenen Locations des Directives müssen nun eine oder mehrere der folgenden Methoden überschrieben und mit der gewünschten Funktionalität gefüllt werden:
+* visitSchema(schema: GraphQLSchema)
+* visitScalar(scalar: GraphQLScalarType)
+* visitObject(object: GraphQLObjectType)
+* visitFieldDefinition(field: GraphQLField<any, any>)
+* visitArgumentDefinition(argument: GraphQLArgument)
+* visitInterface(iface: GraphQLInterfaceType)
+* visitUnion(union: GraphQLUnionType)
+* visitEnum(type: GraphQLEnumType)
+* visitEnumValue(value: GraphQLEnumValue)
+* visitInputObject(object: GraphQLInputObjectType)
+* visitInputFieldDefinition(field: GraphQLInputField)
 
-(sehr gut beschrieben [hier](https://stackoverflow.com/a/41513681))
+Für das im vorherigen Abschnitt definierte @date-Directive, welches lediglich für Feld-Definitionen nutzbar ist, würde solche eine Klasse wie folgt aussehen:
 
 ```javascript
-DateTime: new GraphQLScalarType({
-  name: 'DateTime',
-  description: 'The `DateTime` scalar represents a date and time following the ISO 8601 standard',
-  serialize(value) {
-    // value sent to the client
-    return value
-  },
-  parseValue(value) {
-    // value from the client
-    if (!moment(value).isValid) {
-      throw new TypeError(
-        `DateTime must be in a recognized RFC2822 or ISO 8601 format ${String(value)}.`
-      )
-    }
+class DateFormatDirective extends SchemaDirectiveVisitor {
+  visitFieldDefinition(field) {
+    const { resolve = defaultFieldResolver } = field;
+    const { format } = this.args;
+    field.resolve = async function (...args) {
+      const date = await resolve.apply(this, args);
+      return require('dateformat')(date, format);
+    };
+    // The formatted Date becomes a String, so the field type must change:
+    field.type = GraphQLString;
+  }
+}
+```
 
-    return moment.utc(value).toISOString()
-  },
-  parseLiteral(ast) {
-    if (ast.kind !== Kind.STRING) {
-      throw new TypeError(
-        `DateTime cannot represent non string type ${String(ast.value != null ? ast.value : null)}`
-      )
-    }
+Diese muss anschließend noch bei der Erstellung eines ausführbaren Schemas angegeben werden, bevor es im Schema genutzt werden kann:
 
-    return moment.utc(ast.value).toISOString()
-  },
+```javascript
+const schema = makeExecutableSchema({
+  typeDefs,
+  schemaDirectives: {
+    date: DateFormatDirective
+  }
 })
 ```
-Quelle: [graphql-type-datetime GitHub](https://github.com/waitandseeagency/graphql-type-datetime/blob/master/src/index.js)
+
+Nun wäre es jedoch praktisch, diese Angabe eines Formats dem Client zu überlassen, was jedoch ein Query Directive verlangen würde. Als Ausweg kann hier jedoch auch durch ein Schema Directives das jeweilige Feld mit eigenen Argumenten angereichert werden, sodass diese vom Client nicht als Directive-Argumente, sondern als normale Feld-Argumente eingegeben werden müssen. Dies würde im Falle des @date-Directives wie folgt aussehen:
+
+```javascript
+// Schema
+directive @date(
+  defaultFormat: String = "mmmm d, yyyy"
+) on FIELD_DEFINITION
+
+scalar Date
+
+type Query {
+  today: Date @date
+}`
+
+// Klasse
+class FormattableDateDirective extends SchemaDirectiveVisitor {
+  public visitFieldDefinition(field) {
+    const { resolve = defaultFieldResolver } = field;
+    const { defaultFormat } = this.args;
+
+    field.args.push({
+      name: 'format',
+      type: GraphQLString
+    });
+
+    field.resolve = async function (
+      source,
+      { format, ...otherArgs },
+      context,
+      info,
+    ) {
+      const date = await resolve.call(this, source, otherArgs, context, info);
+      // If a format argument was not provided, default to the optional
+      // defaultFormat argument taken by the @date directive:
+      return formatDate(date, format || defaultFormat);
+    };
+
+    field.type = GraphQLString;
+  }
+}
+
+const schema = makeExecutableSchema({
+  typeDefs,
+  schemaDirectives: {
+    date: FormattableDateDirective
+  }
+})
+```
 
 
 ## Subscriptions
