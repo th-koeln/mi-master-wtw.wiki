@@ -299,6 +299,105 @@ TransferAccount: {
 }
 ```
 
+## Directives
+### Beschreibung:
+Directives sind Erweiterungen für GraphQL-Komponenten, welche diese nun um eine weitere Funktionalität ergänzt. Somit könnten sie auch als "Decorator" gesehen werden, welche in zahlreichen anderen Sprachen zum tragen kommen. Solche Directives werden einmal definiert (mehr dazu in dem folgenden Abschnitt) und sind dann für jedes dekorierte Feld / jeden dekorierten Typen gültig. Sie besitzen stets einen Namen, werden durch ein vorangestelltes "@" gekennzeichnet und können optional Argumente entgegen nehmen. 
+
+Directives finden breit gefächerte Anwendungsgebiete. Einige der häufigsten sind:
+* Erzwingen von Zugriffsrechten für einzelne Felder
+* Vom Client vorgegebene Formatierung von "date strings"
+* Internationalisierung von Strings (Angabe der gewünschten Sprache)
+* Spezifizierung des Cache-Verhaltens
+* Felder als veraltet kennzeichnen
+* Felder überspringen oder speziell einbeziehen
+* vieles mehr ...
+
+Allgemein finden sich zwei Arten von Directives: Schema Directives, welche serverseitig bei der Schema-Erstellung definiert werden und Query Directives, welche ein Client selbst implementieren muss. Letztere greifen clientseitig auf die, durch Queries und Mutations erhaltenen, Daten zu um diese weiter zu verarbeiten. Da letztere jedoch für jeden Client zusätzlichen Aufwand bedeutet, werden sie von vielen GraphQL-Client-Frameworks (noch) nicht unterstützt. Apollos Statement:
+> We believe confining this logic to your schema is more sustainable than burdening your clients with it, though you can probably imagine a similar sort of abstraction for implementing query directives. If that possibility becomes a desire that becomes a need for you, let us know, and we may consider supporting query directives in a future version of these tools.
+(siehe [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/#what-about-query-directives))
+
+entweder statisch serverseitig ([TypeSystemDirectiveLocation](https://graphql.github.io/graphql-spec/draft/#TypeSystemDirectiveLocation)) oder von einem Client bei einer Anfrage ausgefüllt werden ([ExecutableDirectiveLocation](https://graphql.github.io/graphql-spec/draft/#ExecutableDirectiveLocation)).
+
+Im working draft der GraphQL-Spezifikation werden bereits drei vor implementierte Directives genannt: [@skip](https://graphql.github.io/graphql-spec/draft/#sec--skip), [@include](https://graphql.github.io/graphql-spec/draft/#sec--include) und [@deprecated](https://graphql.github.io/graphql-spec/draft/#sec--deprecated).
+
+@skip und @include beziehen sich beide ausschließlich auf ExecutableDirectiveLocations, in diesem Falle FIELD, FRAGMENT_SPREAD und INLINE_FRAGMENT, sodass deren Argumente ausschließlich von einem Client angegeben werden. Sie dienen der Spezifikation einer Bedingung, anhand derer die Werte eines Feldes gefiltert werden. So könnten beispielsweise alle Objekte einer Entität, deren Name mit einem bestimmten Buchstaben beginnen, einbezogen oder aussortiert werden.
+
+@deprecated bezieht sich ausschließlich auf TypeSystemDirectiveLocations, dessen Argumente werden also statisch vom Server vorgegeben. Es dient der Markierung einzelner Felder oder Enum-Werte als veraltet. Zusätzlich kann hier ein Grund angegeben werden, in welchem beispielsweise auch das Feld genannt werden kann, welches als neue Alternative zu nutzen ist.
+
+
+### Typdefinition:
+Die Definition eines Directives hat folgende Form:
+```javascript
+  directive @directiveName(
+    argument1: argumentType
+    argument2: argumentType
+  ) on Location1 | Location2 | ... | LocationN
+```
+
+Zu jedem Directive muss ein eigener Name, sowie zulässige Locations angegeben werden. Die Angabe von Argumenten ist optional und muss stets aus dem Kontext des Directives erschlossen werden.
+
+Das zuvor genannte @deprecated-Directive ist beispielsweise wie folgt definiert:
+```javascript
+  directive @deprecated(
+    reason: String = "No longer supported"
+  ) on FIELD_DEFINITION | ENUM_VALUE
+```
+
+Anschließend kann dieses Directive für Typen und Felder verwendet werden. Im Falle einer Feld-Ergänzung ist es bei der Objekt-Definition hinter dem Typen des Feldes anzuordnen.
+
+```javascript
+type ExampleType {
+  newField: String
+  oldField: String @deprecated(reason: "Use `newField`.")
+}
+```
+(Beispiele entnommen aus den [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/))
+
+
+
+### Resolver:
+Ein Resolver für Scalar-Types muss mindestens 4 Eigenschaften angeben:
+
+* name: Name des Typen.
+* serialize: Wie wird der Wert vom Server serialisiert, bevor er an den den Client geschickt wird.
+* parseValue: Wie wird ein Wert interpretiert, der als Variable übergeben wurde.
+* parseLiteral: Wie wird ein Wert interpretiert, der inline direkt in einer Query als String angegeben wurde.
+* (Optional) description: Beschreibung des Typen.
+
+(sehr gut beschrieben [hier](https://stackoverflow.com/a/41513681))
+
+```javascript
+DateTime: new GraphQLScalarType({
+  name: 'DateTime',
+  description: 'The `DateTime` scalar represents a date and time following the ISO 8601 standard',
+  serialize(value) {
+    // value sent to the client
+    return value
+  },
+  parseValue(value) {
+    // value from the client
+    if (!moment(value).isValid) {
+      throw new TypeError(
+        `DateTime must be in a recognized RFC2822 or ISO 8601 format ${String(value)}.`
+      )
+    }
+
+    return moment.utc(value).toISOString()
+  },
+  parseLiteral(ast) {
+    if (ast.kind !== Kind.STRING) {
+      throw new TypeError(
+        `DateTime cannot represent non string type ${String(ast.value != null ? ast.value : null)}`
+      )
+    }
+
+    return moment.utc(ast.value).toISOString()
+  },
+})
+```
+Quelle: [graphql-type-datetime GitHub](https://github.com/waitandseeagency/graphql-type-datetime/blob/master/src/index.js)
+
+
 ## Subscriptions
 ### Beschreibung:
 In den meisten Architekturen wird eine asynchrone Möglichkeit benötigt, den Client über Neuerungen zu informieren. Für GraphQL wurde in der Spezifikation solch ein Mechanismus in Form von Subscriptions berücksichtigt. Subscriptions ermöglichen ein Pub-Sub System, welches von der dynamischen Art, die GraphQL bietet, profitiert. Subscriptions sind hierbei neben Queries und Mutations eine dritte Root-Operation. Ein Nutzer abonniert indirekt über eine Subscription einen bestimmten Channel und erhält anschließend alle an den Channel gesendeten Nachrichten (meist neue Objekte einer Entität). Über eine Websocket-Verbindung werden diese Nachrichten asynchron an den Client übermittelt. Folgende Beispiele arbeiten mit dem Subscription-System von Apollo (siehe [hier](https://github.com/apollographql/graphql-subscriptions)).
