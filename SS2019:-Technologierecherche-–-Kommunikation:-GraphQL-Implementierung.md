@@ -448,7 +448,7 @@ const schema = makeExecutableSchema({
   }
 })
 ```
-
+(Beispiele entnommen aus den [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/#formatting-date-strings))
 
 ## Subscriptions
 ### Beschreibung:
