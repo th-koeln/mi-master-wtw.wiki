@@ -350,7 +350,7 @@ scalar Date
 
 type Query {
   today: Date @date(format: "mmmm d, yyyy")
-}`
+}
 ```
 (Beispiele entnommen aus den [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/#formatting-date-strings))
 
@@ -403,7 +403,6 @@ const schema = makeExecutableSchema({
 Nun wäre es jedoch praktisch, diese Angabe eines Formats dem Client zu überlassen, was jedoch ein Query Directive verlangen würde. Als Ausweg kann hier jedoch auch durch ein Schema Directives das jeweilige Feld mit eigenen Argumenten angereichert werden, sodass diese vom Client nicht als Directive-Argumente, sondern als normale Feld-Argumente eingegeben werden müssen. Dies würde im Falle des @date-Directives wie folgt aussehen:
 
 ```javascript
-// Schema
 directive @date(
   defaultFormat: String = "mmmm d, yyyy"
 ) on FIELD_DEFINITION
@@ -412,9 +411,10 @@ scalar Date
 
 type Query {
   today: Date @date
-}`
+}
+```
 
-// Klasse
+```javascript
 class FormattableDateDirective extends SchemaDirectiveVisitor {
   public visitFieldDefinition(field) {
     const { resolve = defaultFieldResolver } = field;
