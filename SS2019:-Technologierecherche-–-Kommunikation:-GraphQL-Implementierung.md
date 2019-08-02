@@ -448,6 +448,13 @@ const schema = makeExecutableSchema({
   }
 })
 ```
+
+Ein Aufruf der Query könnte nun wie folgt aussehen:
+```javascript
+query {
+  today(format: "d mmm yyyy")
+}
+```
 (Beispiele entnommen aus den [Apollo Docs](https://www.apollographql.com/docs/graphql-tools/schema-directives/#formatting-date-strings))
 
 ## Subscriptions
