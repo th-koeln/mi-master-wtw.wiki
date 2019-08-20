@@ -29,9 +29,9 @@ Technologierecherche für Projekt Q zum Thema [Testing](https://github.com/th-ko
 ## Sabine Huschke
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
-Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 
-Technologierecherche zum Thema Microservices | 30
-React Frontend für Kommentare in Bildern | folgt
+Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 | 30
+Technologierecherche zum Thema Microservices | 30 | 30
+React Frontend für Kommentare in Bildern | 8 | folgt
 (Firma Workshop) Der Weg vom Styleguide zum Code | folgt
 
 ## Habib Mokni
