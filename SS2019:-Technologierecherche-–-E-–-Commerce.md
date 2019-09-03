@@ -17,6 +17,9 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 ## User shopping behavior diagram
 <img width="412" alt="3" src="https://user-images.githubusercontent.com/15965492/56204886-bdd0cb80-6048-11e9-82c5-e0768af49330.PNG">
 
+## E-Commerce Workflow Diagram
+![workflow](https://user-images.githubusercontent.com/15965492/64188199-3ad2d500-ce72-11e9-9fb6-20d1925223de.png)
+
 
 ## Die wichtigsten Teile von UX für den E-Commerce
 * The `First Impression`
