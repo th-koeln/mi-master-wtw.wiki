@@ -10,7 +10,8 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * Ein differenziertes `Customer Experience` zu schaffen, um `Marktanteile` zu gewinnen.
 
 ## User Experience Hierarchy of Needs
-![1986880_orig](https://user-images.githubusercontent.com/15965492/56204854-ae518280-6048-11e9-9bce-5bf9e9ac005c.png)
+![user-experience-hierarchy-of-needs-lms](https://user-images.githubusercontent.com/15965492/64187479-f8f55f00-ce70-11e9-802e-4421396d6ca5.png)
+
 
 
 ## User shopping behavior diagram
