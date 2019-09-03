@@ -27,6 +27,19 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 * Fast`Singin/login Process`
 * A Pleasant `User Experience` _after_ Purchasing Has Been Made
 * Clear, Beautiful `Images` with _Quick Loading_
+## Kategorien von E-Commerce
+Eine weitere effektive Möglichkeit, E-Commerce-Seiten zu klassifizieren? Betrachten Sie die an der Transaktion beteiligten Parteien. Dazu gehören typischerweise:
+
+* **Business to consumer (B2C) :** Transaktionen finden zwischen Unternehmen und Verbrauchern statt. Im B2C-E-Commerce sind Unternehmen diejenigen, die Produkte oder Dienstleistungen an Endverbraucher (d.h. Verbraucher) verkaufen. 
+Online-Handel funktioniert typischerweise nach einem B2C-Modell. Einzelhändler mit Online-Shops wie _Walmart_ , _Macy's_ und _IKEA_ sind Beispiele für Unternehmen, die sich mit B2C-E-Commerce beschäftigen.
+* **Business to business (B2B) :** Wie der Name schon sagt, bezieht sich B2B-E-Commerce auf Transaktionen, die zwischen zwei Unternehmen durchgeführt werden. Jedes Unternehmen, dessen Kunden andere Unternehmen sind, arbeitet nach einem B2B-Modell.
+Beispiele sind _Xero_, eine Online-Buchhaltungssoftware für kleine Unternehmen, _ADP_, ein Lohnverarbeitungsunternehmen, und _Squar_e, eine Zahlungslösung für KMUs.
+* **Consumer to business (C2B) :** Consumer to Business E-Commerce passiert, wenn ein Verbraucher verkauft oder einen finanziellen Wert zu einem Unternehmen beiträgt. Viele Crowdsourcing-Kampagnen fallen unter C2B E-Commerce.
+_Soma_, ein Unternehmen, das umweltfreundliche Wasserfilter verkauft, ist ein Beispiel für ein Unternehmen, das sich mit B2C-E-Commerce beschäftigt. Bereits 2012 startete Soma eine Kickstarter-Kampagne, um die Herstellung ihres Produkts zu finanzieren. Das Projekt war erfolgreich, und Soma fuhr fort, $147.444 zu sammeln.
+* **Consumer to consumer (C2C) :** Wie Sie vielleicht schon vermutet haben, C2C E-Commerce passiert, wenn etwas gekauft und verkauft wird zwischen zwei Verbrauchern. C2C findet häufig auf Online-Marktplätzen wie _eBay_ statt, auf denen eine Person ein Produkt oder eine Dienstleistung an eine andere verkauft.
+* **Government to business (G2B) :** G2C-Transaktionen finden statt, wenn ein Unternehmen staatliche Waren, Dienstleistungen oder Gebühren online bezahlt. Beispiele können ein Unternehmen sein, das Steuern über das Internet zahlt.
+* Business to government (B2G) : Wenn eine Regierungsstelle das Internet nutzt, um Waren oder Dienstleistungen von einem Unternehmen zu kaufen, kann die Transaktion unter den B2G-E-Commerce fallen. Angenommen, eine Stadt oder Gemeinde beauftragt eine Webdesign-Firma, ihre Website zu aktualisieren. Diese Art von Geschäften kann als eine Form von B2G angesehen werden.
+* **Consumer to government (G2C) :** Die Verbraucher können auch am B2C-E-Commerce teilnehmen. Personen, die für Strafzettel oder für die Verlängerung ihrer Kfz-Zulassung online bezahlen, können unter diese Kategorie fallen.
 
 # 2. Payment
 ## 2.1 Die Auswahl der passenden Zahlungsmethoden
