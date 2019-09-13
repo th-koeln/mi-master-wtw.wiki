@@ -10,7 +10,7 @@ Bitte wählen Sie hier einen Timeslot und tragen Sie Ihren Namen und die Themen 
 ## Vormittags
 | Zeit | Name | Themen und URLs  |
 |:--|---|---|
-11:30 - 12:00 Uhr |  | 
+11:30 - 12:00 Uhr | Dennys Plettlinger | 
 12:00 - 12:30 Uhr |  | 
 12:30 - 13:00 Uhr |  | 
 
