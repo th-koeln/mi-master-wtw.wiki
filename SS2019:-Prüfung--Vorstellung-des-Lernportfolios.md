@@ -12,7 +12,7 @@ Bitte wählen Sie hier einen Timeslot und tragen Sie Ihren Namen und die Themen 
 |:--|---|---|
 11:30 - 12:00 Uhr | Dennys Plettlinger | [PWA](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-–-Frontend-Strategie), [Service Worker](https://th-koeln.github.io/mi-master-wtw/workshops/2019/Service-Worker/index/), [PDF Generator](https://gitlab.com/dplettlinger/mi-pdf-generator)
 12:00 - 12:30 Uhr | Vimal Darius Seetohul | [GraphQL Client](https://th-koeln.github.io/mi-master-wtw/workshops/2019/GraphQL-Client/index/), [Isometric Pattern Generator](https://github.com/vseetohu/mi-isometric-pattern-generator)
-12:30 - 13:00 Uhr |  | 
+12:30 - 13:00 Uhr | Sabine Huschke | [Technologie Recherche: Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-–-Frontend-Frameworks), [Technologie Recherche: Microservices](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-–-Microservices), React Comments
 
 ## Mittags
 | Zeit | Name | Themen und URLs  |
