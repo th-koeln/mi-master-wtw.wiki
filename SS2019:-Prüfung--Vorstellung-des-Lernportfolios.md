@@ -18,7 +18,7 @@ Bitte wählen Sie hier einen Timeslot und tragen Sie Ihren Namen und die Themen 
 | Zeit | Name | Themen und URLs  |
 |:--|---|---|
 14:00 - 14:30 Uhr | Dennis Dubbert | [Recherche: GraphQL Grundlagen](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation:-GraphQL-Grundlagen), [Recherche: GraphQL Implementierung](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation:-GraphQL-Implementierung), [Beispielprojekte: GraphQL Microservices](https://github.com/ddubbert/GraphQL_Microservice_Research), [GraphQL Client Workshop](https://th-koeln.github.io/mi-master-wtw/workshops/2019/GraphQL-Client/index/), [GraphQL Server Workshop](https://th-koeln.github.io/mi-master-wtw/workshops/2019/GraphQL-Server/index/)
-14:30 - 15:00 Uhr | Mario Faske | #TODO!
+14:30 - 15:00 Uhr | Mario Faske | [Recherche: Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing), [Challenge: Slidify](https://github.com/th-koeln/mi-master-wtw/issues/74), [Tutorial: VSC customisation](https://github.com/th-koeln/mi-master-wtw/issues/61), [Challenge: WTW ICS generator](https://github.com/th-koeln/mi-master-wtw/issues/62)
 15:00 - 15:30 Uhr |  | 
 
 ## Nachmittags
