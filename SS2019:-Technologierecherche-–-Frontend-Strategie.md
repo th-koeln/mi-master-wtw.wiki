@@ -56,7 +56,7 @@ Die Application Shell Architektur trennt den Inhalt von der statischen Navigatio
 Quelle: https://developers.google.com/web/fundamentals/architecture/app-shell
 
 ### PWAs testen
-...
+* Lighthouse
 
 ### Vorteile für Anbieter?
 * Vereinfachte Updates aufgrund einer einzelnen Plattform
