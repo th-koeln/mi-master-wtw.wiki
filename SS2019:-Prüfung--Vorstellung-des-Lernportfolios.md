@@ -26,5 +26,5 @@ Bitte wählen Sie hier einen Timeslot und tragen Sie Ihren Namen und die Themen 
 |:--|---|---|
 16:00 - 16:30 Uhr | Javad Alamdar | [Technologierecherche – Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit),[Analysetools und Techniken für CSS](https://github.com/th-koeln/mi-master-wtw/issues/2)
 16:30 - 17:00 Uhr | Oleksandra Shekhovtsova | [...Wird ergänzt...]
-17:00 - 17:30 Uhr |  | 
+17:00 - 17:30 Uhr | Habib Mokni | [Technologierecherche - E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce) , [Challenge : Bildzooming Tool für das CDA](https://github.com/habibmokni/MMI-Challenge)
 17:30 - 18:00 Uhr |  | 
