@@ -37,7 +37,8 @@ React Frontend für Kommentare in Bildern | 8 | folgt
 ## Habib Mokni
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
-Technologierecherche für Projekt Q zum Thema [E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce) | 30
+Technologierecherche für Projekt Q zum Thema [E-Commerce](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-E-%E2%80%93-Commerce) | 30 | 50
+Challenge : Bildzooming Tool für das CDA | 8 | 12
 
 ## Dennys Plettlinger
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
