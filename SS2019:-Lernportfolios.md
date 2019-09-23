@@ -24,7 +24,10 @@ Follow Up Workshop zum Thema GraphQL(bitte Link setzen) | 50 | 30
 ## Mario Faske
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
-Technologierecherche für Projekt Q zum Thema [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing) | 30 
+Technologierecherche für Projekt Q zum Thema [Testing](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Testing) | 30 | 20
+Tutorial VSC [Tutorial VSC](https://github.com/th-koeln/mi-master-wtw/issues/61#issuecomment-534259312) | ?? | 15
+ICS Format für WTW Veranstaltungskalender [#62](../../issues/62) & [commit](https://github.com/th-koeln/mi-master-wtw/commit/f45a00cf2914b8df3e786b778e5c4fe8e59c1858) | 4 | 45
+Slidify für Veranstaltungswebsites [#74](../../issues/74) & [commit](https://github.com/mariofaske/mi-bachelor-webdevelopment/commit/10c920b055775506104b0356797f66a5f355773d) | 8 | 25
 
 ## Sabine Huschke
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
