@@ -56,7 +56,7 @@ Challenge [Plakat PDF Generator für die MI](https://gitlab.com/dplettlinger/mi-
 Technologierecherche für Projekt Q zum Thema [Kommunikation](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation) | 10 | 8
 Workshop zum Thema [GraphQL](https://th-koeln.github.io/mi-master-wtw/workshops/2019/GraphQL-Client/index/) | 30 | 35
 Isometrische Grafiken für die MI Website [#58](../../issues/58) - [Repository](https://github.com/vseetohu/mi-isometric-pattern-generator) | 50 | 50
-Living Styleguide Techniken [#59](../../issues/59) - [Repository](https://github.com/vseetohu/mi-living-style-guide-techniques) | 30
+Living Styleguide Techniken [#59](../../issues/59) - [Repository](https://github.com/vseetohu/mi-living-style-guide-techniques) | 30 | 30
 
 ## Oleksandra Shekhovtsova
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
