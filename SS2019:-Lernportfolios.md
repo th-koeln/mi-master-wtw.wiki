@@ -33,9 +33,9 @@ Slidify für Veranstaltungswebsites [#74](../../issues/74) & [commit](https://gi
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 | 30
-Technologierecherche zum Thema Microservices | 30 | 30
-React Frontend für Kommentare in Bildern | 8 | folgt
-(Firma Workshop) Der Weg vom Styleguide zum Code | folgt
+Technologierecherche zum Thema [Microservices](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-–-Microservices) | 30 | 30
+React Frontend für Kommentare in Bildern [#71](../../issues/71), [Repo](https://github.com/superbrot/React-Frontend-Comments-in-Pictures.git) | 8 | folgt
+Design- und Developmentprozess mit Figma [#78](../../issues/78), [Gist](https://gist.github.com/superbrot/6c98743e7dd0bbcffd4ac08c5562de03)  | 8
 
 ## Habib Mokni
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
