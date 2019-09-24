@@ -13,7 +13,7 @@ Grundsätzlich differenziert man im E-Commerce zwischen dem `B2C (Business-to-Cu
 ## User Experience Hierarchy of Needs
 ![user-experience-hierarchy-of-needs-lms](https://user-images.githubusercontent.com/15965492/64187479-f8f55f00-ce70-11e9-802e-4421396d6ca5.png)
 
-* CONVENIENT : DAS IST DIE "KLUFT", DIE FÜR UNTERNEHMEN SCHWER ZU ÜBERWINDEN IST.
+* CONVENIENT : DAS IST DIE "STUFE", DIE FÜR UNTERNEHMEN SCHWER ZU ÜBERWINDEN IST.
 
 ## User shopping behavior diagram
 <img width="776" alt="diagg" src="https://user-images.githubusercontent.com/15965492/64189048-dc0e5b00-ce73-11e9-9a04-c4389867aee0.PNG">
