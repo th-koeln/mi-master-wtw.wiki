@@ -64,3 +64,5 @@ Living Styleguide Techniken [#59](https://github.com/th-koeln/mi-master-wtw/issu
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 
+Technologierecherche – Design- und Developmentprozess mit Alva [#78](https://github.com/th-koeln/mi-master-wtw/issues/78) - [gist]() | 25 | 35
+Workshop - Atomic Design mit Figma [#78](https://github.com/th-koeln/mi-master-wtw/issues/78) - [Repo]() | 50 | 50
