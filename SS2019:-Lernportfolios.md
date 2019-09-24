@@ -6,8 +6,10 @@ Technologierecherche für Projekt Q zum Thema [Sicherheit](https://github.com/th
 ## Florian Bräunsbach
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
-Technologierecherche für Projekt Q zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 10 
-Workshop zum Thema Docker(bitte Link setzen) | 30 
+Technologierecherche für Projekt Q zum Thema [Docker/CI](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Docker) | 10 | 
+Workshop zum Thema [Docker](https://th-koeln.github.io/mi-master-wtw/workshops/2019/docker/index/) | 30 | 35
+Challenge: [Boilerplate für Veranstaltungswebsites](https://github.com/th-koeln/mi-master-wtw/issues/73) Repositories: [mi-jekyll-theme](https://github.com/flobraeun/mi-jekyll-theme), [mi-jekyll-boilerplate](https://github.com/flobraeun/mi-jekyll-boilerplate), [mi-master-wtw](https://github.com/flobraeun/mi-master-wtw)  | 8+x | 65
+Challenge: MI-Style Lib (siehe Beschreibung im [Issue](https://github.com/th-koeln/mi-master-wtw/issues/73#issuecomment-534491155)) [Repository](https://github.com/flobraeun/mi-style-lib) | [8](https://github.com/th-koeln/mi-master-wtw/issues/75) / [40](https://github.com/th-koeln/mi-master-wtw/issues/4) | 15
 
 ## Rami Cheikh Rouhou
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
