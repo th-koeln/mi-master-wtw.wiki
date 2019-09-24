@@ -1,8 +1,8 @@
 ## Alamdar Javad
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
-Technologierecherche für Projekt Q zum Thema [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit)| 30
-
+Technologierecherche für Projekt Q zum Thema [Sicherheit](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Sicherheit)| 30 | 45
+Idee : [Analysetools und Techniken für CSS](https://github.com/th-koeln/mi-master-wtw/issues/2) | 4 | 25
 ## Florian Bräunsbach
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
