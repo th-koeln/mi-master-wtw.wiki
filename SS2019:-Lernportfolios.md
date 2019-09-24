@@ -65,4 +65,4 @@ Living Styleguide Techniken [#59](https://github.com/th-koeln/mi-master-wtw/issu
 |:--|---|---|
 Technologierecherche für Projekt Q zum Thema [Frontend Frameworks](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Frameworks) | 30 | 30
 Technologierecherche – Design- und Developmentprozess mit Alva [#78](https://github.com/th-koeln/mi-master-wtw/issues/78) - [gist](https://gist.github.com/aleksandrashekh/c30dd8390b49f6e6059e4a815faa21ec) | 8x | 30
-Workshop - Atomic Design mit Figma [#78](https://github.com/th-koeln/mi-master-wtw/issues/78) - [Repo]() | 8x | 45
+Workshop - Atomic Design mit Figma [#78](https://github.com/th-koeln/mi-master-wtw/issues/78) - [Files](https://drive.google.com/file/d/1xEJh1Qbg5O5i_a10wpQ9zsnpS7r45oWd/view?usp=sharing) | 8x | 40
