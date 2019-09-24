@@ -48,9 +48,9 @@ Challenge : Bildzooming Tool für das CDA | 8 | 12
 ## Dennys Plettlinger
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
-Technologierecherche für Projekt Q zum Thema [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie) | 30
-Workshop zum Thema [Service Worker](https://th-koeln.github.io/mi-master-wtw/workshops/2019/Service-Worker/index/) | 30 
-Challenge [Plakat PDF Generator für die MI](https://gitlab.com/dplettlinger/mi-pdf-generator) | -
+Technologierecherche für Projekt Q zum Thema [Frontend Strategie](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Frontend-Strategie) | 30 | 25
+Workshop zum Thema [Service Worker](https://th-koeln.github.io/mi-master-wtw/workshops/2019/Service-Worker/index/) | 30 | 45
+Challenge [Plakat PDF Generator für die MI](https://gitlab.com/dplettlinger/mi-pdf-generator) | ? | 25
 
 ## Vimal Darius Seetohul
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
