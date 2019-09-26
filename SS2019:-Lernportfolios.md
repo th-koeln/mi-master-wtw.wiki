@@ -19,8 +19,8 @@ Technologierecherche für Projekt Q zum Thema [Design System](https://github.com
 ## Dennis Dubbert
 | Thema | Aufwand/Budget (Std.) | tatsächlicher Aufwand (Std.)  |
 |:--|---|---|
-Technologierecherche für Projekt Q zum Thema [GraphQl-Grundlagen](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation:-GraphQL-Grundlagen) | 10 | 15
-Technologierecherche für Projekt Q zum Thema [GraphQl-Implementierung](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation:-GraphQL-Implementierung) |  | 40
+Technologierecherche für Projekt Q zum Thema [GraphQl-Grundlagen](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation:-GraphQL-Grundlagen) | 10 | 10
+Technologierecherche für Projekt Q zum Thema [GraphQl-Implementierung](https://github.com/th-koeln/mi-master-wtw/wiki/SS2019:-Technologierecherche-%E2%80%93-Kommunikation:-GraphQL-Implementierung) |  | 50
 Beispielprojekte [GraphQL Microservices](https://github.com/ddubbert/GraphQL_Microservice_Research) |  | 5
 Workshop zum Thema [GraphQL](https://th-koeln.github.io/mi-master-wtw/workshops/2019/GraphQL-Client/index/) | 50 | 50
 Follow Up Workshop zum Thema [GraphQL](https://th-koeln.github.io/mi-master-wtw/workshops/2019/GraphQL-Server/index/) | 50 | 30
